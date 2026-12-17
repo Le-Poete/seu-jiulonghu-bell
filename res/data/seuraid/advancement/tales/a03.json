@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "百团新生",
+  "description": "完成「百团大战」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:tales/a02"
+}

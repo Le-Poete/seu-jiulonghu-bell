@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page14",
+ "category": "seuraid:rules",
+ "name": "全校来信",
+ "description": "符合条件的调查同时记录，每条链每局推进一步。J 打开委托簿，置顶三项。先完成待回信，解锁后续。按原版进度键查看个人荣誉。",
+ "icon": {
+  "id": "minecraft:writable_book"
+ },
+ "x": 14,
+ "y": 0,
+ "sort_number": 14,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text14",
+   "title": "全校来信",
+   "text": "符合条件的调查同时记录，每条链每局推进一步。J 打开委托簿，置顶三项。先完成待回信，解锁后续。按原版进度键查看个人荣誉。"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page08",
+ "category": "seuraid:time",
+ "name": "南工图书证",
+ "description": "1952 年，南京工学院成立。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 2,
+ "y": 1,
+ "sort_number": 8,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text08",
+   "title": "南工图书证",
+   "text": "1952 年，南京工学院成立。"
+  }
+ ]
+}

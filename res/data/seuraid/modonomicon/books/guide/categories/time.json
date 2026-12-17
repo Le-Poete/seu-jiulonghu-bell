@@ -1,0 +1,9 @@
+{
+ "name": "校史拾光",
+ "description": "九龙湖 · 铃响之前",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "sort_number": 2,
+ "display_mode": "index"
+}

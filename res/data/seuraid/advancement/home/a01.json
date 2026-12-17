@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "搬进来吧",
+  "description": "建成第 1 阶公寓",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:blue_bed"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:home/a00"
+}

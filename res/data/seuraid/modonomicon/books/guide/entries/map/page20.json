@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page20",
+ "category": "seuraid:map",
+ "name": "体育馆 · 更衣室",
+ "description": "位置  X 1307   Z 309   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 3,
+ "sort_number": 20,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text20",
+   "title": "体育馆 · 更衣室",
+   "text": "位置  X 1307   Z 309   /   Y 65"
+  }
+ ]
+}

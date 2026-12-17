@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page12",
+ "category": "seuraid:map",
+ "name": "橘园 · 超市仓间",
+ "description": "位置  X -1239   Z 919   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 2,
+ "sort_number": 12,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text12",
+   "title": "橘园 · 超市仓间",
+   "text": "位置  X -1239   Z 919   /   Y 65"
+  }
+ ]
+}

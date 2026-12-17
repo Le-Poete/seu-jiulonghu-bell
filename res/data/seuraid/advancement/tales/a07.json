@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "书脊上的字",
+  "description": "完成「书脊上的暗号」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "task",
+  "hidden": true
+ },
+ "parent": "seuraid:tales/a06"
+}

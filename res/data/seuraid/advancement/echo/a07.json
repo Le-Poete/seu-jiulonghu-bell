@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "第12909封信",
+  "description": "获得行动奖品「第12909封信」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:nautilus_shell"
+  },
+  "frame": "task",
+  "hidden": true
+ },
+ "parent": "seuraid:echo/a06"
+}

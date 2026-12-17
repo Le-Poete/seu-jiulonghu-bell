@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page05",
+ "category": "seuraid:time",
+ "name": "中央大学校牌",
+ "description": "1928 年，校名改为国立中央大学。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 5,
+ "y": 0,
+ "sort_number": 5,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text05",
+   "title": "中央大学校牌",
+   "text": "1928 年，校名改为国立中央大学。"
+  }
+ ]
+}

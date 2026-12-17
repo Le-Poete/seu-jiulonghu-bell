@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "校园传说",
+  "description": "短短二十分钟，也能遇见有意思的事。",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "task",
+  "hidden": false,
+  "background": "minecraft:gui/advancements/backgrounds/adventure"
+ }
+}

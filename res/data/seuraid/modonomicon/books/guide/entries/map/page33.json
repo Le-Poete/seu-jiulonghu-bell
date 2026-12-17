@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page33",
+ "category": "seuraid:map",
+ "name": "文正二楼 · 毕业展厅",
+ "description": "位置  X -60   Z -54   /   Y 75",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 5,
+ "sort_number": 33,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text33",
+   "title": "文正二楼 · 毕业展厅",
+   "text": "位置  X -60   Z -54   /   Y 75"
+  }
+ ]
+}

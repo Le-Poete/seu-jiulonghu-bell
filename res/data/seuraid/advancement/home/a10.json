@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "认真过日子",
+  "description": "完成至少 10 项校园支线",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:lantern"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:home/a09"
+}

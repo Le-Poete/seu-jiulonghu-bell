@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page17",
+ "category": "seuraid:map",
+ "name": "焦廷标馆 · 演出后台",
+ "description": "位置  X 1308   Z -66   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 2,
+ "sort_number": 17,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text17",
+   "title": "焦廷标馆 · 演出后台",
+   "text": "位置  X 1308   Z -66   /   Y 65"
+  }
+ ]
+}

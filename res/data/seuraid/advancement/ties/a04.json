@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "后勤保障组的朋友",
+  "description": "在后勤保障组达到可靠声望",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:name_tag"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:ties/a03"
+}

@@ -1,0 +1,7 @@
+{
+ "name": "九龙湖拾光册",
+ "description": "二十分钟，二十年。",
+ "model": "modonomicon:modonomicon_blue",
+ "generate_book_item": true,
+ "display_mode": "index"
+}

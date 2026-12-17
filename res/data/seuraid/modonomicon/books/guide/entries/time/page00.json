@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page00",
+ "category": "seuraid:time",
+ "name": "三江筹学笺",
+ "description": "1902 年，三江师范学堂的筹备拉开校史序幕。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 0,
+ "y": 0,
+ "sort_number": 0,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text00",
+   "title": "三江筹学笺",
+   "text": "1902 年，三江师范学堂的筹备拉开校史序幕。"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page36",
+ "category": "seuraid:map",
+ "name": "纪忠楼",
+ "description": "位置  X -697   Z 235   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 6,
+ "sort_number": 36,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text36",
+   "title": "纪忠楼",
+   "text": "位置  X -697   Z 235   /   Y 65"
+  }
+ ]
+}

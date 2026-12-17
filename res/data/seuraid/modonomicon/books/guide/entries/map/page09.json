@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page09",
+ "category": "seuraid:map",
+ "name": "桃园 · 风味档口",
+ "description": "位置  X 1201   Z -320   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 1,
+ "sort_number": 9,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text09",
+   "title": "桃园 · 风味档口",
+   "text": "位置  X 1201   Z -320   /   Y 65"
+  }
+ ]
+}

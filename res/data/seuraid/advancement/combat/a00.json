@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "校园考验",
+  "description": "取得四座场馆的普通章与金章。",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "icon": {
+   "id": "minecraft:shield"
+  },
+  "frame": "task",
+  "hidden": false,
+  "background": "minecraft:gui/advancements/backgrounds/adventure"
+ }
+}

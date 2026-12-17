@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page34",
+ "category": "seuraid:map",
+ "name": "文正二楼 · 手稿阅览室",
+ "description": "位置  X 60   Z -54   /   Y 75",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 5,
+ "sort_number": 34,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text34",
+   "title": "文正二楼 · 手稿阅览室",
+   "text": "位置  X 60   Z -54   /   Y 75"
+  }
+ ]
+}

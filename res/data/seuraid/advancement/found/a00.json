@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "拾光册",
+  "description": "每件新带出的物资都会留下记录。",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "icon": {
+   "id": "minecraft:amethyst_shard"
+  },
+  "frame": "task",
+  "hidden": false,
+  "background": "minecraft:gui/advancements/backgrounds/adventure"
+ }
+}

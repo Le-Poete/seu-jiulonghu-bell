@@ -1,0 +1,13 @@
+CHECK OK spawn 64
+CHECK OK alive
+CHECK screen null
+CHECK OK alive
+CHECK screen null
+CHECK OK alive
+CHECK screen null
+CHECK OK despawn
+CHECK screen null
+CHECK screen null
+CHECK screen seu.Letters@39053bab
+CHECK screen seu.Letters@5010e026
+CHECK FINISH 5

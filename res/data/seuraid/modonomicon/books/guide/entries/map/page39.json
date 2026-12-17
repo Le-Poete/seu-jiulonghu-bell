@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page39",
+ "category": "seuraid:map",
+ "name": "体育馆东",
+ "description": "位置  X 1642   Z 234   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 6,
+ "sort_number": 39,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text39",
+   "title": "体育馆东",
+   "text": "位置  X 1642   Z 234   /   Y 65"
+  }
+ ]
+}

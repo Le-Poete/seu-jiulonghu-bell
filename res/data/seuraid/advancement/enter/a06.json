@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "选课结束",
+  "description": "升至 9 级，解锁九门课",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:book"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:enter/a05"
+}

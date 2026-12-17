@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page00",
+ "category": "seuraid:map",
+ "name": "李文正 · 闭架书库",
+ "description": "位置  X -20   Z 55   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 0,
+ "sort_number": 0,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text00",
+   "title": "李文正 · 闭架书库",
+   "text": "位置  X -20   Z 55   /   Y 65"
+  }
+ ]
+}

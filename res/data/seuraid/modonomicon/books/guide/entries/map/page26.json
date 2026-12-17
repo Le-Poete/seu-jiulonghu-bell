@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page26",
+ "category": "seuraid:map",
+ "name": "教一 · 早八阶梯教室",
+ "description": "位置  X 675   Z 122   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 4,
+ "sort_number": 26,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text26",
+   "title": "教一 · 早八阶梯教室",
+   "text": "位置  X 675   Z 122   /   Y 65"
+  }
+ ]
+}

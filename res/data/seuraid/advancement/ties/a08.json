@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "未知组织的朋友",
+  "description": "在未知组织达到可靠声望",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:name_tag"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:ties/a07"
+}

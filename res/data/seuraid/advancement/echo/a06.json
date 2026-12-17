@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "毕业星象仪",
+  "description": "获得行动奖品「毕业星象仪」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:nautilus_shell"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:echo/a05"
+}

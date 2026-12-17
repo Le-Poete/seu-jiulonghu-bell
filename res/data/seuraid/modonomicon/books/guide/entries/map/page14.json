@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page14",
+ "category": "seuraid:map",
+ "name": "橘园 · 生活角",
+ "description": "位置  X -1167   Z 1100   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 2,
+ "sort_number": 14,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text14",
+   "title": "橘园 · 生活角",
+   "text": "位置  X -1167   Z 1100   /   Y 65"
+  }
+ ]
+}

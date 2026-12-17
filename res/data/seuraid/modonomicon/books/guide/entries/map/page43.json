@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page43",
+ "category": "seuraid:map",
+ "name": "闭馆管理员",
+ "description": "位置  X 0   Z 35   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 1,
+ "y": 7,
+ "sort_number": 43,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text43",
+   "title": "闭馆管理员",
+   "text": "位置  X 0   Z 35   /   Y 65"
+  }
+ ]
+}

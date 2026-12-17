@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "珍藏满室",
+  "description": "同时陈列 16 件实物",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:item_frame"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:home/a07"
+}

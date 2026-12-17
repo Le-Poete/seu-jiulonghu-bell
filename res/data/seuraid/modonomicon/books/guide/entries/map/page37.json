@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page37",
+ "category": "seuraid:map",
+ "name": "图书馆北",
+ "description": "位置  X 0   Z -152   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 1,
+ "y": 6,
+ "sort_number": 37,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text37",
+   "title": "图书馆北",
+   "text": "位置  X 0   Z -152   /   Y 65"
+  }
+ ]
+}

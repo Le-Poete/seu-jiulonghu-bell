@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page13",
+ "category": "seuraid:map",
+ "name": "橘园 · 后厨",
+ "description": "位置  X -1104   Z 976   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 1,
+ "y": 2,
+ "sort_number": 13,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text13",
+   "title": "橘园 · 后厨",
+   "text": "位置  X -1104   Z 976   /   Y 65"
+  }
+ ]
+}

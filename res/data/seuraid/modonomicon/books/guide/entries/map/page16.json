@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page16",
+ "category": "seuraid:map",
+ "name": "兰园 · 通宵自习室",
+ "description": "位置  X 1380   Z -992   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 2,
+ "sort_number": 16,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text16",
+   "title": "兰园 · 通宵自习室",
+   "text": "位置  X 1380   Z -992   /   Y 65"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page29",
+ "category": "seuraid:map",
+ "name": "人文 · 校刊编辑室",
+ "description": "位置  X -414   Z -579   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 4,
+ "sort_number": 29,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text29",
+   "title": "人文 · 校刊编辑室",
+   "text": "位置  X -414   Z -579   /   Y 65"
+  }
+ ]
+}

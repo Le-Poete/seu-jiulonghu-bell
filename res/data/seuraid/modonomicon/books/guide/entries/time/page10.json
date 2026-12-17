@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page10",
+ "category": "seuraid:time",
+ "name": "九龙湖总图",
+ "description": "2003 年，九龙湖校区规划征集启动。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 4,
+ "y": 1,
+ "sort_number": 10,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text10",
+   "title": "九龙湖总图",
+   "text": "2003 年，九龙湖校区规划征集启动。"
+  }
+ ]
+}

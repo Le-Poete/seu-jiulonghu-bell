@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page16",
+ "category": "seuraid:time",
+ "name": "九曲留影",
+ "description": "桥面转弯的地方，毕业照里多了一片湖。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 4,
+ "y": 2,
+ "sort_number": 16,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text16",
+   "title": "九曲留影",
+   "text": "桥面转弯的地方，毕业照里多了一片湖。"
+  }
+ ]
+}

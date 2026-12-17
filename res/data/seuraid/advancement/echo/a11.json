@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "第一个样本",
+  "description": "带回一件异常遗物",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:end_crystal"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:echo/a10"
+}

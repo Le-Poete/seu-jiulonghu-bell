@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "初次 · 闭馆之后",
+  "description": "撤离结算时取得图书馆初次章",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:book"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:combat/a00"
+}

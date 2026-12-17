@@ -1,0 +1,66 @@
+ROUTE20 BEGIN difficulty=NORMAL rooms=60 loot=850 loose=750 variant=physics-extract-2
+ROUTE20 START seq=0 mode=walk line=0-1 points=3158 pos=(-1136.5, 65.0, 1063.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=0 line=0 from=0 to=1 mode=walk status=ok ticks=16160 seconds=808.00 ring=16140 held=200 distance=3477.39 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=16339 wins=1
+ROUTE20 START seq=1 mode=sprint_empty line=0-1 points=3158 pos=(-1136.5, 65.0, 1063.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=1 line=0 from=0 to=1 mode=sprint_empty status=ok ticks=15137 seconds=756.85 ring=15117 held=200 distance=3478.22 sprint=3442 buff=0 firstBuff=-1 firstSlow=3443 bread=0 food=6 sat=0.00 bus=false extracted=15316 wins=1
+ROUTE20 START seq=2 mode=sprint_kit line=0-1 points=3158 pos=(-1136.5, 65.0, 1063.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=2 line=0 from=0 to=1 mode=sprint_kit status=ok ticks=12648 seconds=632.40 ring=12632 held=200 distance=3479.51 sprint=12456 buff=0 firstBuff=-1 firstSlow=3443 bread=6 food=10 sat=0.00 bus=false extracted=12831 wins=1
+ROUTE20 START seq=3 mode=road line=0-1 points=3158 pos=(-1136.5, 65.0, 1063.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=3 line=0 from=0 to=1 mode=road status=ok ticks=10401 seconds=520.05 ring=10387 held=200 distance=3479.86 sprint=10401 buff=10341 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=10586 wins=1
+ROUTE20 START seq=4 mode=walk line=2-3 points=2746 pos=(-10.5, 65.0, 1514.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=4 line=1 from=2 to=3 mode=walk status=ok ticks=14328 seconds=716.40 ring=14309 held=200 distance=3087.45 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=14508 wins=1
+ROUTE20 START seq=5 mode=sprint_empty line=2-3 points=2746 pos=(-10.5, 65.0, 1514.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=5 line=1 from=2 to=3 mode=sprint_empty status=ok ticks=13300 seconds=665.00 ring=13281 held=200 distance=3087.55 sprint=3434 buff=0 firstBuff=-1 firstSlow=3435 bread=0 food=6 sat=0.00 bus=false extracted=13480 wins=1
+ROUTE20 START seq=6 mode=sprint_kit line=2-3 points=2746 pos=(-10.5, 65.0, 1514.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=6 line=1 from=2 to=3 mode=sprint_kit status=ok ticks=11192 seconds=559.60 ring=11177 held=200 distance=3088.25 sprint=11032 buff=0 firstBuff=-1 firstSlow=3435 bread=5 food=8 sat=0.00 bus=false extracted=11376 wins=1
+ROUTE20 START seq=7 mode=road line=2-3 points=2746 pos=(-10.5, 65.0, 1514.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=7 line=1 from=2 to=3 mode=road status=ok ticks=9210 seconds=460.50 ring=9198 held=200 distance=3088.69 sprint=9210 buff=9150 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=9397 wins=1
+ROUTE20 START seq=8 mode=walk line=4-5 points=2623 pos=(-1025.5, 65.0, -609.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=8 line=2 from=4 to=5 mode=walk status=ok ticks=15558 seconds=777.90 ring=15538 held=200 distance=3349.14 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=15737 wins=1
+ROUTE20 START seq=9 mode=sprint_empty line=4-5 points=2623 pos=(-1025.5, 65.0, -609.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=9 line=2 from=4 to=5 mode=sprint_empty status=ok ticks=14534 seconds=726.70 ring=14514 held=200 distance=3349.70 sprint=3443 buff=0 firstBuff=-1 firstSlow=3444 bread=0 food=6 sat=0.00 bus=false extracted=14713 wins=1
+ROUTE20 START seq=10 mode=sprint_kit line=4-5 points=2623 pos=(-1025.5, 65.0, -609.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=10 line=2 from=4 to=5 mode=sprint_kit status=ok ticks=12180 seconds=609.00 ring=12164 held=200 distance=3350.66 sprint=11988 buff=0 firstBuff=-1 firstSlow=3444 bread=6 food=11 sat=2.00 bus=false extracted=12363 wins=1
+ROUTE20 START seq=11 mode=road line=4-5 points=2623 pos=(-1025.5, 65.0, -609.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=11 line=2 from=4 to=5 mode=road status=ok ticks=10005 seconds=500.25 ring=9992 held=200 distance=3350.15 sprint=10005 buff=9945 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=10191 wins=1
+ROUTE20 START seq=12 mode=walk line=6-5 points=2197 pos=(1255.5, 65.0, -1111.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=12 line=3 from=6 to=5 mode=walk status=ok ticks=11285 seconds=564.25 ring=11264 held=200 distance=2429.83 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=11463 wins=1
+ROUTE20 START seq=13 mode=sprint_empty line=6-5 points=2197 pos=(1255.5, 65.0, -1111.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=13 line=3 from=6 to=5 mode=sprint_empty status=ok ticks=10263 seconds=513.15 ring=10242 held=200 distance=2430.74 sprint=3447 buff=0 firstBuff=-1 firstSlow=3448 bread=0 food=6 sat=0.00 bus=false extracted=10441 wins=1
+ROUTE20 START seq=14 mode=sprint_kit line=6-5 points=2197 pos=(1255.5, 65.0, -1111.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=14 line=3 from=6 to=5 mode=sprint_kit status=ok ticks=8824 seconds=441.20 ring=8808 held=200 distance=2431.25 sprint=8696 buff=0 firstBuff=-1 firstSlow=3448 bread=4 food=11 sat=3.00 bus=false extracted=9007 wins=1
+ROUTE20 START seq=15 mode=road line=6-5 points=2197 pos=(1255.5, 65.0, -1111.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=15 line=3 from=6 to=5 mode=road status=ok ticks=7270 seconds=363.50 ring=7256 held=200 distance=2432.77 sprint=7270 buff=7210 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=9.00 bus=false extracted=7455 wins=1
+ROUTE20 START seq=16 mode=walk line=1-0 points=3158 pos=(2020.5, 65.0, 260.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=16 line=0 from=1 to=0 mode=walk status=ok ticks=16162 seconds=808.10 ring=16141 held=200 distance=3477.76 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=16340 wins=1
+ROUTE20 START seq=17 mode=sprint_empty line=1-0 points=3158 pos=(2020.5, 65.0, 260.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=17 line=0 from=1 to=0 mode=sprint_empty status=ok ticks=15134 seconds=756.70 ring=15113 held=200 distance=3477.94 sprint=3432 buff=0 firstBuff=-1 firstSlow=3433 bread=0 food=6 sat=0.00 bus=false extracted=15312 wins=1
+ROUTE20 START seq=18 mode=sprint_kit line=1-0 points=3158 pos=(2020.5, 65.0, 260.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=18 line=0 from=1 to=0 mode=sprint_kit status=ok ticks=12649 seconds=632.45 ring=12633 held=200 distance=3479.67 sprint=12457 buff=0 firstBuff=-1 firstSlow=3433 bread=6 food=10 sat=0.00 bus=false extracted=12832 wins=1
+ROUTE20 START seq=19 mode=road line=1-0 points=3158 pos=(2020.5, 65.0, 260.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=19 line=0 from=1 to=0 mode=road status=ok ticks=10401 seconds=520.05 ring=10388 held=200 distance=3479.75 sprint=10401 buff=10341 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=10587 wins=1
+ROUTE20 START seq=20 mode=walk line=3-2 points=2746 pos=(842.5, 65.0, -1212.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=20 line=1 from=3 to=2 mode=walk status=ok ticks=14328 seconds=716.40 ring=14307 held=200 distance=3087.49 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=14506 wins=1
+ROUTE20 START seq=21 mode=sprint_empty line=3-2 points=2746 pos=(842.5, 65.0, -1212.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=21 line=1 from=3 to=2 mode=sprint_empty status=ok ticks=13302 seconds=665.10 ring=13281 held=200 distance=3087.91 sprint=3436 buff=0 firstBuff=-1 firstSlow=3437 bread=0 food=6 sat=0.00 bus=false extracted=13480 wins=1
+ROUTE20 START seq=22 mode=sprint_kit line=3-2 points=2746 pos=(842.5, 65.0, -1212.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=22 line=1 from=3 to=2 mode=sprint_kit status=ok ticks=11192 seconds=559.60 ring=11175 held=200 distance=3088.29 sprint=11032 buff=0 firstBuff=-1 firstSlow=3437 bread=5 food=8 sat=0.00 bus=false extracted=11374 wins=1
+ROUTE20 START seq=23 mode=road line=3-2 points=2746 pos=(842.5, 65.0, -1212.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=23 line=1 from=3 to=2 mode=road status=ok ticks=9210 seconds=460.50 ring=9196 held=200 distance=3088.70 sprint=9210 buff=9150 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=9395 wins=1
+ROUTE20 START seq=24 mode=walk line=5-4 points=2623 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=24 line=2 from=5 to=4 mode=walk status=ok ticks=15556 seconds=777.80 ring=15535 held=200 distance=3348.91 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=15734 wins=1
+ROUTE20 START seq=25 mode=sprint_empty line=5-4 points=2623 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=25 line=2 from=5 to=4 mode=sprint_empty status=ok ticks=14530 seconds=726.50 ring=14509 held=200 distance=3349.36 sprint=3435 buff=0 firstBuff=-1 firstSlow=3436 bread=0 food=6 sat=0.00 bus=false extracted=14708 wins=1
+ROUTE20 START seq=26 mode=sprint_kit line=5-4 points=2623 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=26 line=2 from=5 to=4 mode=sprint_kit status=ok ticks=12179 seconds=608.95 ring=12163 held=200 distance=3350.68 sprint=11987 buff=0 firstBuff=-1 firstSlow=3436 bread=6 food=11 sat=2.00 bus=false extracted=12362 wins=1
+ROUTE20 START seq=27 mode=road line=5-4 points=2623 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=27 line=2 from=5 to=4 mode=road status=ok ticks=10006 seconds=500.30 ring=9992 held=200 distance=3350.38 sprint=10006 buff=9946 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=10191 wins=1
+ROUTE20 START seq=28 mode=walk line=5-6 points=2197 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=28 line=3 from=5 to=6 mode=walk status=ok ticks=11285 seconds=564.25 ring=11264 held=200 distance=2429.88 sprint=0 buff=0 firstBuff=-1 firstSlow=-1 bread=0 food=20 sat=10.00 bus=false extracted=11463 wins=1
+ROUTE20 START seq=29 mode=sprint_empty line=5-6 points=2197 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=29 line=3 from=5 to=6 mode=sprint_empty status=ok ticks=10258 seconds=512.90 ring=10237 held=200 distance=2430.17 sprint=3434 buff=0 firstBuff=-1 firstSlow=3435 bread=0 food=6 sat=0.00 bus=false extracted=10436 wins=1
+ROUTE20 START seq=30 mode=sprint_kit line=5-6 points=2197 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=30 line=3 from=5 to=6 mode=sprint_kit status=ok ticks=8825 seconds=441.25 ring=8809 held=200 distance=2431.47 sprint=8697 buff=0 firstBuff=-1 firstSlow=3435 bread=4 food=11 sat=3.00 bus=false extracted=9008 wins=1
+ROUTE20 START seq=31 mode=road line=5-6 points=2197 pos=(1497.5, 65.0, 1072.5) food=20 saturation=10.0
+ROUTE20 RESULT seq=31 line=3 from=5 to=6 mode=road status=ok ticks=7268 seconds=363.40 ring=7255 held=200 distance=2432.32 sprint=7268 buff=7208 firstBuff=61 firstSlow=-1 bread=0 food=20 sat=9.00 bus=false extracted=7454 wins=1
+ROUTE20 DONE pass=32 fail=0

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page35",
+ "category": "seuraid:map",
+ "name": "橘园北",
+ "description": "位置  X -1066   Z 827   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 5,
+ "sort_number": 35,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text35",
+   "title": "橘园北",
+   "text": "位置  X -1066   Z 827   /   Y 65"
+  }
+ ]
+}

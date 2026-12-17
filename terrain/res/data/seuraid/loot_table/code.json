@@ -1,0 +1,1671 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 4
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 50,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 24
+       },
+       "minecraft:item_model": "seuraid:p024",
+       "minecraft:custom_name": {
+        "text": "便携纸巾",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "生活用品 · 1×1 · 日常  ·  10 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "第二层纸上夹着一粒草籽。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 50,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 25
+       },
+       "minecraft:item_model": "seuraid:p025",
+       "minecraft:custom_name": {
+        "text": "帆布袋",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "生活用品 · 1×2 · 日常  ·  22 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "洗掉了图案，留下一个蓝色的东字。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 50,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 26
+       },
+       "minecraft:item_model": "seuraid:p026",
+       "minecraft:custom_name": {
+        "text": "雨伞套",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "生活用品 · 1×3 · 日常  ·  24 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "连下三天雨，伞已经找不到了。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 50,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 27
+       },
+       "minecraft:item_model": "seuraid:p027",
+       "minecraft:custom_name": {
+        "text": "骑行手套",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文体用品 · 2×1 · 日常  ·  32 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "从橘园骑到东门，掌心磨白了一块。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 31,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 28
+       },
+       "minecraft:item_model": "seuraid:p028",
+       "minecraft:custom_name": {
+        "text": "充电宝",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "数码电子 · 2×1 · 精选  ·  105 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "还亮着一格，够把消息发出去。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 31,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 29
+       },
+       "minecraft:item_model": "seuraid:p029",
+       "minecraft:custom_name": {
+        "text": "单车月卡",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 精选  ·  72 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "背面画了绕开积水的那条路。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 31,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 30
+       },
+       "minecraft:item_model": "seuraid:p030",
+       "minecraft:custom_name": {
+        "text": "洗衣液",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "生活用品 · 1×2 · 精选  ·  60 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "兰园洗衣房的最后一瓶茉莉香。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 31,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 31
+       },
+       "minecraft:item_model": "seuraid:p031",
+       "minecraft:custom_name": {
+        "text": "校车时刻表",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 1×1 · 精选  ·  42 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "逢双数分钟发车，站台七格内候车。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 13,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 33
+       },
+       "minecraft:item_model": "seuraid:p033",
+       "minecraft:custom_name": {
+        "text": "失物招领钥匙",
+        "color": "#54bcff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 稀有  ·  165 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "钥匙牌上没有号码，只有一只猫。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 4,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 34
+       },
+       "minecraft:item_model": "seuraid:p034",
+       "minecraft:custom_name": {
+        "text": "校园猫相册",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 2×2 · 珍藏  ·  820 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "每张照片都是同一只猫睡在不同书包上。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 4,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 35
+       },
+       "minecraft:item_model": "seuraid:p035",
+       "minecraft:custom_name": {
+        "text": "校友返校手环",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 珍藏  ·  440 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "反面印了当年报到的日子。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 200,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 36
+       },
+       "minecraft:item_model": "seuraid:p036",
+       "minecraft:custom_name": {
+        "text": "打孔纸带",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "工程材料 · 2×1 · 日常  ·  26 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "一排小孔，一段没有屏幕的程序。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 200,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 37
+       },
+       "minecraft:item_model": "seuraid:p037",
+       "minecraft:custom_name": {
+        "text": "草图纸",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 3×1 · 日常  ·  30 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "翻过来是一张大草坪音乐节座位图。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 200,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 38
+       },
+       "minecraft:item_model": "seuraid:p038",
+       "minecraft:custom_name": {
+        "text": "机房鼠标",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "数码电子 · 1×1 · 日常  ·  28 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "左键比右键亮得多。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 200,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 39
+       },
+       "minecraft:item_model": "seuraid:p039",
+       "minecraft:custom_name": {
+        "text": "网线收纳圈",
+        "color": "#d7e4f1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "工程材料 · 1×1 · 日常  ·  18 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "解开又缠上，像一个没写完的循环。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 124,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 40
+       },
+       "minecraft:item_model": "seuraid:p040",
+       "minecraft:custom_name": {
+        "text": "数据线",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "数码电子 · 1×1 · 精选  ·  60 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "机房门口的失物篮里一向不缺这个。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 124,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 41
+       },
+       "minecraft:item_model": "seuraid:p041",
+       "minecraft:custom_name": {
+        "text": "电子元件盒",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "工程材料 · 2×1 · 精选  ·  92 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "盒盖上有小伙伴手写的分类表。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 124,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 42
+       },
+       "minecraft:item_model": "seuraid:p042",
+       "minecraft:custom_name": {
+        "text": "课程设计样板",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "工程材料 · 3×1 · 精选  ·  115 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "边角留着装订夹的痕迹。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 124,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 43
+       },
+       "minecraft:item_model": "seuraid:p043",
+       "minecraft:custom_name": {
+        "text": "USB风扇",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "数码电子 · 2×2 · 精选  ·  128 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "声音不小，刚好盖住了叹气声。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 52,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 44
+       },
+       "minecraft:item_model": "seuraid:p044",
+       "minecraft:custom_name": {
+        "text": "移动硬盘",
+        "color": "#54bcff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "数码电子 · 1×1 · 稀有  ·  285 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "文件名是终稿、终稿二和真的终稿。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 52,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 45
+       },
+       "minecraft:item_model": "seuraid:p045",
+       "minecraft:custom_name": {
+        "text": "三维打印样件",
+        "color": "#54bcff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "工程材料 · 3×1 · 稀有  ·  330 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "底座还留着昨晚的日期。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 16,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 46
+       },
+       "minecraft:item_model": "seuraid:p046",
+       "minecraft:custom_name": {
+        "text": "建筑模型",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "工程材料 · 3×2 · 珍藏  ·  1050 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "微缩的图书馆台阶上，站着两个人。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 16,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 47
+       },
+       "minecraft:item_model": "seuraid:p047",
+       "minecraft:custom_name": {
+        "text": "竞赛金奖样机",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "数码电子 · 2×2 · 珍藏  ·  1180 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "开机画面是整个小组的合照。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 4,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 70
+       },
+       "minecraft:item_model": "seuraid:p070",
+       "minecraft:custom_name": {
+        "text": "免跑操券",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 珍藏  ·  380 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "可用于开启条件撤离点。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 31,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 76
+       },
+       "minecraft:item_model": "seuraid:p076",
+       "minecraft:custom_name": {
+        "text": "快递取件码",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 精选  ·  35 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "在东门快递站取件，奖励计入撤离结算。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 4,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 83
+       },
+       "minecraft:item_model": "seuraid:p083",
+       "minecraft:custom_name": {
+        "text": "校庆纪念邮票",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 珍藏  ·  660 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "撕齿完整，票面是大礼堂的轮廓。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 4,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 94
+       },
+       "minecraft:item_model": "seuraid:p094",
+       "minecraft:custom_name": {
+        "text": "绝版藏书",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 2×2 · 珍藏  ·  960 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "书后贴着一整排借阅日期。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.055
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
+     "weight": 1,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 32
+       },
+       "minecraft:item_model": "seuraid:p032",
+       "minecraft:custom_name": {
+        "text": "一卡通",
+        "color": "#54bcff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 稀有  ·  仅限当局",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "当局有效  ·  站台刷卡  ·  限乘一次",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.032
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 96
+       },
+       "minecraft:item_model": "seuraid:p096",
+       "minecraft:custom_name": {
+        "text": "三江筹学笺",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 2×1 · 传说  ·  1790 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1902 年，三江师范学堂的筹备拉开校史序幕。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 97
+       },
+       "minecraft:item_model": "seuraid:p097",
+       "minecraft:custom_name": {
+        "text": "两江藏书票",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1230 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "从三江到两江，学堂里的书架一排排延伸。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 98
+       },
+       "minecraft:item_model": "seuraid:p098",
+       "minecraft:custom_name": {
+        "text": "南高校刊",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 1×2 · 传说  ·  1540 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1915 年，南京高等师范学校创办于两江旧址。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 99
+       },
+       "minecraft:item_model": "seuraid:p099",
+       "minecraft:custom_name": {
+        "text": "秉文纪念章",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1490 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "郭秉文倡导创办国立东南大学，1921 年学校正式成立。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 100
+       },
+       "minecraft:item_model": "seuraid:p100",
+       "minecraft:custom_name": {
+        "text": "孟芳书签",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1180 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1923 年，孟芳图书馆落成。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 101
+       },
+       "minecraft:item_model": "seuraid:p101",
+       "minecraft:custom_name": {
+        "text": "中央大学校牌",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 3×2 · 传说  ·  3230 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1928 年，校名改为国立中央大学。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 102
+       },
+       "minecraft:item_model": "seuraid:p102",
+       "minecraft:custom_name": {
+        "text": "吴健雄光谱卡",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 2×1 · 传说  ·  2140 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1934 年，吴健雄毕业于国立中央大学物理系。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 103
+       },
+       "minecraft:item_model": "seuraid:p103",
+       "minecraft:custom_name": {
+        "text": "杨廷宝图纸筒",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 1×3 · 传说  ·  2290 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1933 年，杨廷宝、朱彬等参与中央大学图书馆扩建。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 104
+       },
+       "minecraft:item_model": "seuraid:p104",
+       "minecraft:custom_name": {
+        "text": "南工图书证",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1110 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1952 年，南京工学院成立。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 105
+       },
+       "minecraft:item_model": "seuraid:p105",
+       "minecraft:custom_name": {
+        "text": "复名纪念封",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 2×1 · 传说  ·  1750 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "1988 年 5 月，学校恢复东南大学校名。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 106
+       },
+       "minecraft:item_model": "seuraid:p106",
+       "minecraft:custom_name": {
+        "text": "九龙湖总图",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 3×2 · 传说  ·  3740 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "2003 年，九龙湖校区规划征集启动。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 107
+       },
+       "minecraft:item_model": "seuraid:p107",
+       "minecraft:custom_name": {
+        "text": "第一桩拓片",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 2×2 · 传说  ·  2710 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "2005 年 3 月 24 日，新校区打下第一根桩。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 108
+       },
+       "minecraft:item_model": "seuraid:p108",
+       "minecraft:custom_name": {
+        "text": "搬迁行李签",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1040 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "2006 年 8 月，首批本科生从浦口迁入九龙湖。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 109
+       },
+       "minecraft:item_model": "seuraid:p109",
+       "minecraft:custom_name": {
+        "text": "李文正馆藏章",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×3 · 传说  ·  2170 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "2007 年，李文正图书馆在九龙湖开馆。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 110
+       },
+       "minecraft:item_model": "seuraid:p110",
+       "minecraft:custom_name": {
+        "text": "纪忠校报",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 2×2 · 传说  ·  2250 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "2008 年纪忠楼冠名典礼上，学校追忆余纪忠对母校的情谊。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 111
+       },
+       "minecraft:item_model": "seuraid:p111",
+       "minecraft:custom_name": {
+        "text": "焦廷标首演票根",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1470 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "焦廷标先生捐建的场馆，装下了许多东大人的第一次登台。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 112
+       },
+       "minecraft:item_model": "seuraid:p112",
+       "minecraft:custom_name": {
+        "text": "九曲留影",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 2×1 · 传说  ·  1800 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "桥面转弯的地方，毕业照里多了一片湖。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 113
+       },
+       "minecraft:item_model": "seuraid:p113",
+       "minecraft:custom_name": {
+        "text": "六朝松纪念章",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1730 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "以四牌楼的六朝松为灵感，纪念校区间的共同记忆。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 5,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 114
+       },
+       "minecraft:item_model": "seuraid:p114",
+       "minecraft:custom_name": {
+        "text": "周年纪念卡",
+        "color": "#ffc85d",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "纪念收藏 · 1×1 · 传说  ·  1580 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "2026 年 6 月，九龙湖校区迎来启用二十周年。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 1,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 117
+       },
+       "minecraft:item_model": "seuraid:p117",
+       "minecraft:custom_name": {
+        "text": "绝版录取通知书",
+        "color": "#ff6666",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "文书资料 · 2×1 · 至宝  ·  5180 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "兜兜转转，还是回到了这里。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ],
+       "minecraft:enchantment_glint_override": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.08
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 1,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 70
+       },
+       "minecraft:item_model": "seuraid:p070",
+       "minecraft:custom_name": {
+        "text": "免跑操券",
+        "color": "#d4a1ff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 珍藏  ·  380 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "可用于开启条件撤离点。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 1,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 92
+       },
+       "minecraft:item_model": "seuraid:p092",
+       "minecraft:custom_name": {
+        "text": "闭架书库钥匙",
+        "color": "#54bcff",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 稀有  ·  110 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "带到条件撤离点即可申请接应。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:prismarine_shard",
+     "weight": 1,
+     "modifier": {
+      "type": "minecraft:set_components",
+      "components": {
+       "minecraft:custom_data": {
+        "seu": 76
+       },
+       "minecraft:item_model": "seuraid:p076",
+       "minecraft:custom_name": {
+        "text": "快递取件码",
+        "color": "#70e5a1",
+        "italic": false
+       },
+       "minecraft:lore": [
+        {
+         "text": "票券钥匙 · 1×1 · 精选  ·  35 校园币",
+         "color": "#ebc771",
+         "italic": false
+        },
+        {
+         "text": "在东门快递站取件，奖励计入撤离结算。",
+         "color": "#92b9cb",
+         "italic": false
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.45
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:cooked_chicken",
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bread",
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_carrot",
+     "weight": 4
+    }
+   ]
+  }
+ ]
+}

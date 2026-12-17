@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page17",
+ "category": "seuraid:time",
+ "name": "六朝松纪念章",
+ "description": "以四牌楼的六朝松为灵感，纪念校区间的共同记忆。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 5,
+ "y": 2,
+ "sort_number": 17,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text17",
+   "title": "六朝松纪念章",
+   "text": "以四牌楼的六朝松为灵感，纪念校区间的共同记忆。"
+  }
+ ]
+}

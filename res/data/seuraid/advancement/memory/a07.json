@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "二十年前",
+  "description": "带出 12 件不同的周年藏品",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:book"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:memory/a06"
+}

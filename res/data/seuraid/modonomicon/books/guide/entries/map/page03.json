@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page03",
+ "category": "seuraid:map",
+ "name": "纪忠 · 模拟考场",
+ "description": "位置  X -695   Z 112   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 0,
+ "sort_number": 3,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text03",
+   "title": "纪忠 · 模拟考场",
+   "text": "位置  X -695   Z 112   /   Y 65"
+  }
+ ]
+}

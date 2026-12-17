@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "初次 · 只选正确的",
+  "description": "撤离结算时取得纪忠楼初次章",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:feather"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:combat/a01"
+}

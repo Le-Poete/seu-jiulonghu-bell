@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "留守者公寓",
+  "description": "打开房门，一件件填满属于你的房间。",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "icon": {
+   "id": "minecraft:blue_bed"
+  },
+  "frame": "task",
+  "hidden": false,
+  "background": "minecraft:gui/advancements/backgrounds/adventure"
+ }
+}

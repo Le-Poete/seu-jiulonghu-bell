@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "快递到了",
+  "description": "完成「快递到件」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:tales/a03"
+}

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "举一反三",
+  "description": "三次记录纪忠楼上空的异常",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:dragon_breath"
+  },
+  "frame": "challenge",
+  "hidden": true
+ },
+ "parent": "seuraid:echo/a03"
+}

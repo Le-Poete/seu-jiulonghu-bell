@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "初弦星图",
+  "description": "获得行动奖品「初弦星图」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:nautilus_shell"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:echo/a00"
+}

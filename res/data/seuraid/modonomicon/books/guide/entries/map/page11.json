@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page11",
+ "category": "seuraid:map",
+ "name": "桃园 · 社区工坊",
+ "description": "位置  X 1667   Z -408   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 1,
+ "sort_number": 11,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text11",
+   "title": "桃园 · 社区工坊",
+   "text": "位置  X 1667   Z -408   /   Y 65"
+  }
+ ]
+}

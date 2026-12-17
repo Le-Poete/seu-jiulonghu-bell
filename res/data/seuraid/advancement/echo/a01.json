@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "抓住星光",
+  "description": "首次成功完成穹顶来信",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:echo_shard"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:echo/a00"
+}

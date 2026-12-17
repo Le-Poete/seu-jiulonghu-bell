@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "熟悉的拐角",
+  "description": "实地走访 35 个房间",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:oak_door"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:roads/a10"
+}

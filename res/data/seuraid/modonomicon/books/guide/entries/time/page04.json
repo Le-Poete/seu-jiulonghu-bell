@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page04",
+ "category": "seuraid:time",
+ "name": "孟芳书签",
+ "description": "1923 年，孟芳图书馆落成。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 4,
+ "y": 0,
+ "sort_number": 4,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text04",
+   "title": "孟芳书签",
+   "text": "1923 年，孟芳图书馆落成。"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page00",
+ "category": "seuraid:rules",
+ "name": "第一封信",
+ "description": "按 J 查看委托。右键金台或输入 /jl 选择出击。搜一只金扣容器，到绿色出口停满十秒。首项任务决定自动选路，可从地图图标改选。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 0,
+ "y": 0,
+ "sort_number": 0,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text00",
+   "title": "第一封信",
+   "text": "按 J 查看委托。右键金台或输入 /jl 选择出击。搜一只金扣容器，到绿色出口停满十秒。首项任务决定自动选路，可从地图图标改选。"
+  }
+ ]
+}

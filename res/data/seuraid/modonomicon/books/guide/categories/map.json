@@ -1,0 +1,9 @@
+{
+ "name": "校园索引",
+ "description": "九龙湖 · 铃响之前",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "sort_number": 1,
+ "display_mode": "index"
+}

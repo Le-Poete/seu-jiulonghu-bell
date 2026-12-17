@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page45",
+ "category": "seuraid:map",
+ "name": "九龙湖水灵",
+ "description": "位置  X -490   Z 62   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 7,
+ "sort_number": 45,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text45",
+   "title": "九龙湖水灵",
+   "text": "位置  X -490   Z 62   /   Y 65"
+  }
+ ]
+}

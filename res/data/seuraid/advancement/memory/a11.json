@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "六朝松纪念章",
+  "description": "收藏「六朝松纪念章」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:gold_nugget"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:memory/a10"
+}

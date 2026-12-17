@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page30",
+ "category": "seuraid:map",
+ "name": "钟山 · 书画室",
+ "description": "位置  X -1131   Z -558   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 5,
+ "sort_number": 30,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text30",
+   "title": "钟山 · 书画室",
+   "text": "位置  X -1131   Z -558   /   Y 65"
+  }
+ ]
+}

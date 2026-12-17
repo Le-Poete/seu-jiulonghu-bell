@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "两江旧印",
+  "description": "完成第 2 次路碑拓印",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:feather"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:memory/a01"
+}

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "铃响十回",
+  "description": "成功撤离的行动中累计驱散 10 只异怪",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:bell"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:combat/a00"
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page01",
+ "category": "seuraid:rules",
+ "name": "搜与撤",
+ "description": "每局 20 分钟。右键金扣容器翻找，灰扣表示搜过。右键拿起桌面、摊位和沿路的散落物。走入绿环后连续停留 10 秒。条件撤离需要闭架书库钥匙或免跑操券。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 1,
+ "y": 0,
+ "sort_number": 1,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text01",
+   "title": "搜与撤",
+   "text": "每局 20 分钟。右键金扣容器翻找，灰扣表示搜过。右键拿起桌面、摊位和沿路的散落物。走入绿环后连续停留 10 秒。条件撤离需要闭架书库钥匙或免跑操券。"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page04",
+ "category": "seuraid:rules",
+ "name": "寻宝线索",
+ "description": "留心书架后、座椅背面与摊位旁。找齐三江、两江、南高、南工四处拓印能获得一枚特别的印章。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 4,
+ "y": 0,
+ "sort_number": 4,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text04",
+   "title": "寻宝线索",
+   "text": "留心书架后、座椅背面与摊位旁。找齐三江、两江、南高、南工四处拓印能获得一枚特别的印章。"
+  }
+ ]
+}

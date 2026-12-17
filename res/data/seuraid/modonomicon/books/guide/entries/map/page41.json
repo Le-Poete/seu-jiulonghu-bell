@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page41",
+ "category": "seuraid:map",
+ "name": "桃园北",
+ "description": "位置  X 1240   Z -533   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 6,
+ "sort_number": 41,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text41",
+   "title": "桃园北",
+   "text": "位置  X 1240   Z -533   /   Y 65"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page12",
+ "category": "seuraid:time",
+ "name": "搬迁行李签",
+ "description": "2006 年 8 月，首批本科生从浦口迁入九龙湖。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 0,
+ "y": 2,
+ "sort_number": 12,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text12",
+   "title": "搬迁行李签",
+   "text": "2006 年 8 月，首批本科生从浦口迁入九龙湖。"
+  }
+ ]
+}

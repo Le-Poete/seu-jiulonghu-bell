@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page46",
+ "category": "seuraid:map",
+ "name": "跑操大魔王",
+ "description": "位置  X 1403   Z 170   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 7,
+ "sort_number": 46,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text46",
+   "title": "跑操大魔王",
+   "text": "位置  X 1403   Z 170   /   Y 65"
+  }
+ ]
+}

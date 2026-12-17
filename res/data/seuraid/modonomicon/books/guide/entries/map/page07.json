@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page07",
+ "category": "seuraid:map",
+ "name": "梅园 · 夜宵窗口",
+ "description": "位置  X 1353   Z 883   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 1,
+ "y": 1,
+ "sort_number": 7,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text07",
+   "title": "梅园 · 夜宵窗口",
+   "text": "位置  X 1353   Z 883   /   Y 65"
+  }
+ ]
+}

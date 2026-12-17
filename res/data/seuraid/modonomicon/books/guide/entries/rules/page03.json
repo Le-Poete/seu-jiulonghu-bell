@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page03",
+ "category": "seuraid:rules",
+ "name": "末班校车",
+ "description": "一卡通在局内拾取。到金色站牌选择远端站点，在站台范围内等候发车。每两分钟一班，每局最多乘坐一次。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 3,
+ "y": 0,
+ "sort_number": 3,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text03",
+   "title": "末班校车",
+   "text": "一卡通在局内拾取。到金色站牌选择远端站点，在站台范围内等候发车。每两分钟一班，每局最多乘坐一次。"
+  }
+ ]
+}

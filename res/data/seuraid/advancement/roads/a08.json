@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "走完一圈",
+  "description": "完成四条路线共八个方向的常规撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:recovery_compass"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:roads/a07"
+}

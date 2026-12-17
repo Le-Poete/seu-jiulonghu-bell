@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "绝境逢生",
+  "description": "极限难度撤离 5 次",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:clock"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:hard/a07"
+}

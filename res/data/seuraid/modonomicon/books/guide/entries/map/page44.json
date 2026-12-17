@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page44",
+ "category": "seuraid:map",
+ "name": "期末周之王",
+ "description": "位置  X -700   Z 202   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 7,
+ "sort_number": 44,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text44",
+   "title": "期末周之王",
+   "text": "位置  X -700   Z 202   /   Y 65"
+  }
+ ]
+}

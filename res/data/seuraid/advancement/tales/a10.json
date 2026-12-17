@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "车棚有回声",
+  "description": "完成「拆下车铃」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "goal",
+  "hidden": true
+ },
+ "parent": "seuraid:tales/a09"
+}

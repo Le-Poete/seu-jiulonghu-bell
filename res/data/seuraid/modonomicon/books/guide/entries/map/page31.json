@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page31",
+ "category": "seuraid:map",
+ "name": "校医院 · 恢复室",
+ "description": "位置  X 1004   Z -1084   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 1,
+ "y": 5,
+ "sort_number": 31,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text31",
+   "title": "校医院 · 恢复室",
+   "text": "位置  X 1004   Z -1084   /   Y 65"
+  }
+ ]
+}

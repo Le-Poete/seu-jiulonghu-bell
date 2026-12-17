@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "请再唱一首",
+  "description": "完成「毕业歌会返场」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:tales/a00"
+}

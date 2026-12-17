@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page09",
+ "category": "seuraid:rules",
+ "name": "我的公寓",
+ "description": "完成主线第二项，点 /jl 里的蓝床。进入后右键展柜，选位，再点下方实物。主线第 8、16、24 项开放新房。展品与仓库均独立保存。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 3,
+ "y": 1,
+ "sort_number": 9,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text09",
+   "title": "我的公寓",
+   "text": "完成主线第二项，点 /jl 里的蓝床。进入后右键展柜，选位，再点下方实物。主线第 8、16、24 项开放新房。展品与仓库均独立保存。"
+  }
+ ]
+}

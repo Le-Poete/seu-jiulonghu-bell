@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page01",
+ "category": "seuraid:time",
+ "name": "两江藏书票",
+ "description": "从三江到两江，学堂里的书架一排排延伸。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 1,
+ "y": 0,
+ "sort_number": 1,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text01",
+   "title": "两江藏书票",
+   "text": "从三江到两江，学堂里的书架一排排延伸。"
+  }
+ ]
+}

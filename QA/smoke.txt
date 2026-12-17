@@ -1,0 +1,18 @@
+CHECK OK schema
+CHECK OK 280 loot
+CHECK OK native advancements 10
+CHECK screen net.minecraft.client.gui.screens.inventory.ContainerScreen@dd9c37
+CHECK screen net.minecraft.client.gui.screens.inventory.ContainerScreen@4f3551c1
+CHECK screen net.minecraft.client.gui.screens.inventory.ContainerScreen@4cdedf52
+CHECK OK deploy
+CHECK OK lootr
+CHECK OK medicine
+CHECK OK story1
+CHECK OK new item
+CHECK OK apartment
+CHECK OK inside
+CHECK OK display
+CHECK screen null
+CHECK OK take
+CHECK OK return
+CHECK FINISH 13

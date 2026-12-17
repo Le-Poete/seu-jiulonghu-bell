@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page15",
+ "category": "seuraid:map",
+ "name": "兰园 · 共享洗衣房",
+ "description": "位置  X 1270   Z -1041   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 2,
+ "sort_number": 15,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text15",
+   "title": "兰园 · 共享洗衣房",
+   "text": "位置  X 1270   Z -1041   /   Y 65"
+  }
+ ]
+}

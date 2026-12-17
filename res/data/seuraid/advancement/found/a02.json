@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "另一个抽屉",
+  "description": "拾光册点亮 30 件物资",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:amethyst_shard"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:found/a01"
+}

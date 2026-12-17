@@ -1,0 +1,61 @@
+{
+ "id": "seu1",
+ "displayName": "&6期末周之王",
+ "health": 92,
+ "armor": 2,
+ "speed": 0.19,
+ "knockbackResistance": 0.6,
+ "attackDamage": 2.5,
+ "movement": "side",
+ "baseEntity": "custom",
+ "scale": 1.12,
+ "reach": 0.0,
+ "bossBar": {
+  "color": "GREEN",
+  "overlay": "PROGRESS"
+ },
+ "skin": {
+  "type": "file",
+  "value": "seu1.png",
+  "slim": false
+ },
+ "equipment": {},
+ "phases": [
+  {
+   "hpThresholdPercent": 1.0,
+   "speedMultiplier": 1.0,
+   "damageMultiplier": 1.0,
+   "meleeDamageMultiplier": 1.0,
+   "abilityDamageMultiplier": 1.0,
+   "abilities": [],
+   "minions": []
+  },
+  {
+   "hpThresholdPercent": 0.5,
+   "speedMultiplier": 1.1,
+   "damageMultiplier": 1.04,
+   "meleeDamageMultiplier": 1.0,
+   "abilityDamageMultiplier": 1.0,
+   "abilities": [],
+   "minions": [],
+   "transitionMessage": "&a加试开始，请注意题目",
+   "transitionSound": "minecraft:block.amethyst_block.chime",
+   "transitionParticle": "minecraft:enchant"
+  }
+ ],
+ "loot": [],
+ "damageFactionAllies": false,
+ "targetFactionAllies": false,
+ "damageOwnGroup": false,
+ "idleTimeout": 150,
+ "idleAction": "despawn",
+ "idleHealAmount": 2.0,
+ "idleHealInterval": 40,
+ "preFightDialogue": [],
+ "dialogueLineDelay": 60,
+ "preDeathDialogue": [],
+ "preDeathDialogueDelay": 40,
+ "antiCheese": {
+  "destroyVehicles": true
+ }
+}

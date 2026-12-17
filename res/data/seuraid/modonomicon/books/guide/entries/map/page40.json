@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page40",
+ "category": "seuraid:map",
+ "name": "梅园食堂",
+ "description": "位置  X 1218   Z 966   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 6,
+ "sort_number": 40,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text40",
+   "title": "梅园食堂",
+   "text": "位置  X 1218   Z 966   /   Y 65"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "没惊动谁",
+  "description": "不击杀撤离 10 次",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:clock"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:hard/a01"
+}

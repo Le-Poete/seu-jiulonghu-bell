@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page05",
+ "category": "seuraid:rules",
+ "name": "挑战",
+ "description": "紫晶台唤醒首领。留意提示并完成场地互动，奖励只在成功撤离后登记。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 5,
+ "y": 0,
+ "sort_number": 5,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text05",
+   "title": "挑战",
+   "text": "紫晶台唤醒首领。留意提示并完成场地互动，奖励只在成功撤离后登记。"
+  }
+ ]
+}

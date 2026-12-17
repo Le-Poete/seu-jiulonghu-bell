@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page10",
+ "category": "seuraid:map",
+ "name": "桃园 · 车协宿舍",
+ "description": "位置  X 1525   Z -318   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 1,
+ "sort_number": 10,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text10",
+   "title": "桃园 · 车协宿舍",
+   "text": "位置  X 1525   Z -318   /   Y 65"
+  }
+ ]
+}

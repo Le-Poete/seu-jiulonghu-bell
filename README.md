@@ -1,0 +1,44 @@
+# 九龙湖 · 铃响之前
+
+东南大学九龙湖校区的 Minecraft 离线单人搜打撤项目。2.0 首测版收录第一卷《第七个夜晚》，包含 180 封委托、280 种物资和 120 项原版进度。
+
+[社团 Wiki](docs/wiki/00-首页.md) · [游玩说明](player.txt) · [维护手册](README_zh.md) · [首测记录](QA/测试记录.md)
+
+## 从哪里开始
+
+| 想改什么 | 文件 |
+| --- | --- |
+| 任务、台词、回信和奖励 | [写信手册](story/创作手册.md)、[六份任务原稿](story/) |
+| 物资、占格、价格 | [物资表](res/prizes.json)、[战利品表](res/data/seuraid/loot_table/) |
+| 对局判定、成长和公寓 | [Bell.java](production/Bell.java) |
+| 行囊和委托界面 | [CargoPanel.java](production/CargoPanel.java)、[Letters.java](production/Letters.java) |
+| 房间、搜刮点与室内陈设 | [点位](res/jiulong.json)、[陈设](res/interiors.json) |
+| 模组版本和默认配置 | [版本清单](docs/模组版本.csv)、[发行配置快照](pack/) |
+
+## 在本地核对内容
+
+在仓库根目录使用 Python 3.12。第一条命令核对原稿、任务依赖与掉落来源，第二条生成离线地图。两条命令均无需安装游戏。
+
+```powershell
+python -B story/build.py --check
+python -B tools/loot/atlas20.py
+```
+
+修改 `.story` 后先运行 `python -B story/build.py`，再运行上面的校验命令。提交时请一并保留生成的 `res/quests.json`。Wiki 是首测时的文档快照，文字修改不会自动改变游戏规则。
+
+## 构建整合包
+
+使用 Java 25、Minecraft 26.3、NeoForge 26.3.0.119。请在仓库外准备同版社团底包 `SEU_Bell_2.0_26.3.mrpack`。只更新任务时使用第一条命令。重编核心时使用第二条，还需要 JDK 25 和本机编译类路径。详见[维护手册](README_zh.md)。
+
+```powershell
+python -B team_update.py "..\SEU_Bell_2.0_26.3.mrpack" story01
+python -B rebuild.py "..\SEU_Bell_2.0_26.3.mrpack" "..\classpath.txt" core01
+```
+
+两个脚本均在底包旁生成新文件，并沿用底包中的校园存档、配置与外部模组清单。`pack/` 用作版本对照，脚本不会自动将此处的修改写入新包。仓库不含世界存档、游戏客户端、外部模组 JAR 和本机类路径。
+
+## 协作
+
+提交修改时请注明委托或物资编号、改动原因和复测步骤。使用独立的测试世界。公开分发前请核对地图、模组和素材授权。
+
+地理数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，采用 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)。本项目为非官方校园作品。

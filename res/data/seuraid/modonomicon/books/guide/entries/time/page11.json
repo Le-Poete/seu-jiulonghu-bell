@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page11",
+ "category": "seuraid:time",
+ "name": "第一桩拓片",
+ "description": "2005 年 3 月 24 日，新校区打下第一根桩。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 5,
+ "y": 1,
+ "sort_number": 11,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text11",
+   "title": "第一桩拓片",
+   "text": "2005 年 3 月 24 日，新校区打下第一根桩。"
+  }
+ ]
+}

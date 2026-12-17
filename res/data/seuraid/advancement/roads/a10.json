@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "楼层索引",
+  "description": "实地走访 20 个房间",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:oak_door"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:roads/a09"
+}

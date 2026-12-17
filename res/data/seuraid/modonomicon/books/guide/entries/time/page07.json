@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page07",
+ "category": "seuraid:time",
+ "name": "杨廷宝图纸筒",
+ "description": "1933 年，杨廷宝、朱彬等参与中央大学图书馆扩建。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 1,
+ "y": 1,
+ "sort_number": 7,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text07",
+   "title": "杨廷宝图纸筒",
+   "text": "1933 年，杨廷宝、朱彬等参与中央大学图书馆扩建。"
+  }
+ ]
+}

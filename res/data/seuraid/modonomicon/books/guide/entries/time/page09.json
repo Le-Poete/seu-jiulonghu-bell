@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page09",
+ "category": "seuraid:time",
+ "name": "复名纪念封",
+ "description": "1988 年 5 月，学校恢复东南大学校名。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 3,
+ "y": 1,
+ "sort_number": 9,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text09",
+   "title": "复名纪念封",
+   "text": "1988 年 5 月，学校恢复东南大学校名。"
+  }
+ ]
+}

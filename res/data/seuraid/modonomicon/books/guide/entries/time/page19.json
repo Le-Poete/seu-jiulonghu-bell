@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page19",
+ "category": "seuraid:time",
+ "name": "止于至善金印",
+ "description": "在三江、两江、南高、南工四块路碑上依次拓印。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 1,
+ "y": 3,
+ "sort_number": 19,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text19",
+   "title": "止于至善金印",
+   "text": "在三江、两江、南高、南工四块路碑上依次拓印。"
+  }
+ ]
+}

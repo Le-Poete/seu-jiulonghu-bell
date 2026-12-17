@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "科研联合组的朋友",
+  "description": "在科研联合组达到可靠声望",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:name_tag"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:ties/a01"
+}

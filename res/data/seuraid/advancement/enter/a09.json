@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "有些事会留下",
+  "description": "带着失败记录再次出发并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:heart_of_the_sea"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:enter/a00"
+}

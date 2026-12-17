@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page19",
+ "category": "seuraid:map",
+ "name": "东门 · 末班快递",
+ "description": "位置  X 1110   Z 519   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 1,
+ "y": 3,
+ "sort_number": 19,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text19",
+   "title": "东门 · 末班快递",
+   "text": "位置  X 1110   Z 519   /   Y 65"
+  }
+ ]
+}

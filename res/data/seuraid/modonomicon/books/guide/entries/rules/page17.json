@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page17",
+ "category": "seuraid:rules",
+ "name": "校医的药包",
+ "description": "右键翻找白色急救箱。打开 E 选中敷贴、绷带等医疗物资，点击治疗，间隔八秒。食物可补充饥饿。",
+ "icon": {
+  "id": "minecraft:honey_bottle"
+ },
+ "x": 17,
+ "y": 0,
+ "sort_number": 17,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text17",
+   "title": "校医的药包",
+   "text": "右键翻找白色急救箱。打开 E 选中敷贴、绷带等医疗物资，点击治疗，间隔八秒。食物可补充饥饿。"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.npy binary
+*.bin binary
+*.csv -text
+res/** -text
+production/** -text
+pack/** -text

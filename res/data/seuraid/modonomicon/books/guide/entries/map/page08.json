@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page08",
+ "category": "seuraid:map",
+ "name": "梅园 · 宿舍客厅",
+ "description": "位置  X 1468   Z 973   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 1,
+ "sort_number": 8,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text08",
+   "title": "梅园 · 宿舍客厅",
+   "text": "位置  X 1468   Z 973   /   Y 65"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page23",
+ "category": "seuraid:map",
+ "name": "计算机楼 · 机房",
+ "description": "位置  X -190   Z 810   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 3,
+ "sort_number": 23,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text23",
+   "title": "计算机楼 · 机房",
+   "text": "位置  X -190   Z 810   /   Y 65"
+  }
+ ]
+}

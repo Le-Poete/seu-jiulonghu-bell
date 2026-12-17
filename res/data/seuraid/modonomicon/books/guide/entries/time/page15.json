@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page15",
+ "category": "seuraid:time",
+ "name": "焦廷标首演票根",
+ "description": "焦廷标先生捐建的场馆，装下了许多东大人的第一次登台。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 3,
+ "y": 2,
+ "sort_number": 15,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text15",
+   "title": "焦廷标首演票根",
+   "text": "焦廷标先生捐建的场馆，装下了许多东大人的第一次登台。"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+CHECK OK resume active
+CHECK OK resume case
+CHECK OK resume display
+CHECK OK resume finish
+CHECK FINISH 4

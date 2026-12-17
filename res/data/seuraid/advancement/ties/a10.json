@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "八方会签",
+  "description": "各方委托均完成三项",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:paper"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:ties/a09"
+}

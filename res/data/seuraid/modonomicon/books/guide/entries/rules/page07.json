@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page07",
+ "category": "seuraid:rules",
+ "name": "穹顶来信",
+ "description": "面板左下角出击。南门前往大草坪，站在中央激活，按引导逐个停留 2.5 秒。150 秒内回主盘站定 10 秒接应。90 秒内归位升级奖品，接应时累计潜行 5 秒可收密信。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 1,
+ "y": 1,
+ "sort_number": 7,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text07",
+   "title": "穹顶来信",
+   "text": "面板左下角出击。南门前往大草坪，站在中央激活，按引导逐个停留 2.5 秒。150 秒内回主盘站定 10 秒接应。90 秒内归位升级奖品，接应时累计潜行 5 秒可收密信。"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page05",
+ "category": "seuraid:map",
+ "name": "纪忠 · 失物招领",
+ "description": "位置  X -782   Z 64   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 5,
+ "y": 0,
+ "sort_number": 5,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text05",
+   "title": "纪忠 · 失物招领",
+   "text": "位置  X -782   Z 64   /   Y 65"
+  }
+ ]
+}

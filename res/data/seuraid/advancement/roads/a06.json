@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "梅园的晚风",
+  "description": "从梅园完成撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:map"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:roads/a05"
+}

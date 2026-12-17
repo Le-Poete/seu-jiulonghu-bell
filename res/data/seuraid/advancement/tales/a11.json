@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "盘点结束",
+  "description": "完成「橘园盘点」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "challenge",
+  "hidden": true
+ },
+ "parent": "seuraid:tales/a10"
+}

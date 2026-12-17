@@ -1,0 +1,61 @@
+{
+ "id": "seu2",
+ "displayName": "&6九龙湖水灵",
+ "health": 100,
+ "armor": 2,
+ "speed": 0.2,
+ "knockbackResistance": 0.6,
+ "attackDamage": 3,
+ "movement": "side",
+ "baseEntity": "custom",
+ "scale": 1.12,
+ "reach": 0.0,
+ "bossBar": {
+  "color": "PURPLE",
+  "overlay": "PROGRESS"
+ },
+ "skin": {
+  "type": "file",
+  "value": "seu2.png",
+  "slim": false
+ },
+ "equipment": {},
+ "phases": [
+  {
+   "hpThresholdPercent": 1.0,
+   "speedMultiplier": 1.0,
+   "damageMultiplier": 1.0,
+   "meleeDamageMultiplier": 1.0,
+   "abilityDamageMultiplier": 1.0,
+   "abilities": [],
+   "minions": []
+  },
+  {
+   "hpThresholdPercent": 0.5,
+   "speedMultiplier": 1.12,
+   "damageMultiplier": 1.04,
+   "meleeDamageMultiplier": 1.0,
+   "abilityDamageMultiplier": 1.0,
+   "abilities": [],
+   "minions": [],
+   "transitionMessage": "&d潮水变向，倒影浮现",
+   "transitionSound": "minecraft:block.amethyst_block.chime",
+   "transitionParticle": "minecraft:enchant"
+  }
+ ],
+ "loot": [],
+ "damageFactionAllies": false,
+ "targetFactionAllies": false,
+ "damageOwnGroup": false,
+ "idleTimeout": 150,
+ "idleAction": "despawn",
+ "idleHealAmount": 2.0,
+ "idleHealInterval": 40,
+ "preFightDialogue": [],
+ "dialogueLineDelay": 60,
+ "preDeathDialogue": [],
+ "preDeathDialogueDelay": 40,
+ "antiCheese": {
+  "destroyVehicles": true
+ }
+}

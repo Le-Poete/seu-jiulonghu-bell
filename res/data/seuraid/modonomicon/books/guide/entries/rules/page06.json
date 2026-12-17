@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page06",
+ "category": "seuraid:rules",
+ "name": "收纳",
+ "description": "E 打开行囊。右键容器，在右侧等翻找完成，提前关窗会中断。校园物资可拖入背包，R 旋转，F 保护，X 卸下。普通补给限九格快捷栏。B 只在局外使用。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 0,
+ "y": 1,
+ "sort_number": 6,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text06",
+   "title": "收纳",
+   "text": "E 打开行囊。右键容器，在右侧等翻找完成，提前关窗会中断。校园物资可拖入背包，R 旋转，F 保护，X 卸下。普通补给限九格快捷栏。B 只在局外使用。"
+  }
+ ]
+}

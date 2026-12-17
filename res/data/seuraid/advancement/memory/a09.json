@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "三江筹学笺",
+  "description": "收藏「三江筹学笺」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:gold_nugget"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:memory/a00"
+}

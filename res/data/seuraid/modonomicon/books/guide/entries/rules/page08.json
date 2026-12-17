@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page08",
+ "category": "seuraid:rules",
+ "name": "九曲回潮",
+ "description": "面板右下角出击。钟山书院到九曲桥。进入暗房后限时 100 秒。退潮在铜框内站定 1.5 秒，原地潜行 1.5 秒封存或继续。第三片自动封存。奖品占 2、4 或 6 格，必须带出。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 2,
+ "y": 1,
+ "sort_number": 8,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text08",
+   "title": "九曲回潮",
+   "text": "面板右下角出击。钟山书院到九曲桥。进入暗房后限时 100 秒。退潮在铜框内站定 1.5 秒，原地潜行 1.5 秒封存或继续。第三片自动封存。奖品占 2、4 或 6 格，必须带出。"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "联合保管人",
+  "description": "完成联合保管委托",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:ender_chest"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:ties/a10"
+}

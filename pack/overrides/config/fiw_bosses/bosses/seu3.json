@@ -1,0 +1,61 @@
+{
+ "id": "seu3",
+ "displayName": "&6跑操大魔王",
+ "health": 112,
+ "armor": 2,
+ "speed": 0.215,
+ "knockbackResistance": 0.6,
+ "attackDamage": 3.5,
+ "movement": "side",
+ "baseEntity": "custom",
+ "scale": 1.12,
+ "reach": 0.0,
+ "bossBar": {
+  "color": "YELLOW",
+  "overlay": "PROGRESS"
+ },
+ "skin": {
+  "type": "file",
+  "value": "seu3.png",
+  "slim": false
+ },
+ "equipment": {},
+ "phases": [
+  {
+   "hpThresholdPercent": 1.0,
+   "speedMultiplier": 1.0,
+   "damageMultiplier": 1.0,
+   "meleeDamageMultiplier": 1.0,
+   "abilityDamageMultiplier": 1.0,
+   "abilities": [],
+   "minions": []
+  },
+  {
+   "hpThresholdPercent": 0.5,
+   "speedMultiplier": 1.15,
+   "damageMultiplier": 1.04,
+   "meleeDamageMultiplier": 1.0,
+   "abilityDamageMultiplier": 1.0,
+   "abilities": [],
+   "minions": [],
+   "transitionMessage": "&6最后冲刺，跟紧节奏",
+   "transitionSound": "minecraft:block.amethyst_block.chime",
+   "transitionParticle": "minecraft:enchant"
+  }
+ ],
+ "loot": [],
+ "damageFactionAllies": false,
+ "targetFactionAllies": false,
+ "damageOwnGroup": false,
+ "idleTimeout": 150,
+ "idleAction": "despawn",
+ "idleHealAmount": 2.0,
+ "idleHealInterval": 40,
+ "preFightDialogue": [],
+ "dialogueLineDelay": 60,
+ "preDeathDialogue": [],
+ "preDeathDialogueDelay": 40,
+ "antiCheese": {
+  "destroyVehicles": true
+ }
+}

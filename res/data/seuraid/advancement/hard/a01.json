@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "悄悄走过",
+  "description": "不击杀撤离 1 次",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:clock"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:hard/a00"
+}

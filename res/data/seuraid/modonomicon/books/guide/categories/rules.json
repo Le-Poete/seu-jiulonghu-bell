@@ -1,0 +1,9 @@
+{
+ "name": "出击指南",
+ "description": "九龙湖 · 铃响之前",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "sort_number": 0,
+ "display_mode": "index"
+}

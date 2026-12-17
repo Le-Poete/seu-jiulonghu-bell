@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page14",
+ "category": "seuraid:time",
+ "name": "纪忠校报",
+ "description": "2008 年纪忠楼冠名典礼上，学校追忆余纪忠对母校的情谊。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 2,
+ "y": 2,
+ "sort_number": 14,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text14",
+   "title": "纪忠校报",
+   "text": "2008 年纪忠楼冠名典礼上，学校追忆余纪忠对母校的情谊。"
+  }
+ ]
+}

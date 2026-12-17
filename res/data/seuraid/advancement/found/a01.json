@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "鼓起来的口袋",
+  "description": "拾光册点亮 8 件物资",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:amethyst_shard"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:found/a00"
+}

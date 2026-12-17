@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "跑完就回家",
+  "description": "完成「还差一次跑操」并撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:note_block"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:tales/a01"
+}

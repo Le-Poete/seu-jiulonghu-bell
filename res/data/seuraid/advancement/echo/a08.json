@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "返潮样片",
+  "description": "获得行动奖品「返潮样片」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:nautilus_shell"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:echo/a07"
+}

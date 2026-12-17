@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page42",
+ "category": "seuraid:map",
+ "name": "南工南路",
+ "description": "位置  X -209   Z 1032   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 7,
+ "sort_number": 42,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text42",
+   "title": "南工南路",
+   "text": "位置  X -209   Z 1032   /   Y 65"
+  }
+ ]
+}

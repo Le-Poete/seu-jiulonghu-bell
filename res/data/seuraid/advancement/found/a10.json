@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "总有新抽屉",
+  "description": "撤离局搜过 150 个不同容器点位",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:chest"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:found/a09"
+}

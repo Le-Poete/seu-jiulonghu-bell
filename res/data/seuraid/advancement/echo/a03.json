@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "谁在写字",
+  "description": "在纪忠楼发现巨翼掠过的前兆",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:feather"
+  },
+  "frame": "task",
+  "hidden": true
+ },
+ "parent": "seuraid:echo/a02"
+}

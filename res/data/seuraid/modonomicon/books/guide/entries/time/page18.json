@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page18",
+ "category": "seuraid:time",
+ "name": "周年纪念卡",
+ "description": "2026 年 6 月，九龙湖校区迎来启用二十周年。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 0,
+ "y": 3,
+ "sort_number": 18,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text18",
+   "title": "周年纪念卡",
+   "text": "2026 年 6 月，九龙湖校区迎来启用二十周年。"
+  }
+ ]
+}

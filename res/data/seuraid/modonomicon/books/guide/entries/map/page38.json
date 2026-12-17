@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page38",
+ "category": "seuraid:map",
+ "name": "教学区",
+ "description": "位置  X 784   Z 245   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 6,
+ "sort_number": 38,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text38",
+   "title": "教学区",
+   "text": "位置  X 784   Z 245   /   Y 65"
+  }
+ ]
+}

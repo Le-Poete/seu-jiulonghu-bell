@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page06",
+ "category": "seuraid:map",
+ "name": "梅园 · 百变厨房",
+ "description": "位置  X 1244   Z 826   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 1,
+ "sort_number": 6,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text06",
+   "title": "梅园 · 百变厨房",
+   "text": "位置  X 1244   Z 826   /   Y 65"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page04",
+ "category": "seuraid:map",
+ "name": "纪忠 · 讲义室",
+ "description": "位置  X -635   Z 142   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 0,
+ "sort_number": 4,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text04",
+   "title": "纪忠 · 讲义室",
+   "text": "位置  X -635   Z 142   /   Y 65"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "吴健雄光谱卡",
+  "description": "收藏「吴健雄光谱卡」",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:gold_nugget"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:memory/a09"
+}

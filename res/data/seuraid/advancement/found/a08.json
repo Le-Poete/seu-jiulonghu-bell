@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "露天考古学家",
+  "description": "撤离局累计拾取 200 件散落物",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:bundle"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:found/a07"
+}

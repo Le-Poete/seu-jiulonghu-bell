@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "属于自己的答案",
+  "description": "完成至少 30 项校园支线",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:lantern"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:home/a10"
+}

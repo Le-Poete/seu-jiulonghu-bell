@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page16",
+ "category": "seuraid:rules",
+ "name": "长途冲刺",
+ "description": "在穿校主干路上冲刺三秒获得移动加速。交战时解除。刷一卡通可乘一次校车，站点不能直接到撤离点。",
+ "icon": {
+  "id": "minecraft:leather_boots"
+ },
+ "x": 16,
+ "y": 0,
+ "sort_number": 16,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text16",
+   "title": "长途冲刺",
+   "text": "在穿校主干路上冲刺三秒获得移动加速。交战时解除。刷一卡通可乘一次校车，站点不能直接到撤离点。"
+  }
+ ]
+}

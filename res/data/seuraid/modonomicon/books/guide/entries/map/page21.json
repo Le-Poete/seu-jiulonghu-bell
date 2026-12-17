@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page21",
+ "category": "seuraid:map",
+ "name": "体育馆 · 冠军展厅",
+ "description": "位置  X 1491   Z 309   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 3,
+ "sort_number": 21,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text21",
+   "title": "体育馆 · 冠军展厅",
+   "text": "位置  X 1491   Z 309   /   Y 65"
+  }
+ ]
+}

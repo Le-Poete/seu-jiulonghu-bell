@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page27",
+ "category": "seuraid:map",
+ "name": "教八 · 打印店",
+ "description": "位置  X 917   Z -190   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 3,
+ "y": 4,
+ "sort_number": 27,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text27",
+   "title": "教八 · 打印店",
+   "text": "位置  X 917   Z -190   /   Y 65"
+  }
+ ]
+}

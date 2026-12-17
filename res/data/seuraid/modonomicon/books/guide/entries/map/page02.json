@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page02",
+ "category": "seuraid:map",
+ "name": "中庭借阅台",
+ "description": "位置  X 117   Z -4   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 0,
+ "sort_number": 2,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text02",
+   "title": "中庭借阅台",
+   "text": "位置  X 117   Z -4   /   Y 65"
+  }
+ ]
+}

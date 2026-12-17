@@ -1,0 +1,8 @@
+version:5023
+lang:zh_cn
+renderDistance:10
+simulationDistance:6
+tutorialStep:none
+showSubtitles:false
+skipMultiplayerWarning:true
+onboardAccessibility:false

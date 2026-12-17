@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page28",
+ "category": "seuraid:map",
+ "name": "工科 · 课程设计展",
+ "description": "位置  X -513   Z 776   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 4,
+ "y": 4,
+ "sort_number": 28,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text28",
+   "title": "工科 · 课程设计展",
+   "text": "位置  X -513   Z 776   /   Y 65"
+  }
+ ]
+}

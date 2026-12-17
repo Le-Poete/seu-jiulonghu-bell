@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page02",
+ "category": "seuraid:rules",
+ "name": "安全箱",
+ "description": "按 F 存入。初始 1×2。第一章及后勤一项解锁 2×2，第三章及后勤三项解锁 2×3。八方联合保管可得 3×3。3×4 仅留给社团活动。不可存一卡通、专场奖品、装备与容器。",
+ "icon": {
+  "id": "minecraft:clock"
+ },
+ "x": 2,
+ "y": 0,
+ "sort_number": 2,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text02",
+   "title": "安全箱",
+   "text": "按 F 存入。初始 1×2。第一章及后勤一项解锁 2×2，第三章及后勤三项解锁 2×3。八方联合保管可得 3×3。3×4 仅留给社团活动。不可存一卡通、专场奖品、装备与容器。"
+  }
+ ]
+}

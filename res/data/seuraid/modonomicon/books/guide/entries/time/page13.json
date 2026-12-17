@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page13",
+ "category": "seuraid:time",
+ "name": "李文正馆藏章",
+ "description": "2007 年，李文正图书馆在九龙湖开馆。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 1,
+ "y": 2,
+ "sort_number": 13,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text13",
+   "title": "李文正馆藏章",
+   "text": "2007 年，李文正图书馆在九龙湖开馆。"
+  }
+ ]
+}

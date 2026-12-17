@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "一周平安",
+  "description": "完成 7 连续撤离",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:golden_apple"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:hard/a09"
+}

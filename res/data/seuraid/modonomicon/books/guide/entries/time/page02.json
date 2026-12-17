@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page02",
+ "category": "seuraid:time",
+ "name": "南高校刊",
+ "description": "1915 年，南京高等师范学校创办于两江旧址。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 2,
+ "y": 0,
+ "sort_number": 2,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text02",
+   "title": "南高校刊",
+   "text": "1915 年，南京高等师范学校创办于两江旧址。"
+  }
+ ]
+}

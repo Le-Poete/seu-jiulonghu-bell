@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page32",
+ "category": "seuraid:map",
+ "name": "信息 · 电子实验室",
+ "description": "位置  X 680   Z -847   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 2,
+ "y": 5,
+ "sort_number": 32,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text32",
+   "title": "信息 · 电子实验室",
+   "text": "位置  X 680   Z -847   /   Y 65"
+  }
+ ]
+}

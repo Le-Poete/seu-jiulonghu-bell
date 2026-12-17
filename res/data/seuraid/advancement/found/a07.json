@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "谁落下的",
+  "description": "撤离局累计拾取 120 件散落物",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:bundle"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:found/a06"
+}

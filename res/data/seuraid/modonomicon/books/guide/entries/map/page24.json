@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page24",
+ "category": "seuraid:map",
+ "name": "软件楼 · 通宵工作室",
+ "description": "位置  X -190   Z 903   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 4,
+ "sort_number": 24,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text24",
+   "title": "软件楼 · 通宵工作室",
+   "text": "位置  X -190   Z 903   /   Y 65"
+  }
+ ]
+}

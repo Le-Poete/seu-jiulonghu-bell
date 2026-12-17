@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:time/page03",
+ "category": "seuraid:time",
+ "name": "秉文纪念章",
+ "description": "郭秉文倡导创办国立东南大学，1921 年学校正式成立。",
+ "icon": {
+  "id": "minecraft:book"
+ },
+ "x": 3,
+ "y": 0,
+ "sort_number": 3,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:time/text03",
+   "title": "秉文纪念章",
+   "text": "郭秉文倡导创办国立东南大学，1921 年学校正式成立。"
+  }
+ ]
+}

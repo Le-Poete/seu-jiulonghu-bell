@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "一步一步",
+  "description": "不坐校车撤离 20 次",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:clock"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:hard/a06"
+}

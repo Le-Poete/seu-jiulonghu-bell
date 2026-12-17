@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:map/page18",
+ "category": "seuraid:map",
+ "name": "大活 · 社团库房",
+ "description": "位置  X 1346   Z -142   /   Y 65",
+ "icon": {
+  "id": "minecraft:map"
+ },
+ "x": 0,
+ "y": 3,
+ "sort_number": 18,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:map/text18",
+   "title": "大活 · 社团库房",
+   "text": "位置  X 1346   Z -142   /   Y 65"
+  }
+ ]
+}

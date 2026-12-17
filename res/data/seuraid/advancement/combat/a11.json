@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "夜班守门人",
+  "description": "成功撤离的行动中累计驱散 240 只异怪",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:bell"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "parent": "seuraid:combat/a10"
+}

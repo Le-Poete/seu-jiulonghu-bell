@@ -1,0 +1,21 @@
+{
+ "type": "modonomicon:content",
+ "id": "seuraid:rules/page15",
+ "category": "seuraid:rules",
+ "name": "后勤联合保管",
+ "description": "取得 2×3，完成八方各三项委托，带回四种区域章。取得资格后，同一局搜三箱、捡一件散物，带回估价至少 1500 币的新物资。",
+ "icon": {
+  "id": "minecraft:ender_chest"
+ },
+ "x": 15,
+ "y": 0,
+ "sort_number": 15,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "id": "seuraid:rules/text15",
+   "title": "后勤联合保管",
+   "text": "取得 2×3，完成八方各三项委托，带回四种区域章。取得资格后，同一局搜三箱、捡一件散物，带回估价至少 1500 币的新物资。"
+  }
+ ]
+}
