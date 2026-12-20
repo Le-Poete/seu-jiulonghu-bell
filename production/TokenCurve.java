@@ -5,7 +5,7 @@ import java.util.Locale;
 
 /** Token amounts are independent of the drop check. The sketch uses an expanded
  * low-value axis. Its ordinate is draw weight per equal horizontal interval. */
-final class TokenCurve {
+public final class TokenCurve {
     static final int MIN=10_000, PEAK=2_000_000, MAX=100_000_000, UNIT=4_000_000;
     static final int FIRST=280, LAST=283;
     private static final int[] OLD_UNITS={1,3,8,20};
@@ -39,7 +39,7 @@ final class TokenCurve {
         double v=Math.max(0,(u-.30)/.70);
         return MIN+rise*u+(MAX-MIN-rise)*v*v*v;
     }
-    static int roll(double probability){
+    public static int roll(double probability){
         if(!(probability>=0 && probability<=1))throw new IllegalArgumentException("invalid quantile");
         if(probability==1)return MAX;
         int j=Arrays.binarySearch(CDF,probability);
@@ -47,7 +47,7 @@ final class TokenCurve {
         double offset=(probability-CDF[j])/(CDF[j+1]-CDF[j]);
         return (int)Math.clamp(Math.round(amountAt((j+offset)/STEPS)),MIN,MAX);
     }
-    static int tier(int n){
+    public static int tier(int n){
         return n<9_000_000?280:n<20_000_000?281:n<45_000_000?282:283;
     }
     static boolean api(int k){return FIRST<=k && k<=LAST;}
@@ -55,7 +55,7 @@ final class TokenCurve {
         if(!api(k))return 0;
         return recorded>=MIN && recorded<=MAX && tier(recorded)==k?recorded:OLD_UNITS[k-FIRST]*UNIT;
     }
-    static int price(int n){return Math.max(1,(int)((65L*n+UNIT/2)/UNIT));}
+    public static int price(int n){return Math.max(1,(int)((65L*n+UNIT/2)/UNIT));}
     static String digits(int n){return String.format(Locale.ROOT,"%,d",n);}
     static String label(int n){return digits(n)+" Token";}
     private TokenCurve(){}

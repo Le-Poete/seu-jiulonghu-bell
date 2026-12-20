@@ -12,7 +12,7 @@ import seu.v2.MuseumVault.*;
  * and 8-contact economy kernel.
  *
  * Compile & run (from repo root, with gson on classpath):
- *   javac -encoding utf8 -cp gson.jar -d build production/v2/*.java QA/src/V2CoreTest.java
+ *   javac -encoding utf8 -cp gson.jar -d build production/TokenCurve.java production/v2/*.java QA/src/V2CoreTest.java
  *   java -cp build;gson.jar seu.v2.V2CoreTest
  */
 public final class V2CoreTest {
@@ -133,8 +133,69 @@ public final class V2CoreTest {
         }
         check(museum.countCopies("c084_rare_book") == 2, "spares consumed while museum copies preserved");
         check(economy.rank(5) >= 3 && storyUnlocked, "Shen Wei reached Rank 3 and unlocked story");
-        ExchangeResult ex = economy.exchange(5, "key_closed_stack_red", 5000);
+        int before = economy.credits(5);
+        GridInventory small = new GridInventory(catalog, 1, 1);
+        small.autoPlace("food_riceball",0,null);
+        var refused = economy.exchangeIntoGrid(5, "key_closed_stack_red", 5000, small, 20);
+        check(!refused.success() && before == economy.credits(5) && refused.remainingCash()==5000, "no cost on full grid");
+        ExchangeResult ex = economy.exchangeIntoGrid(5, "key_closed_stack_red", 5000, bag, 20);
         check(ex.success() && "key_closed_stack_red".equals(ex.mintedItemKey()) && ex.mintedUses() == 3, "exchanged Red Keycard cleanly");
+
+        check(economy.credits(5)==before-ex.creditsSpent(), "deduct one exchange");
+        check(bag.pieces().stream().filter(p->p.itemKey().equals("key_closed_stack_red")).count()==1, "one card");
+        var gson=ItemCatalog.GSON;
+        var clone=new MuseumVault(catalog);
+        clone.restore(gson.fromJson(gson.toJson(museum.snapshot()),MuseumVault.State.class));
+        check(clone.countCopies("c084_rare_book")==2 && clone.completedSets().size()==museum.completedSets().size(), "copy counts and sets survive reload");
+        check(bellRelic.relicUid.equals(clone.pedestalAt(0)) && r1.relicUid.equals(clone.corkboardAt(0)), "all displays restored");
+        var e2=new ContactEconomy(catalog,res.resolve("contacts_economy.json"));
+        e2.restore(gson.fromJson(gson.toJson(economy.snapshot()),ContactEconomy.State.class));
+        check(e2.credits(5)==economy.credits(5) && e2.unlockedStories().equals(economy.unlockedStories()), "contacts restored");
+        for(var d:catalog.items){
+            if(d.hasFlag("noSafe")||d.hasFlag("no_safe"))check(!d.canSafeProtect(), d.key()+" must travel in the bag");
+        }
+
+        containers.resetRaid();
+        var library=containers.spawn("r00_loose_hi_4","loose_hi","r00","书库",true,22,1,rng);
+        check(containers.takeSlot(library.siteId,0,bigBag,false)==null,"display waits for a swipe");
+        check(containers.unlockRoom("r00",bag,safe),"swipe on second raid");
+        check(containers.takeSlot(library.siteId,0,bigBag,false)!=null,"display can be taken");
+        check(containers.spawn(library.siteId,"loose_hi","r00","书库",true,22,1,rng)==library,"same site single roll");
+        var packedBox=containers.spawn("r24_instrument_3","instrument","r24","软件楼",false,22,1,rng);
+        containers.beginSearch(packedBox.siteId);
+        containers.tickLock();
+        var crateBag=new GridInventory(catalog,3,3);
+        check(containers.packCrate(packedBox.siteId,crateBag,22,1)!=null && containers.session()==null,"packing ends inspection");
+        var saved=gson.toJson(containers.snapshot());
+        containers.restore(gson.fromJson(saved,ContainerCore.RaidState.class));
+        check(containers.isRoomUnlocked("r00") && containers.container(library.siteId).slots.getFirst().taken, "room and inspected goods restored");
+        check(containers.unsealAllOnExtract(crateBag).size()==packedBox.slots.size() && crateBag.pieces().isEmpty(),"all contents survive reload");
+        check(containers.unsealAllOnExtract(crateBag).isEmpty(),"one unpack per crate");
+        var orphan=crateBag.autoPlace("part_sealed_crate",0,Provenance.create("旧箱子",1,0,20,0));
+        check(containers.unsealAllOnExtract(crateBag).isEmpty() && crateBag.findByUid(orphan.uid())!=null,"keep unpaired legacy parcel");
+
+        containers.resetRaid();
+        int apiCount=0,randomOnly=0;
+        for(int i=0;i<1000;i++){
+            var computer=containers.spawn("computer"+i,"server","r01","机房",false,23,1,rng);
+            for(var item:computer.slots)if(item.itemKey.startsWith("api_")){
+                int amount=item.provenance.tokens();
+                if(amount<10000 || amount>100000000 || seu.TokenCurve.tier(amount)!=catalog.require(item.itemKey).legacyId())
+                    throw new AssertionError("wrong API value "+amount);
+                apiCount++;
+            }
+            if(i==0){
+                containers.beginSearch(computer.siteId);
+                int alarms=0;
+                for(int n=0;n<80;n++)if(containers.tickLock())alarms++;
+                check(alarms==1,"server cabinet chimes once");
+            }
+            for(String family:List.of("loose_hi","express")){
+                for(var d:containers.rollItems(containers.family(family),1,rng))if(d.pools().isEmpty())randomOnly++;
+            }
+        }
+        check(apiCount>100,"dynamic quota cards");
+        check(randomOnly==0,"keeps exchange rewards out of wild pools");
 
         System.out.println("PASS V2CoreTest: " + checks + " checks passed!");
     }

@@ -73,7 +73,7 @@ public final class ItemCatalog {
         public boolean isConsumable() { return "CONSUMABLE".equals(domain); }
         public boolean isTradePart() { return "TRADE_PART".equals(domain); }
         public boolean hasFlag(String flag) { return flags != null && flags.contains(flag); }
-        public boolean canSafeProtect() { return !hasFlag("no_safe") && !hasFlag("raid_only") && !hasFlag("sealedBox"); }
+        public boolean canSafeProtect() { return !hasFlag("no_safe") && !hasFlag("noSafe") && !hasFlag("raid_only") && !hasFlag("raidOnly") && !hasFlag("sealedBox"); }
         public boolean isPrestigeRed() { return tier >= 6 || hasFlag("prestige_red"); }
         public boolean isRegularRed() { return tier == 5; }
         public boolean isGold() { return tier == 4; }
@@ -149,8 +149,12 @@ public final class ItemCatalog {
 
     public static ItemCatalog load(Path jsonFile) throws IOException {
         try (Reader r = Files.newBufferedReader(jsonFile, StandardCharsets.UTF_8)) {
-            return new ItemCatalog(GSON.fromJson(r, RawCatalog.class));
+            return load(r);
         }
+    }
+
+    public static ItemCatalog load(Reader r) {
+        return new ItemCatalog(GSON.fromJson(r, RawCatalog.class));
     }
 
     public ItemDef get(String key) {

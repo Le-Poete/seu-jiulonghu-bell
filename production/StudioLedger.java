@@ -209,7 +209,7 @@ public final class StudioLedger {
         require(e!=null&&validId(e.id),"点位编号无效");
         require(e.face!=null&&FACES.contains(e.face),"朝向无效");
         require(e.kind!=null&&KINDS.contains(e.kind),"点位类型无效");
-        require(e.item>=0&&e.item<=316,"请选择可入册物资");
+        require(e.item>=0&&e.item<=442&&e.item!=317,"请选择可入册物资");
         require(e.chance>=1&&e.chance<=100,"概率应为 1 至 100");
         require(e.reward>=0&&e.reward<=10000,"奖励应为 0 至 10000");
         require(e.goal!=null&&GOALS.contains(e.goal),"任务条件无效");

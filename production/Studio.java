@@ -135,7 +135,8 @@ final class Studio {
         o.add("point",gson.toJsonTree(point));o.add("draft",gson.toJsonTree(v.draft()));o.add("history",gson.toJsonTree(v.history()));
         o.addProperty("message",message);o.addProperty("error",error);o.addProperty("publish",publish(p));
         JsonArray items=new JsonArray();
-        for(int i=0;i<Vaults.SEALED;i++){
+        for(int i=0;i<=Collections31.LAST_RELIC;i++){
+            if(i==Vaults.SEALED)continue;
             var a=new JsonObject();a.addProperty("id",i);a.addProperty("name",prizes[i].name());a.addProperty("group",prizes[i].group());items.add(a);
         }
         o.add("items",items);StudioWire.send(p,o);

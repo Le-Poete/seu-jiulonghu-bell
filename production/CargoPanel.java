@@ -23,7 +23,7 @@ public final class CargoPanel extends Screen {
  static final int W=470,H=284,L=123,T=104,OX=298,OY=30,RH=30,ROWCOUNT=8,HB=256,SK=18;
  static final int GRAY=0xffc6c6c6,SHADOW=0xff555555,INK=0xff353535,BLACK=0xff080808,WHITE=0xffffffff,VOID=0xff8b8b8b,
   NAVY=0xff213854, SUN=0xffffd067, AQUA=0xff76ff98, PALE=0xffc5c9d4, TXT=WHITE;
- static final int[] COLORS={0xffc9d6df,0xff6eeab1,0xff65c4ff,0xffd08aff,0xffffc958,0xffff7973};
+ static final int[] COLORS={0xffc9d6df,0xff6eeab1,0xff65c4ff,0xffd08aff,0xffffc958,0xffff7973,0xffff4767};
  static final String[] PART={"头部","胸部","腿部","脚部"};
  final Bell game;final int session;
  int selected=-1,rotate,scroll,hoverX,hoverY,dragX,dragY,grabX,grabY,slotFocus=-1,K=18;
@@ -94,7 +94,7 @@ public final class CargoPanel extends Screen {
  public void removed(){reset();clear(game,session);}
  void sync(Sheet s){
   K=s.cols()==3?34:s.cols()==6?27:18;
-  if(source!=null&&source!=s)reset();
+  if(source!=null&&source!=s){if(addedReveals(source,s))source=s;else reset();}
   if(last!=s){last=s;if(!s.note().isEmpty()){message=s.note();messageTime=44;}}
   scroll=Math.clamp(scroll,0,Math.max(0,s.offers().size()-ROWCOUNT));
  }
@@ -235,6 +235,7 @@ public final class CargoPanel extends Screen {
  public boolean mouseReleased(MouseButtonEvent e){
   if(e.button()!=MOUSE_BUTTON_LEFT||!pressed)return true;
   Sheet s=game.sheet;
+  if(s!=source&&addedReveals(source,s))source=s;
   if(s==null||s!=source){reset();return true;}
   int x=lx(e.x()),y=ly(e.y());boolean moved=drag||far(x,y);
   pressed=drag=false;
@@ -384,7 +385,7 @@ public final class CargoPanel extends Screen {
   for(Piece v:s.locked()){
    int X=sx(s)+v.x()*SK,Y=sy(s)+v.y()*SK,w=span(v.id(),v.r(),0)*SK,h=span(v.id(),v.r(),1)*SK;
    boolean over=hot(X,Y,w,h);card(g,v.id(),X,Y,w,h,false,over,true);
-   if(over){focus=v.id();rotation=v.r();hint="";}
+   if(over){focus=v.id();rotation=v.r();hint="";if(Collections31.uses(v.id(),v.mark())>0)tip=game.recordItem(v.id(),v.mark());}
   }
   center(g,"回收估值",261,19,INK);g.item(COIN,253,32);center(g,""+sum,261,54,0xff654100);
   int cap=s.cols()*s.rows();
@@ -395,16 +396,18 @@ public final class CargoPanel extends Screen {
   for(Piece a:s.goods()){
    int X=x0+a.x()*K,Y=y0+a.y()*K,w=span(a.id(),a.r(),0)*K,h=span(a.id(),a.r(),1)*K;
    boolean over=pointed&&hot(X,Y,w,h);card(g,a.id(),X,Y,w,h,a.key()==selected,over,false);
-   if(over){focus=a.id();rotation=a.r();credit=CampusLab.tokens(focus,a.mark());}
+   if(over){focus=a.id();rotation=a.r();credit=CampusLab.tokens(focus,a.mark());if(Collections31.uses(focus,a.mark())>0)tip=game.recordItem(focus,a.mark());}
   }
   Piece chosen=selected(s);
-  button(g,"保护 F",L,221,52,19,chosen!=null&&!CampusLab.api(chosen.id())&&chosen.id()!=Vaults.SEALED&&!Vaults.miniature(chosen.id()));
-  button(g,chosen!=null&&chosen.id()>=124&&chosen.id()<=139?"治疗":"食用",L+55,221,52,19,chosen!=null&&s.active()&&prizes[chosen.id()].food()>0);
+  button(g,"保护 F",L,221,52,19,chosen!=null&&Collections31.canProtect(chosen.id())&&!CampusLab.api(chosen.id())&&chosen.id()!=Vaults.SEALED&&!Vaults.miniature(chosen.id()));
+  button(g,chosen!=null&&Collections31.medical(chosen.id())?"治疗":"食用",L+55,221,52,19,chosen!=null&&s.active()&&prizes[chosen.id()].food()>0);
   button(g,s.active()?"卸下 X":"取出 X",L+110,221,52,19,chosen!=null);
   for(int i=0;i<9;i++)slot(g,i+36,L+i*18,HB,18,"",i+36==current());
   g.item(CHEST,OX,8);txt(g,cut(s.origin(),103),OX+20,12,INK);
   int n=s.offers().size(),left=game.searchLeft,total=game.searchTotal;
-  if(left==0)right(g,n+" 件",439,12,INK);
+  var inspection=game.field.status;
+  boolean inspecting=inspection!=null && game.boxId==inspection.box() && left==0;
+  if(left==0)right(g,inspecting?(inspection.known()+1)+"/"+inspection.total():n+" 件",439,12,INK);
   button(g,"×",445,8,15,15,true);
   well(g,OX,OY,162,RH*ROWCOUNT,0xff717171);
   if(left>0&&total>0){
@@ -412,7 +415,7 @@ public final class CargoPanel extends Screen {
    g.text(font,"正在翻找",OX+81-font.width("正在翻找")/2,OY+97,WHITE,true);
    well(g,OX+15,OY+116,132,9,0xff323232);
    rect(g,OX+16,OY+117,bar,7,0xff589643);rect(g,OX+16,OY+117,bar,4,0xff8bed4f);
-  }else if(n==0){
+  }else if(n==0&&!inspecting){
    String line=!s.active()?"整备区":s.origin().equals("脚边物资")?"附近暂无散落物":"已搜空";
    center(g,line,OX+81,OY+115,WHITE);
   }else{
@@ -439,6 +442,19 @@ public final class CargoPanel extends Screen {
     int h=RH*ROWCOUNT-2,sz=Math.max(8,h*ROWCOUNT/n);
     bevel(g,OX+157,OY+1+scroll*(h-sz)/(n-ROWCOUNT),4,sz,GRAY,WHITE,INK,1);
    }
+  }
+  if(inspecting && n-scroll<ROWCOUNT){
+   int lineY=OY+Math.clamp(n-scroll,0,ROWCOUNT-1)*RH;
+   rect(g,OX+1,lineY+1,160,RH-1,0xff243344);
+   int a=Math.max(0,inspection.elapsed()), t=Math.max(1,inspection.duration());
+   for(int j=0;j<10;j++){
+    double angle=(j*36-90)*Math.PI/180;
+    rect(g,OX+15+(int)(8*Math.cos(angle)),lineY+14+(int)(8*Math.sin(angle)),3,3,
+         j*t<=10*a?0xffffcd71:0xff496582);
+   }
+   txt(g,"鉴定中",OX+31,lineY+6,0xffffe7ac);
+   rect(g,OX+31,lineY+21,120,2,0xff45607d);
+   rect(g,OX+31,lineY+21,120*a/t,2,0xff7dcdec);
   }
   int item=held(s);
   if(item>=0){

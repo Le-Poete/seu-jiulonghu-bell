@@ -210,7 +210,11 @@ public final class GridInventory {
 
     public int totalValue() {
         int sum = 0;
-        for (Piece p : pieces) sum += catalog.require(p.itemKey()).price();
+        for (Piece p : pieces) {
+            var def = catalog.require(p.itemKey());
+            sum += def.hasFlag("apiToken") && p.provenance() != null && p.provenance().tokens() > 0
+                ? seu.TokenCurve.price(p.provenance().tokens()) : def.price();
+        }
         return sum;
     }
 

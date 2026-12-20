@@ -67,7 +67,7 @@ public class Bell {
  record Prize(int id,String name,String story,int t,int price,String base,String color,String tier,int width,int height,String group,int food){}
  static class Plan{Pin[] ends,stops,roads,rooms,loot,boss,signs,enemies,loose;int[] models;Pin stage;int[][][] paths;}
  static final Plan map=data("jiulong",Plan.class);
- static final Prize[] prizes=data("prizes",Prize[].class);
+ static final Prize[] prizes=Collections31.expand(data("prizes",Prize[].class));
  static final String[] modes={"漫游","标准","极限"},events={"早八危机","还差一次跑操","百团大战","快递到件","毕业歌会返场","期末周占座"};
  static final String[] bags={"backpack","copper_backpack","iron_backpack","gold_backpack","diamond_backpack","netherite_backpack"};
  static final int[] prices={0,600,1450,2950,5250,8900};
@@ -78,7 +78,8 @@ public class Bell {
  static {for(int i=0;i<map.loot.length;i++) boxes.put(map.loot[i].pos(),i);}
  static class State {
   StudioCampaign.Progress studio=new StudioCampaign.Progress();
-  int schema=20;Mark[] origins=new Mark[2];
+  Collections31.Progress gallery31=new Collections31.Progress();
+  int schema=21;Mark[] origins=new Mark[2];
   Journal book=new Journal();
   Apartment apt=new Apartment();
   CampusLab.Research lab=new CampusLab.Research();
@@ -207,7 +208,8 @@ public class Bell {
   if(tick<pickupDelay)return pickupText;
   var hit=p.pick(p.blockInteractionRange(),1.0f,false);
   if(hit instanceof BlockHitResult r&&hit.getType()==HitResult.Type.BLOCK){
-   Integer ix=ground.get(r.getBlockPos());
+   int spot=field.find(r.getBlockPos());if(spot>=0)return field.hint(spot);
+    Integer ix=ground.get(r.getBlockPos());
    if(ix!=null&&s.ground!=null&&ix<s.ground.length&&s.ground[ix]>=0){
     int k=s.ground[ix];return "右键拾取  "+prizes[k].name+"   ·   "+prizes[k].width+"×"+prizes[k].height+"   ·   "+prizes[k].price+" 币";
    }
@@ -469,6 +471,7 @@ public class Bell {
   List<Piece> all=new ArrayList<>();int key=s.uid;
   for(int i:ids){
    if(CampusLab.api(i)){say("出击前请将 API 额度存入算力工作站或仓库。",GOLD);return false;}
+   if(Collections31.relic(i)){say("请先在 /jl 典藏馆入藏或将藏品存入仓库。",GOLD);return false;}
    if(i==Vaults.SEALED || Vaults.miniature(i)){say("请先把微缩模型放进仓库或展柜。",GOLD);return false;}
    if(i==CampusLab.MEDAL){say("请先将七星奖章存入仓库或公寓展柜。",GOLD);return false;}
    if(i>=118&&i<=123){say("专场纪念品请先存入候车厅仓库或回收。",GOLD);return false;}
@@ -541,7 +544,7 @@ public class Bell {
  }
  boolean protect(int id){return protect(id,stamp(id));}
  boolean protect(int id,Mark origin){
-  if(id<0||id>=prizes.length||id==32||id>=118&&id<=123||CampusLab.api(id)||id==CampusLab.MEDAL||id==Vaults.SEALED||Vaults.miniature(id))return false;
+  if(id<0||id>=prizes.length||!Collections31.canProtect(id)||id==32||id>=118&&id<=123||CampusLab.api(id)||id==CampusLab.MEDAL||id==Vaults.SEALED||Vaults.miniature(id))return false;
   int t=s.caseTier,w=CASE_W[t],h=CASE_H[t];
   var list=secured();
   for(int y=0;y<h;y++)for(int x=0;x<w;x++)for(int r=0;r<turns(id);r++){
@@ -582,6 +585,7 @@ public class Bell {
  volatile int searchTotal,searchLeft,remaining=1200;
  volatile Sheet sheet;int session;long revision;int boxId=-1;Container browse;
  void closePack(){
+  field.close();
   if(inspect>=0&&inspect==boxId){inspect=-1;inspectTime=0;}
   searchLeft=searchTotal=0;sheet=null;browse=null;boxId=-1;session++;
  }
@@ -609,16 +613,28 @@ public class Bell {
   for(Pile f:s.piles)if(searchLeft==0&&s.active&&nextTo(f))offers.add(new Offer(-f.key-1,f.id,"脚边 · "+prizes[f.id].name,recordItem(f.id,f.mark)));
   sheet=new Sheet(session,++revision,COL[s.pack],ROW[s.pack],List.copyOf(s.cargo),s.caseTier,List.copyOf(secured()),List.copyOf(offers),boxId<0?(s.active?"脚边物资":"候车厅"):boxLabel(boxId),line,s.active);
  }
- static Pin boxPin(int k){return Vaults.valid(k)?Vaults.site(k).pin():CampusLab.pin(k);}
- static String boxLabel(int k){return Vaults.valid(k)?Vaults.label(k):CampusLab.label(k);}
+ static Pin boxPin(int k){return Expedition31.valid(k)?Expedition31.sites[k-Expedition31.BASE].pin():Vaults.valid(k)?Vaults.site(k).pin():CampusLab.pin(k);}
+ static String boxLabel(int k){return Expedition31.valid(k)?instance.field.label(k):Vaults.valid(k)?Vaults.label(k):CampusLab.label(k);}
  boolean leftBox(int k){
   if(!s.active || boxPin(k).d(p)>7)return true;
+  if(Expedition31.valid(k))return !field.visible(Expedition31.sites[k-Expedition31.BASE]);
   return Vaults.valid(k)?!vaults.exists(k):k>=CampusLab.OFFSET&&!lab.exists(k);
+ }
+ // A new inspection result can arrive while the player is holding a previously revealed item.
+ static boolean addedReveals(Sheet before,Sheet after){
+  if(before==null||after==null||before.session()!=after.session()||after.offers().size()<=before.offers().size()||
+     !before.goods().equals(after.goods())||!before.locked().equals(after.locked()))return false;
+  for(var old:before.offers()){
+   boolean kept=false;
+   for(var q:after.offers())if(q.key()==old.key()&&q.id()==old.id()){kept=true;break;}
+   if(!kept)return false;
+  }
+  return true;
  }
  void send(Sheet stamp,String action,int key,int x,int y,int r){
   var run=server;if(run==null)return;
   run.execute(()->{
-   if(run!=server||s==null||p==null||fatal||sheet!=stamp||session!=stamp.session||stamp.active!=s.active)return;
+   if(run!=server||s==null||p==null||fatal||(sheet!=stamp&&!addedReveals(stamp,sheet))||session!=stamp.session||stamp.active!=s.active)return;
    if(browse!=null&&(boxId<0||leftBox(boxId))){closePack();return;}
    if(action.equals("vault")&&!s.active){closePack();queue=1;return;}
    String result=handle(action,key,x,y,r);
@@ -655,6 +671,11 @@ public class Bell {
    }
    if(op.equals("safe")){if(!protect(a.id,a.mark))return a.id==Vaults.SEALED||Vaults.miniature(a.id)?"整箱与模型需成功撤离":CampusLab.api(a.id)?"API 额度需随身带出，不能保护":a.id==32||a.id>=118&&a.id<=123?"一卡通和行动奖品不可保护":"安全箱放不下这件物资";s.cargo.remove(i);return "✓ 已保护";}
    if(op.equals("eat")&&s.active){
+     if(a.id>=Collections31.FIRST){
+       String result=gallery.use(a.id);
+       if(result.startsWith("✓"))s.cargo.remove(i);
+       return result;
+     }
     int amt=prizes[a.id].food;
     if(a.id>=124&&a.id<=139){
       if(s.book.medical>0)return "包扎间隔  "+(s.book.medical+19)/20+" 秒";
@@ -1030,6 +1051,8 @@ public class Bell {
  }
 
  static Bell instance;
+ final Collections31 gallery=new Collections31(this);
+ final Expedition31 field=gallery.field;
  final Studio studio=new Studio(this);
  final StudioCampaign campaign=new StudioCampaign(this);
  static final boolean CLIENT=net.neoforged.fml.loading.FMLEnvironment.getDist().isClient();
@@ -1047,13 +1070,21 @@ public class Bell {
   bus.addListener(studio::logout);bus.addListener(studio::kill);
   bus.addListener(this::hurt);bus.addListener(this::joined);bus.addListener(this::command);bus.addListener(this::logout);bus.addListener(this::stop);
  }
- void command(RegisterCommandsEvent e){e.getDispatcher().register(Commands.literal("jl").executes(c->{
+ void command(RegisterCommandsEvent e){e.getDispatcher().register(Commands.literal("jl")
+  .then(Commands.literal("label")
+   .then(Commands.argument("index",com.mojang.brigadier.arguments.IntegerArgumentType.integer(1,126))
+    .then(Commands.argument("note",com.mojang.brigadier.arguments.StringArgumentType.greedyString())
+     .executes(c->{
+      if(p==null||p!=c.getSource().getPlayerOrException()||s==null||s.active||studio.editing(p))return 0;
+      gallery.label(c.getArgument("index",Integer.class),c.getArgument("note",String.class));return 1;
+     }))))
+  .executes(c->{
   var pl=c.getSource().getPlayerOrException();if(studio.editing(pl))studio.open(pl);else if(pl==p && s!=null)open(0);return 1;}));}
  void logout(PlayerEvent.PlayerLoggedOutEvent e){if(p==e.getEntity()){campaign.scene.reset();inputOwner=null;post=null;study=null;meter=null;closePack();if(CLIENT)BellCinema.stop();save();p=null;}}
  void stop(ServerStoppingEvent e){if(server==e.getServer()){inputOwner=null;post=null;study=null;meter=null;closePack();if(CLIENT)BellCinema.stop();save();p=null;w=null;server=null;s=null;}}
  void save(){
   if(s==null||statefile==null)return;
-  try{Path f=statefile.resolveSibling("bell.tmp");Files.writeString(f,gson.toJson(s));Files.move(f,statefile,StandardCopyOption.REPLACE_EXISTING,StandardCopyOption.ATOMIC_MOVE);}
+  try{gallery.save();Path f=statefile.resolveSibling("bell.tmp");Files.writeString(f,gson.toJson(s));Files.move(f,statefile,StandardCopyOption.REPLACE_EXISTING,StandardCopyOption.ATOMIC_MOVE);}
   catch(Exception e){System.err.println("SEU save failure "+e);}
  }
  boolean ready(ServerPlayer pl){
@@ -1066,9 +1097,14 @@ public class Bell {
    try{
     if(Files.exists(statefile)){
      String json=Files.readString(statefile);var raw=JsonParser.parseString(json).getAsJsonObject();
-     if(!raw.has("schema")||raw.get("schema").getAsInt()!=20){
-      pl.sendSystemMessage(text("请在独立实例打开 2.1 新存档，旧测试进度未变动。",RED));return false;}
+     if(!raw.has("schema")||!Set.of(20,21).contains(raw.get("schema").getAsInt())){
+      pl.sendSystemMessage(text("无法识别存档版本，请用 3.1 新存档或 3.0 存档副本。",RED));return false;}
      s=gson.fromJson(json,State.class);
+     if(s.schema==20){
+      Path backup=root.resolve("bell-before-3.1.json");
+      if(!Files.exists(backup))Files.copy(statefile,backup);
+      s.gallery31=new Collections31.Progress();s.gallery31.enabled=false;s.schema=21;
+     }
      Path previous=root.resolve("bell-previous.json");
      Files.copy(statefile,previous,StandardCopyOption.REPLACE_EXISTING);
     }else s=new State();
@@ -1080,6 +1116,7 @@ public class Bell {
    s.book.tracked.removeIf(k->!storyIndex.containsKey(k));
    s.gallery=Arrays.copyOf(s.gallery,prizes.length);p=pl;w=pl.level();tick=0;cache.clear();honored.clear();nextMedal=0;endFlight();loadDelay=35;inspect=-1;fatal=false;queue=-1;lastClick=-20;ringLast=-1;
    p.setGameMode(GameType.ADVENTURE);syncHealth();cooldown=s.bell;checkLayout();initSafe();lab.attach();vaults.attach();inputOwner=server;
+   gallery.attach();
    if(s.active)guardBar16();else return16();
    if(!s.active){restore();go(home,180);tools();if(s.first){s.first=false;say("失联第七夜。先搜一个金扣容器，再去绿色出口。J 委托簿，/jl 进公寓。E 行囊，K 选课，Z 主动技。",GOLD);}}
    else say("已续接第 "+s.round+" 局  ·  "+map.ends[s.exit].coord(),GREEN);
@@ -1106,7 +1143,7 @@ public class Bell {
  static ItemStack icon(String item,String name,int co,String... lines){return named(raw(item),name,co,lines);}
  static ItemStack prize(int i,int n){
   Prize q=prizes[i];ItemStack v=mark(icon(q.base,q.name,Integer.parseInt(q.color.substring(1),16),q.group+" · "+q.width+"×"+q.height+" · "+q.tier+"  ·  "+(i==CampusLab.MEDAL?"荣誉纪念 · 不可出售":i==32?"仅限当局":CampusLab.api(i)?"按 Token 估价":q.price+" 校园币"),q.story),i);
-  v.set(DataComponents.ITEM_MODEL,key("seuraid:p"+String.format(Locale.ROOT,"%03d",i)));v.setCount(n);
+  v.set(DataComponents.ITEM_MODEL,key(Collections31.model(i)));v.setCount(n);
   if(q.t>=4)v.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE,true);return v;
  }
  boolean bag(ItemStack a){return reg(a).startsWith("sophisticatedbackpacks:")&&reg(a).endsWith("backpack");}
@@ -1154,7 +1191,7 @@ public class Bell {
   if(s.other==s.exit)s.other=(s.exit==1?3:1);
   s.quest=random.nextInt(3);s.required=new int[]{5+s.mode*2,3+s.mode,1}[s.quest];
   s.task=0;s.quests=new int[]{random.nextInt(2),2+random.nextInt(2),4+random.nextInt(2)};
-  resetCourses();beginOp();rollGround();lab.roll();vaults.roll();muster();campaign.begin();pickupDelay=0;s.carried=items();queue=-1;s.wait=0;cooldown=0;inspect=-1;ringLast=-1;fatal=false;
+  resetCourses();beginOp();rollGround();lab.roll();vaults.roll();field.begin();muster();campaign.begin();pickupDelay=0;s.carried=items();queue=-1;s.wait=0;cooldown=0;inspect=-1;ringLast=-1;fatal=false;
   go(map.ends[s.origin],s.origin==3||s.origin==6?0:180);save();
   if(s.op>=0)BellCinema.play(s.op,0,acts[s.op],s.op==0?"南门出发  ·  寻找大草坪上的星图台":"钟山书院出发  ·  九曲桥暗房重开");else title("第 "+s.round+" 班  ·  "+modes[s.mode],map.ends[s.origin].name+"   →   "+map.ends[s.exit].name+"    /    20:00");
   say("常规撤离  "+map.ends[s.exit].coord()+"    条件撤离  "+map.ends[s.other].coord()+"  ·  需钥匙或免跑操券",GREEN);
@@ -1186,10 +1223,12 @@ public class Bell {
   boolean cinema=settleOp(win);
   campaign.settle(win);
   if(win){
-   vaults.unseal();
+   vaults.unseal();field.unseal();
+   if(card)gallery.discover(32);
    if(card&&!s.gallery[32]){s.book.ledger.put("p32",s.round);s.gallery[32]=true;unlocked++;}
    for(var ent:items().entrySet()){
     int i=Integer.parseInt(ent.getKey());int n=Math.max(0,ent.getValue()-s.carried.getOrDefault(ent.getKey(),0));
+    if(n>0)gallery.discover(i);
     if(n>0)net+=CampusLab.api(i)?apiValue(i):prizes[i].price*n;
     if(n>0&&!s.gallery[i]){s.book.ledger.put("p"+i,s.round);s.gallery[i]=true;unlocked++;}
    }
@@ -1241,6 +1280,7 @@ public class Bell {
   if(p==null||fatal)return;if(s.active&&(page==2||page==3))page=0;
   if(!s.active&&(page==4||page==5))page=0;
   if(page==60){openPost("");return;}if(page==61){openPost(journalId);return;}if(page==62){factionMenu();return;}if(page==63){routesMenu();return;}if(page==64&&!s.active){apartmentMenu();return;}
+  if(page==Collections31.PAGE&&!s.active){gallery.menu.open();return;}
   if(page==8){openStudy();return;}if(page==9||s.active&&page==1){showPack(-1,null);return;}
   int current=page; SimpleContainer inv=new SimpleContainer(54);
   String heading=s.active?"九龙湖    /    "+clock():"候车厅    /    "+s.cash+" 币";
@@ -1267,7 +1307,7 @@ public class Bell {
     inv.setItem(33,icon("amethyst_block","挑战与路碑",GOLD,"四个区域首领  ·  校史拓印 "+s.road+"/4"));
     inv.setItem(43,icon("red_dye","放弃本局",RED,"放弃视为失败，点击后再次确认"));
    }
-   opMenu(inv);actionIcons(inv);lab.entry(inv);vaults.menu(inv);
+   opMenu(inv);actionIcons(inv);lab.entry(inv);vaults.menu(inv);gallery.entry(inv);
    inv.setItem(39,icon("enchanted_book","我的课程   K   ·   Lv."+s.lv,GOLD,syllabus[s.slots[0]].name+"   "+syllabus[s.slots[1]].name+"   "+syllabus[s.slots[2]].name,s.active?"Z 施放主动技，局内锁定":"三门课程，可免费调整",s.transcript));
    inv.setItem(28,icon("chest","行囊   E",BLUE,"旋转、食用、保护和整理"));
    inv.setItem(29,icon("ender_chest","安全箱",GOLD,caseName(s.caseTier)+"  ·  永久保管",s.active?"点击打开行囊":"物资存取与解锁条件"));
@@ -1280,7 +1320,7 @@ public class Bell {
   }else if(page==2){
    heading="物资回收    /    点击下方物品出售";
    inv.setItem(21,icon("emerald","批量回收白、绿物资",GREEN,"包括已携带的背包，不涉及仓库","本次预计 +"+sell(false,false)));
-   inv.setItem(23,icon("gold_ingot","批量出售所有品质",GOLD,"保留额度、GPU、模型与七星奖章","本次预计 +"+sell(true,false)));
+   inv.setItem(23,icon("gold_ingot","批量出售所有品质",GOLD,"保留藏品、房卡和算力物品","本次预计 +"+sell(true,false)));
    inv.setItem(4,icon("paper","许师傅",BLUE,"“带回来就好，账我给你记着。”","点击下方校园物资，可单独售出一叠"));
   }else if(page==3){
    heading="校园补给    /    "+s.cash+" 币";
@@ -1303,7 +1343,7 @@ public class Bell {
     inv.setItem(28+i*2,icon("chiseled_bookshelf",map.roads[i].coord(),i<s.road?GREEN:BLUE,"按从左到右的顺序右键书架拓印"));
    }
   }else if(page==6||page==7){
-   inv.setItem(22,icon("red_concrete",page==6?"确认放弃  ·  只保留安全箱":"确认批售 · 保留额度、GPU、模型和奖章",RED));inv.setItem(24,icon("lime_concrete","返回",GREEN));
+   inv.setItem(22,icon("red_concrete",page==6?"确认放弃  ·  只保留安全箱":"确认批售 · 保留藏品、房卡和算力物品",RED));inv.setItem(24,icon("lime_concrete","返回",GREEN));
   }else if(page>=10){
    int start=(page-10)*36;heading="拾光册   /   "+(page-9)+" / "+((Vaults.SEALED+35)/36);
    for(int i=0;i<36&&i+start<Vaults.SEALED;i++){
@@ -1324,13 +1364,14 @@ public class Bell {
  }
  int storePrice(int index){return prices[index]*(100-3*rank(3))/100;}
  int sell(boolean all,boolean doIt){
-  int[] amount={0};each(v->{int k=id(v);if(k>=0&&k!=32&&k!=CampusLab.MEDAL&&!CampusLab.api(k)&&k!=CampusLab.GPU&&!Vaults.miniature(k)&&k!=Vaults.SEALED&&(all||prizes[k].t<2)){amount[0]+=v.getCount()*prizes[k].price;if(doIt)v.setCount(0);}});
+  int[] amount={0};each(v->{int k=id(v);if(k>=0&&k!=32&&k!=CampusLab.MEDAL&&!CampusLab.api(k)&&k!=CampusLab.GPU&&!Vaults.miniature(k)&&!Collections31.relic(k)&&Collections31.uses(k,null)==0&&k!=Vaults.SEALED&&(all||prizes[k].t<2)){amount[0]+=v.getCount()*prizes[k].price;if(doIt)v.setCount(0);}});
   if(doIt){s.cash+=amount[0];say("回收到账  +"+amount[0],GOLD);save();}return amount[0];
  }
  void press(int page,int j){
   if(j==53){queue=99;return;}if(j==45&&page!=0){queue=0;return;}
   if(page==CampusLab.PAGE){lab.press(j);return;}
   if(page==0){
+   if(gallery.press(j))return;
    if(j==25){vaults.track();return;}
    if(j==13){if(!s.active)queue=CampusLab.PAGE;else if(lab.nearest()!=null)track(CampusLab.TRACK);else say("暂无可追踪的亮屏电脑。",GRAY);return;}
    if((j==37&&(s.op>=0||!s.active))||j==43&&!s.active){if(s.active){track(running()?-3:-1);}else queue=j==37?94:95;return;}
@@ -1379,6 +1420,8 @@ public class Bell {
  }
  void track(int i){s.stopTarget=i;queue=99;say("正在追踪  "+target().coord(),GREEN);}
  Pin target(){int k=s.stopTarget;
+  if(k==Expedition31.TRACK){Pin a=field.nearest();return a!=null?a:map.ends[s.exit];}
+  if(k>=Expedition31.ROOM && k<Expedition31.ROOM+Expedition31.rooms.length)return Expedition31.room(k-Expedition31.ROOM);
   if(k==StudioCampaign.TRACK)return campaign.target();
   if(k==Vaults.TRACK){Pin a=vaults.nearest();return a!=null?a:map.ends[s.exit];}
   if(k==CampusLab.TRACK){Pin a=lab.nearest();return a!=null?a:map.ends[s.exit];}
@@ -1429,7 +1472,7 @@ public class Bell {
    else if(k==-2)open(0);
    return;
   }
-  if(campaign.interact())return;
+  if(campaign.interact()||field.interact(b))return;
   Integer vault=Vaults.keys.get(b);
   if(vault!=null && vaults.exists(vault)){vaults.begin(vault,p.isShiftKeyDown());return;}
   if(vaults.opening>=0)return;
@@ -1824,7 +1867,7 @@ public class Bell {
   if(!s.active){
    if(tick%40==0){restore();mailbox();if(p.getY()<32||p.getY()>46)go(home,180);}
    if(tick%20==0)apartmentTick();
-   if(inApartment())vaults.animate();
+   if(inApartment()){vaults.animate();gallery.animate();}
    if(tick==45||tick%100==0){staff();neighbors();exhibits();medalTick();}
    if(tick%10==0)hud();return;
   }
@@ -1835,6 +1878,7 @@ public class Bell {
   opTick();if(!s.active)return;
   if(s.elapsed==9600)for(int k:s.quests)if(k==4){say("大草坪返场倒计时  ·  演出持续九分钟",GOLD);ding("block.note_block.chime");}
   if(s.elapsed==18000||s.elapsed==22800){title(s.elapsed==18000?"还剩五分钟":"最后一分钟",map.ends[s.exit].coord());ding("block.bell.use");}
+  field.tick();
   if(vaults.opening>=0)vaults.tick();
   else if(inspect>=0){
    if(boxPin(inspect).d(p)>7)inspect=-1;
@@ -1845,14 +1889,15 @@ public class Bell {
   if(s.board>=0)travel();
   if(s.elapsed%100==0){
 
-   if(areaUsed()>48)p.addEffect(new MobEffectInstance(MobEffects.SLOWNESS,110,0,false,false));
-   if(s.elapsed%300==0&&areaUsed()>48)say("负重较高  ·  校园物品超过 48 格",GOLD);
+   if(s.elapsed>=s.gallery31.sprintUntil&&areaUsed()>48)p.addEffect(new MobEffectInstance(MobEffects.SLOWNESS,110,0,false,false));
+   if(s.elapsed>=s.gallery31.sprintUntil&&s.elapsed%300==0&&areaUsed()>48)say("负重较高  ·  校园物品超过 48 格",GOLD);
    if(s.mode==0)p.addEffect(new MobEffectInstance(MobEffects.RESISTANCE,110,0,false,false));
   }
   extract();if(tick%5==0)hud();
  }
 
-record Mark(String serial,String source,int round,int tokens){
+record Mark(String serial,String source,int round,int tokens,int uses,int mode,int seconds){
+ Mark(String serial,String source,int round,int tokens){this(serial,source,round,tokens,0,0,0);}
  Mark(String serial,String source,int round){this(serial,source,round,0);}
 }
 boolean valuable(int id){return id>=0&&id<prizes.length&&(id>=292||CampusLab.api(id)||prizes[id].t>=4||id>=118&&id<=123||id>=140&&id<=155);}
@@ -1867,10 +1912,11 @@ Mark stamp(int id){
  return new Mark(UUID.randomUUID().toString(),from,s.round);
 }
 Mark readMark(ItemStack stack){
- int k=id(stack);if(!valuable(k))return null;
+ int k=id(stack);if(k<0||k>=prizes.length)return null;
  var c=stack.get(DataComponents.CUSTOM_DATA);if(c!=null){
   var data=c.copyTag();String code=data.getStringOr("bell_serial","");
-  if(!code.isEmpty())return new Mark(code,data.getStringOr("bell_place","候车厅"),data.getIntOr("bell_raid",0),CampusLab.tokens(stack));
+  if(!code.isEmpty())return new Mark(code,data.getStringOr("bell_place","候车厅"),data.getIntOr("bell_raid",0),CampusLab.tokens(stack),
+      data.getIntOr("bell_uses",0),data.getIntOr("bell_mode",0),data.getIntOr("bell_seconds",0));
  }
    if(CampusLab.api(k))return new Mark(UUID.randomUUID().toString(),"额度卡",s.round,CampusLab.tokens(stack));
   return stamp(k);
@@ -1885,8 +1931,12 @@ ItemStack recordItem(int k,Mark mark){
           "1×1  ·  需随身撤离  ·  局外投入工作站",q.story);
   }
   if(mark==null)return v;
- CustomData.update(DataComponents.CUSTOM_DATA,v,t->{t.putString("bell_serial",mark.serial);t.putString("bell_place",mark.source);t.putInt("bell_raid",mark.round);});
+ CustomData.update(DataComponents.CUSTOM_DATA,v,t->{t.putString("bell_serial",mark.serial);t.putString("bell_place",mark.source);t.putInt("bell_raid",mark.round);t.putInt("bell_uses",mark.uses);t.putInt("bell_mode",mark.mode);t.putInt("bell_seconds",mark.seconds);});
  var lines=new ArrayList<Component>(v.get(DataComponents.LORE).lines());
+ if(mark.uses>0){
+  var d=Collections31.byId.get(k);
+  if(d!=null)lines.set(0,text("房卡   ·   剩余 "+mark.uses+" / "+d.maxUses()+" 次   ·   "+Collections31.resale(k,mark.uses)+" 币",GREEN));
+ }
  lines.add(text("第 "+mark.round+" 局   "+mark.source,GOLD));
  lines.add(text("藏品  "+mark.serial.substring(0,Math.min(8,mark.serial.length())).toUpperCase(Locale.ROOT),BLUE));
  v.set(DataComponents.LORE,new ItemLore(lines));return v;
@@ -2005,7 +2055,7 @@ boolean met(Quest q,Map<String,Integer> now,int value,boolean special,int end){
  case "road"->s.road>=n;
  case "collect"->found(0,prizes.length)>=n;
  case "operation"->special&&s.op==t;
- case "group"->{int cnt=0;for(int i=t*12;i<t*12+12;i++)if(i!=32)cnt+=gained(s,now,i);yield cnt>=n;}
+ case "group"->{int cnt=Collections31.matches(s,now,t);for(int i=t*12;i<t*12+12;i++)if(i!=32)cnt+=gained(s,now,i);yield cnt>=n;}
  case "route"->s.op<0&&s.route==t&&end==s.exit;
  case "quiet"->s.kills==0;
  case "streak"->s.streak>=n;
@@ -2058,7 +2108,7 @@ void settleStories(int net,boolean special,int end){
  b.looted.addAll(s.searched);
  if(b.bonusDone){b.events[b.bonusEvent+6]++;b.bonusNext=(b.bonusEvent+1)%12;}
  if(s.eventDone[4])b.bonusNext=6;if(s.eventDone[3])b.bonusNext=8;
- for(int i=0;i<prizes.length;i++)if(gained(s,now,i)>0){b.ledger.putIfAbsent("p"+i,s.round);if(prizes[i].t==5)b.redFinds++;if(i>=140&&i<=155)b.samples++;}
+ for(int i=0;i<prizes.length;i++)if(gained(s,now,i)>0){b.ledger.putIfAbsent("p"+i,s.round);if(prizes[i].t>=5)b.redFinds++;if(i>=140&&i<=155)b.samples++;}
  advanceCase();
 }
 void muster(){
@@ -2508,7 +2558,7 @@ void honor(String n,boolean condition){
  if(!root&&(tick<nextMedal||post!=null||study!=null||sheet!=null||p.containerMenu!=p.inventoryMenu))return;
  if(list.award(a,"mark")){honored.add(n);if(!root)nextMedal=tick+80;}
 }
-void medalTick(){var b=s.book;lab.award();vaults.honors();campaign.medals();
+void medalTick(){var b=s.book;lab.award();vaults.honors();campaign.medals();gallery.awards();
  honor("enter/a00",true);
  honor("enter/a01",s.wins>0);
  honor("enter/a02",b.books>0);
@@ -2586,10 +2636,11 @@ void medalTick(){var b=s.book;lab.award();vaults.honors();campaign.medals();
  honor("home/a02",homeStage()>=2);
  honor("home/a03",homeStage()>=3);
  honor("home/a04",homeStage()>=4);
- honor("home/a05",homeExhibits()>=1);
- honor("home/a06",homeExhibits()>=4);
- honor("home/a07",homeExhibits()>=8);
- honor("home/a08",homeExhibits()>=16);
+ int displayed=homeExhibits()+gallery.displayed();
+ honor("home/a05",displayed>=1);
+ honor("home/a06",displayed>=4);
+ honor("home/a07",displayed>=8);
+ honor("home/a08",displayed>=16);
  honor("home/a09",completedType(2)>=1);
  honor("home/a10",completedType(2)>=10);
  honor("home/a11",completedType(2)>=30);
@@ -2898,10 +2949,10 @@ void medalTick(){var b=s.book;lab.award();vaults.honors();campaign.medals();
    aptLabel(out,desk,1.42,"desk."+i,APT_DESK[i],"gold");
    ItemStack stack=aptRead(i);int z=id(stack);
    aptLabel(out,plinth,2.65,"case."+i,z<0?"展位 "+(i+1):prizes[z].name,z<0?"gray":"aqua");
-   vaults.display(i,z);
+   vaults.display(i,z);gallery.display(out,i);
    if(z>=0){
     String tag="jl.apt.item."+i+"."+z;
-    String model=String.format(Locale.ROOT,"seuraid:p%03d",z);
+    String model=Collections31.model(z);
     out.put(tag,Vaults.miniature(z)?Vaults.model(plinth,tag,z):aptDisplay(plinth,1.5,tag,"item:{id:\"minecraft:prismarine_shard\",count:1,components:{\"minecraft:item_model\":\""+model+"\"}}",true));
    }
    if(i%4==0)aptLabel(out,new BlockPos(aptX(i/4),34,aptZ(i/4)-5),4.1,"room."+i,APT_ROOM[i/4],"yellow");

@@ -92,6 +92,7 @@ public final class StudioLedgerTest {
         reject(l,A,"save",null);
         reject(l,A,"save",item("outside",295,100,"任务",10));
         reject(l,A,"save",item(id(1),317,100,"任务",10));
+        reject(l,A,"save",item(id(1),443,100,"任务",10));
         reject(l,A,"save",item(id(1),-1,100,"任务",10));
         reject(l,A,"save",item(id(1),295,0,"任务",10));
         reject(l,A,"save",item(id(1),295,101,"任务",10));

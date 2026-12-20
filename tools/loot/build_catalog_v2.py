@@ -176,7 +176,7 @@ COLLECTIBLES_RAW = [
     ("c113_future_photo", 311, "尚未发生的毕业合照（银框）", "bell_anomaly", "", 5, 2, 2, 13600, "3d_pedestal", ["archive"], [7], ["locker13"], ["glint", "anomaly_sample"], "第十三号柜必出核心大红：照片里有所有人，包括正看它的你。"),
     ("c114_tide_projector", 123, "潮声手摇铜制放映机", "bell_anomaly", "", 5, 3, 2, 16200, "3d_pedestal", ["club"], [7], ["strongbox"], ["glint", "event_award"], "摇动手柄，重看九龙湖启用以来的二十个夏天。"),
     ("c115_dusk_loop", 154, "暮色回环（莫比乌斯双环仪）", "bell_anomaly", "prestige_pillars", 6, 2, 2, 22000, "3d_pedestal", ["archive"], [7], ["strongbox", "locker13"], ["glint", "anomaly_sample", "prestige_red"], "双环永不停止交错旋转，落日金光一次又一次升起。极罕见秘宝。"),
-    ("c116_lake_heart", 116, "九龙湖之心（潮汐水晶体）", "bell_anomaly", "prestige_pillars", 6, 3, 2, 26000, "3d_pedestal", ["archive"], [7], ["strongbox", "locker13"], ["glint", "prestige_red"], "晶莹蓝水多面体，内部封存着随真实潮汐涨退的湖水。对标海洋之泪。"),
+    ("c116_lake_heart", 116, "九龙湖之心（潮汐水晶体）", "bell_anomaly", "prestige_pillars", 6, 3, 2, 26000, "3d_pedestal", ["archive"], [7], ["strongbox", "locker13"], ["glint", "prestige_red"], "里面封着一小片九龙湖。每次铃响，水面就多出一道涟漪。"),
     ("c117_zero_bell", 155, "第零声钟（原初悬浮铜钟核）", "bell_anomaly", "prestige_pillars", 6, 2, 3, 36000, "3d_pedestal", ["archive"], [7], ["strongbox", "locker13", "instrument"], ["glint", "anomaly_sample", "prestige_red", "hourly_chime"], "全游镇馆之巅。指针尚未走动，整片湖面已随它的轻鸣苏醒。"),
 
     # --- 谱系六：匠心微缩 & 纪念秘宝 (9) ---
@@ -678,7 +678,7 @@ def build_contacts_economy(catalog: dict) -> dict:
             "generalMultiplier": 1.0,
             "storyUnlock": {"rank": 3, "id": "bond_0_badges", "title": "两张工牌的真相"},
             "exchanges": [
-                {"itemKey": "key_champion_gold", "rankReq": 2, "valuePoints": 1800, "cashFallback": 2200},
+                {"itemKey": "key_champion_gold", "rankReq": 2, "valuePoints": 1800, "cashFallback": 2300},
                 {"itemKey": "key_jizhong_red", "rankReq": 3, "valuePoints": 3600, "cashFallback": 4500},
                 {"itemKey": "pass_no_run", "rankReq": 1, "valuePoints": 400, "cashFallback": 520},
             ],
@@ -708,7 +708,7 @@ def build_contacts_economy(catalog: dict) -> dict:
             "generalMultiplier": 1.0,
             "storyUnlock": {"rank": 3, "id": "bond_2_cold", "title": "敲门前先问冷不冷"},
             "exchanges": [
-                {"itemKey": "med_adrenaline", "rankReq": 1, "valuePoints": 380, "cashFallback": 500},
+                {"itemKey": "med_adrenaline", "rankReq": 1, "valuePoints": 380, "cashFallback": 520},
                 {"itemKey": "med_eyedrops", "rankReq": 1, "valuePoints": 160, "cashFallback": 210},
                 {"itemKey": "key_clinic_gold", "rankReq": 2, "valuePoints": 1750, "cashFallback": 2200},
             ],
@@ -724,7 +724,7 @@ def build_contacts_economy(catalog: dict) -> dict:
             "storyUnlock": {"rank": 3, "id": "bond_3_lamp", "title": "留灯的理由"},
             "exchanges": [
                 {"itemKey": "key_coldroom_purple", "rankReq": 1, "valuePoints": 700, "cashFallback": 950},
-                {"itemKey": "food_bento_box", "rankReq": 0, "valuePoints": 150, "cashFallback": 200},
+                {"itemKey": "food_bento_box", "rankReq": 0, "valuePoints": 150, "cashFallback": 220},
                 {"itemKey": "med_ice_pack", "rankReq": 1, "valuePoints": 100, "cashFallback": 130},
             ],
         },

@@ -366,7 +366,7 @@ final class Vaults {
     void unseal(){
         overflow.clear();
         for(var a:new ArrayList<>(b.s.cargo)){
-            if(a.id()!=SEALED)continue;
+            if(a.id()!=SEALED||b.field.packed(a.mark()))continue;
             b.s.cargo.remove(a);
             if(a.mark()==null || a.mark().round()!=b.s.round)continue;
             for(var entry:state().placed.entrySet()){
@@ -405,8 +405,8 @@ final class Vaults {
         state().placed.clear();opening=-1;overflow.clear();
     }
     void honors(){
-        b.honor("found/miniatures",b.found(312,317)==5);
-        b.honor("found/picture",b.s.gallery[311]);
+        b.honor("found/miniatures",java.util.stream.IntStream.range(312,317).allMatch(b.gallery::collected));
+        b.honor("found/picture",b.gallery.collected(311));
         b.honor("found/luggage",b.found(300,306)==6);
         b.honor("found/packed",state().packedOut>0);
     }

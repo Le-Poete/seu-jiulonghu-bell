@@ -2,6 +2,8 @@ package seu.v2;
 
 import java.io.IOException;
 import java.io.Reader;
+import java.io.StringReader;
+import seu.TokenCurve;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -74,12 +76,13 @@ public final class ContainerCore {
         public boolean lockOpened;
         public boolean alerted;
         public boolean packed;
-        public final String crateSerial = UUID.randomUUID().toString();
+        public final String crateSerial;
 
         public ContainerInstance(
             String siteId, String familyId, String roomId, String roomName,
             boolean lockedRoom, List<SlotItem> slots, boolean lockOpened
         ) {
+            this.crateSerial = UUID.randomUUID().toString();
             this.siteId = siteId;
             this.familyId = familyId;
             this.roomId = roomId;
@@ -142,15 +145,21 @@ public final class ContainerCore {
     private final Map<Integer, List<ItemDef>> keycardsByTier = new HashMap<>();
 
     public ContainerCore(ItemCatalog catalog, Path containersJson, Path keycardRoomsJson) throws IOException {
+        this(catalog, new StringReader(Files.readString(containersJson)), new StringReader(Files.readString(keycardRoomsJson)));
+    }
+
+    public ContainerCore(ItemCatalog catalog, Reader familiesReader, Reader roomsReader) {
         this.catalog = catalog;
-        try (Reader r = Files.newBufferedReader(containersJson, StandardCharsets.UTF_8)) {
+        {
+            Reader r = familiesReader;
             RawContainers raw = ItemCatalog.GSON.fromJson(r, RawContainers.class);
             for (var e : raw.revealTimingsMs.entrySet()) {
                 revealTimingsMs.put(Integer.parseInt(e.getKey()), e.getValue());
             }
             for (FamilyDef f : raw.families) families.put(f.id(), f);
         }
-        try (Reader r = Files.newBufferedReader(keycardRoomsJson, StandardCharsets.UTF_8)) {
+        {
+            Reader r = roomsReader;
             RawKeycardRooms raw = ItemCatalog.GSON.fromJson(r, RawKeycardRooms.class);
             for (KeycardRoomDef kr : raw.rooms) keycardRooms.put(kr.roomId(), kr);
         }
@@ -159,7 +168,7 @@ public final class ContainerCore {
 
     private void indexPools() {
         for (ItemDef it : catalog.items) {
-            if (it.hasFlag("milestone_only") || "part_sealed_crate".equals(it.key())) continue;
+            if (it.hasFlag("milestone_only") || it.pools() == null || it.pools().isEmpty()) continue;
             byTier.computeIfAbsent(it.tier(), k -> new ArrayList<>()).add(it);
             if (it.isKeycard() && it.maxUses() > 0) {
                 keycardsByTier.computeIfAbsent(it.tier(), k -> new ArrayList<>()).add(it);
@@ -180,6 +189,21 @@ public final class ContainerCore {
     public SearchSession session() { return activeSession; }
     public int revealTimeMs(int tier) { return revealTimingsMs.getOrDefault(tier, 350); }
 
+    // Only materialised sites are saved. An interrupted inspection resumes at the first unknown slot.
+    public record RaidState(Set<String> opened, List<ContainerInstance> sites) {}
+    public RaidState snapshot() {
+        return new RaidState(new LinkedHashSet<>(unlockedRooms), List.copyOf(activeContainers.values()));
+    }
+    public void restore(RaidState state) {
+        resetRaid();
+        if (state == null) return;
+        unlockedRooms.addAll(state.opened());
+        for (ContainerInstance v : state.sites()) {
+            activeContainers.put(v.siteId, v);
+            if (v.packed) packedCrates.put(v.crateSerial, v);
+        }
+    }
+
     public void resetRaid() {
         unlockedRooms.clear();
         activeContainers.clear();
@@ -192,7 +216,7 @@ public final class ContainerCore {
         KeycardRoomDef def = keycardRooms.get(roomId);
         if (def == null) return true;
         if (unlockedRooms.contains(roomId)) return true;
-        for (GridInventory inv : List.of(bag, safe)) {
+        for (GridInventory inv : new GridInventory[]{bag, safe}) {
             if (inv == null) continue;
             for (GridInventory.Piece p : inv.pieces()) {
                 if (def.keycardKey().equals(p.itemKey()) && p.usesLeft() > 0) {
@@ -210,6 +234,8 @@ public final class ContainerCore {
         String siteId, String familyId, String roomId, String roomName,
         boolean lockedRoom, int round, int mode, Random rng
     ) {
+        ContainerInstance prior = activeContainers.get(siteId);
+        if (prior != null) return prior;
         FamilyDef fam = families.get(familyId);
         if (fam == null) throw new IllegalArgumentException("Unknown family: " + familyId);
         double boost = 1.0;
@@ -220,7 +246,19 @@ public final class ContainerCore {
         boolean instant = "INSTANT".equals(fam.openMode());
         List<SlotItem> slots = new ArrayList<>(rolled.size());
         for (ItemDef d : rolled) {
-            Provenance prov = catalog.ensureProvenance(d.key(), null, roomName, round, mode, 0);
+            Provenance prov;
+            if (d.hasFlag("apiToken")) {
+                int tokens = TokenCurve.roll(rng.nextDouble());
+                d = catalog.require(switch (TokenCurve.tier(tokens)) {
+                    case 280 -> "api_trial";
+                    case 281 -> "api_standard";
+                    case 282 -> "api_research";
+                    default -> "api_cluster";
+                });
+                prov = Provenance.create(roomName, round, mode, 0, tokens);
+            } else {
+                prov = catalog.ensureProvenance(d.key(), null, roomName, round, mode, 0);
+            }
             slots.add(new SlotItem(d.key(), d.maxUses(), prov, instant));
         }
         ContainerInstance inst = new ContainerInstance(
@@ -329,17 +367,19 @@ public final class ContainerCore {
 
     /** Advances lock timer by 1 tick (50ms). Returns true on the exact tick that triggers alert! */
     public boolean tickLock() {
-        if (activeSession == null || !activeSession.isLocking()) return false;
+        if (activeSession == null) return false;
         ContainerInstance inst = activeContainers.get(activeSession.siteId);
         FamilyDef fam = families.get(inst.familyId);
+        boolean locking = activeSession.isLocking();
+        if (!locking && (!"STREAM".equals(fam.openMode()) || inst.nextUnrevealedIndex() < 0)) return false;
         activeSession.lockTicksElapsed++;
-        activeSession.lockTicksRemaining--;
+        if (locking) activeSession.lockTicksRemaining--;
         boolean alertNow = false;
         if (!inst.alerted && fam.alertTick() > 0 && activeSession.lockTicksElapsed == fam.alertTick()) {
             inst.alerted = true;
             alertNow = true;
         }
-        if (activeSession.lockTicksRemaining <= 0) {
+        if (locking && activeSession.lockTicksRemaining <= 0) {
             inst.lockOpened = true;
             prepareNextReveal(inst, activeSession);
         }
@@ -386,6 +426,7 @@ public final class ContainerCore {
     public GridInventory.Piece takeSlot(String siteId, int slotIndex, GridInventory target, boolean isSafe) {
         ContainerInstance inst = activeContainers.get(siteId);
         if (inst == null || slotIndex < 0 || slotIndex >= inst.slots.size()) return null;
+        if (inst.packed || !inst.lockOpened || (inst.lockedRoom && !isRoomUnlocked(inst.roomId))) return null;
         SlotItem slot = inst.slots.get(slotIndex);
         if (slot.taken || !slot.revealed) return null;
         ItemDef def = catalog.require(slot.itemKey);
@@ -405,6 +446,7 @@ public final class ContainerCore {
         Provenance crateMark = new Provenance(inst.crateSerial, inst.roomName, round, mode, 0, 0, "");
         GridInventory.Piece piece = bag.autoPlace("part_sealed_crate", 0, crateMark);
         if (piece == null) return null;
+        if (activeSession != null && siteId.equals(activeSession.siteId)) interruptSearch();
         inst.packed = true;
         packedCrates.put(inst.crateSerial, inst);
         return piece;
@@ -416,8 +458,8 @@ public final class ContainerCore {
         for (GridInventory.Piece p : new ArrayList<>(bag.pieces())) {
             if (!"part_sealed_crate".equals(p.itemKey()) || p.provenance() == null) continue;
             ContainerInstance crate = packedCrates.remove(p.provenance().serial());
-            bag.remove(p.uid());
             if (crate == null) continue;
+            bag.remove(p.uid());
             for (SlotItem slot : crate.slots) {
                 if (!slot.taken) {
                     slot.revealed = true;

@@ -24,9 +24,11 @@ def export(pack,publication,outdir):
         require(not any("/bell-studio/" in k or k.endswith(("bell-progress.json","session.lock","bell-previous.json"))
                         or "/players/" in k or "/playerdata/" in k for k in names),"必须使用未经游玩的干净创作版底包")
         meta=json.loads(src.read(INDEX))
-        require(meta["versionId"]=="3.0.0-alpha.1" and "overrides/mods/seu-raid-3.0-alpha.1.jar" in names,"底包版本应为 3.0 Alpha 1")
+        version=meta["versionId"].split("-",1)[0].removesuffix(".0")
+        require(version in ("3.0","3.1") and meta["versionId"]==version+".0-alpha.1" and "overrides/mods/seu-raid-"+version+"-alpha.1.jar" in names,"需要 3.0 或 3.1 Alpha 1 底包")
+        if version=="3.0":require(all(x["item"]<317 for x in doc["entries"]),"新版藏品需要 3.1 底包")
         meta["versionId"]+="-club."+str(doc["release"])
-        dest=outdir/("SEU_Bell_3.0_club_"+str(doc["release"])+"_26.3.mrpack")
+        dest=outdir/("SEU_Bell_"+version+"_club_"+str(doc["release"])+"_26.3.mrpack")
         require(not dest.exists(),"该版本文件已存在，换一个输出目录")
         with tempfile.TemporaryDirectory(dir=outdir) as t:
             candidate=Path(t)/"pack.mrpack"

@@ -28,7 +28,7 @@ public class TestClient {
   var p=b.p;var s=b.s;var a=s.book;int t=b.tick;
   when=t+15;
   switch(step++){
-  case 0->{check(s.schema==20,"schema");check(prizes.length==318,"317 finds + sealed crate");b.medalTick();check(b.honored.size()>=10,"native advancements "+b.honored.size());b.open(0);}
+  case 0->{check(s.schema==21,"schema");check(prizes.length==485,"318 original + 167 new IDs");b.medalTick();check(b.honored.size()>=10,"native advancements "+b.honored.size());b.open(0);}
   case 1->{shots=1;}
   case 2->{b.open(60);}
   case 3->{shots=1;}
@@ -673,7 +673,7 @@ public class TestClient {
   }
   if(step==0){
    b.p.getInventory().clearContent();s.mode=0;b.start(1,false);
-   check(s.active&&s.gallery.length==318,"318 entries");
+   check(s.active&&s.gallery.length==prizes.length,"full item registry");
    check(b.lab.nearest()!=null&&v.nearest()!=null,"combined navigation");
    int[] n=new int[5];for(int key:r.placed.keySet())n[Vaults.site(key).type()]++;
    check(n[0]>=25&&n[0]<=35&&n[1]>=8&&n[1]<=12&&n[2]==5&&n[3]==5&&n[4]<=1,"roll "+Arrays.toString(n));

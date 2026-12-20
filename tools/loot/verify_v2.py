@@ -108,11 +108,21 @@ def main():
         assert c["storyUnlock"]["rank"] == 3
         for ex in c["exchanges"]:
             assert ex["itemKey"] in item_map
-            assert ex["cashFallback"] >= ex["valuePoints"]
+            assert ex["cashFallback"] >= max(ex["valuePoints"],item_map[ex["itemKey"]]["price"])
 
-    # Confirm rebuild.py non-recursive production/*.java assert still intact
-    prod_root_java = sorted(p.stem for p in (ROOT / "production").glob("*.java"))
-    assert len(prod_root_java) == 17, f"Unexpected root production/*.java count: {len(prod_root_java)}"
+    ids = json.loads((RES/"gallery_ids.json").read_bytes())
+    assert len(ids) == len(set(ids)) == 167
+    assert all(item_map[k]["domain"] == "COLLECTIBLE" for k in ids[:125])
+    assert all(item_map[k]["domain"] != "COLLECTIBLE" for k in ids[125:])
+    assert {x["key"] for x in catalog["items"] if x["legacyId"] is None} <= set(ids)
+    assert len({(p["x"], p["y"], p["z"]) for p in sites["sites"]}) == len(sites["sites"])
+    for i,k in enumerate(ids[:125],1):
+        assert k.startswith(f"c{i:03d}_"), "Keep published collection IDs stable"
+    for k in ids:
+        item = item_map[k]
+        legacy = item["legacyId"]
+        icon = "gallery/"+k if legacy is None or (item.get("extra") or {}).get("maxUses") else f"p{legacy:03d}"
+        assert (RES / "assets/seuraid/items" / (icon+".json")).is_file(), icon
 
     print("[PASS] All cross-schema, room, keycard, set, migration, and rebuild invariants verified!")
 

@@ -84,8 +84,11 @@ public final class ContactEconomy {
     private final Set<String> unlockedStories = new LinkedHashSet<>();
 
     public ContactEconomy(ItemCatalog catalog, Path contactsJson) throws IOException {
+        this(catalog, new java.io.StringReader(Files.readString(contactsJson)));
+    }
+    public ContactEconomy(ItemCatalog catalog, Reader r) {
         this.catalog = catalog;
-        try (Reader r = Files.newBufferedReader(contactsJson, StandardCharsets.UTF_8)) {
+        {
             RawEconomy raw = ItemCatalog.GSON.fromJson(r, RawEconomy.class);
             this.rankThresholds = raw.rankThresholds;
             this.rankLabels = raw.rankLabels;
@@ -94,6 +97,18 @@ public final class ContactEconomy {
             this.maxAff = raw.maxAffinityPerGift;
             this.contacts = List.copyOf(raw.contacts);
         }
+    }
+
+    public record State(int[] rep, int[] credits, Set<String> stories) {}
+    public State snapshot() { return new State(rep.clone(), credits.clone(), new LinkedHashSet<>(unlockedStories)); }
+    public void restore(State s) {
+        Arrays.fill(rep,0);
+        Arrays.fill(credits,0);
+        unlockedStories.clear();
+        if (s == null) return;
+        System.arraycopy(s.rep(),0,rep,0,rep.length);
+        System.arraycopy(s.credits(),0,credits,0,credits.length);
+        unlockedStories.addAll(s.stories());
     }
 
     public ContactDef contact(int id) { return contacts.get(id); }
@@ -128,6 +143,8 @@ public final class ContactEconomy {
         }
         if (vault != null) {
             int copies = vault.countCopies(itemKey);
+            if (!allowLastCopy && copies > 1 && !vault.hasSpareCopy(itemKey))
+                return new GiftQuote(false, "副本都在展出，请先撤下一件。", false, 0, 0);
             if (copies <= 0) return new GiftQuote(false, "典藏库中没有该藏品。", false, 0, 0);
             if (!allowLastCopy && copies <= 1) {
                 return new GiftQuote(false, "已自动锁留最后 1 件孤品，防止手滑误送。", false, 0, 0);
@@ -169,7 +186,7 @@ public final class ContactEconomy {
      * Exchanges a contact offer (e.g. Purple/Gold/Red multi-use Keycard).
      * Uses accrued contact creditPoints first, and seamlessly pays any remaining gap with playerCash.
      */
-    public ExchangeResult exchange(int contactId, String itemKey, int playerCash) {
+    public ExchangeResult quote(int contactId, String itemKey, int playerCash) {
         ContactDef c = contacts.get(contactId);
         ExchangeOffer offer = null;
         for (ExchangeOffer ex : c.exchanges()) {
@@ -187,7 +204,6 @@ public final class ContactEconomy {
         if (playerCash < cashNeeded) {
             return new ExchangeResult(false, "好感点数与校园币不足，还差 " + (cashNeeded - playerCash) + " 币。", null, 0, 0, 0, playerCash);
         }
-        credits[contactId] -= spendCredits;
         int remCash = playerCash - cashNeeded;
         ItemDef minted = catalog.require(offer.itemKey());
         return new ExchangeResult(
@@ -201,10 +217,14 @@ public final class ContactEconomy {
         );
     }
 
-    /** Convenience helper: places a freshly exchanged item straight into a GridInventory. */
-    public GridInventory.Piece mintIntoGrid(ExchangeResult res, GridInventory grid, int round) {
-        if (!res.success()) return null;
-        Provenance prov = catalog.ensureProvenance(res.mintedItemKey(), null, "联系人兑换", round, 1, 0);
-        return grid.autoPlace(res.mintedItemKey(), res.mintedUses(), prov);
+    /** Charge the wallet only after the item actually fits. A quote carries no item. */
+    public ExchangeResult exchangeIntoGrid(int contactId, String itemKey, int playerCash, GridInventory grid, int round) {
+        ExchangeResult deal = quote(contactId, itemKey, playerCash);
+        if (!deal.success()) return deal;
+        Provenance prov = catalog.ensureProvenance(itemKey, null, "联系人兑换", round, 1, 0);
+        if (grid.autoPlace(itemKey, deal.mintedUses(), prov) == null)
+            return new ExchangeResult(false, "请先腾出足够的连续空间。", null, 0, 0, 0, playerCash);
+        credits[contactId] -= deal.creditsSpent();
+        return deal;
     }
 }

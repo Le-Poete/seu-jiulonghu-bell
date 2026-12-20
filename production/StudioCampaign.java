@@ -16,7 +16,7 @@ final class StudioCampaign {
         int round=-1;
     }
     static boolean collectible(Entry e){
-        return e.item()>=0&&e.item()<Vaults.SEALED&&e.item()!=32&&e.item()!=CampusLab.MEDAL
+        return e.item()>=0&&e.item()<=Collections31.LAST_RELIC&&e.item()!=Vaults.SEALED&&e.item()!=32&&e.item()!=CampusLab.MEDAL
                 &&(e.item()<118||e.item()>123);
     }
     static boolean legal(Entry e){

@@ -39,6 +39,24 @@ public final class MuseumVault {
     private final String[] corkboard = new String[CORKBOARD_SLOTS];
     private final String[] pedestals = new String[PEDESTAL_SLOTS];
 
+    public record State(Set<String> seen, Map<String,Integer> firsts, List<StoredRelic> relics,
+                        String[] board, String[] stands) {}
+    public State snapshot() {
+        return new State(new LinkedHashSet<>(almanacSeen), new LinkedHashMap<>(firstRound),
+            List.copyOf(vault.values()), corkboard.clone(), pedestals.clone());
+    }
+    public void restore(State state) {
+        almanacSeen.clear(); museumDiscovered.clear(); firstRound.clear(); vault.clear();
+        Arrays.fill(corkboard,null); Arrays.fill(pedestals,null);
+        if (state == null) return;
+        almanacSeen.addAll(state.seen());
+        firstRound.putAll(state.firsts());
+        museumDiscovered.addAll(firstRound.keySet());
+        for (StoredRelic v : state.relics()) vault.put(v.relicUid,v);
+        for (int i=0; i<state.board().length; i++) mountCorkboard(i,state.board()[i]);
+        for (int i=0; i<state.stands().length; i++) mountPedestal(i,state.stands()[i]);
+    }
+
     public MuseumVault(ItemCatalog catalog) {
         this.catalog = catalog;
     }
@@ -88,7 +106,8 @@ public final class MuseumVault {
     }
 
     public boolean hasSpareCopy(String itemKey) {
-        return countCopies(itemKey) >= 2;
+        return countCopies(itemKey) >= 2 && vault.values().stream()
+                .anyMatch(v -> v.itemKey.equals(itemKey) && !isMounted(v.relicUid));
     }
 
     /**
@@ -130,7 +149,7 @@ public final class MuseumVault {
         if (slot < 0 || slot >= PEDESTAL_SLOTS) return false;
         if (relicUid == null) { pedestals[slot] = null; return true; }
         StoredRelic r = vault.get(relicUid);
-        if (r == null) return false;
+        if (r == null || !"3d_pedestal".equals(catalog.require(r.itemKey).displayMode())) return false;
         unmountEverywhere(relicUid);
         pedestals[slot] = relicUid;
         return true;

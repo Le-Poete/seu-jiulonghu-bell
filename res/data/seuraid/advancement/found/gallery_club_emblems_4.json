@@ -1,0 +1,19 @@
+{
+  "parent": "seuraid:found/a00",
+  "criteria": {
+    "mark": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": "四大社团器物徽章",
+    "description": "集齐「四大社团器物徽章」的所有藏品。",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "frame": "goal",
+    "hidden": false
+  }
+}

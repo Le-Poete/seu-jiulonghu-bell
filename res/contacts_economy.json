@@ -41,7 +41,7 @@
           "itemKey": "key_champion_gold",
           "rankReq": 2,
           "valuePoints": 1800,
-          "cashFallback": 2200
+          "cashFallback": 2300
         },
         {
           "itemKey": "key_jizhong_red",
@@ -113,7 +113,7 @@
           "itemKey": "med_adrenaline",
           "rankReq": 1,
           "valuePoints": 380,
-          "cashFallback": 500
+          "cashFallback": 520
         },
         {
           "itemKey": "med_eyedrops",
@@ -155,7 +155,7 @@
           "itemKey": "food_bento_box",
           "rankReq": 0,
           "valuePoints": 150,
-          "cashFallback": 200
+          "cashFallback": 220
         },
         {
           "itemKey": "med_ice_pack",
