@@ -36,3 +36,6 @@ bell-previous.json
 /tools/loot/校园地图.html
 Thumbs.db
 .DS_Store
+
+/tools/loot/viewer/*.html
+/tools/loot/viewer/*.png

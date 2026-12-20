@@ -20,7 +20,9 @@ quality=[(-p['price']/weights[i],-p['price'],i) for i,p in enumerate(catalog)]
 model_names=java_list('LABELS');pack_names=java_list('packNames')
 grids=list(zip(java_list('COL'),java_list('ROW')))
 assert grids==[(3,3),(6,3),(9,3),(9,4),(9,5),(9,6)]
-assert all(max(q['width'],q['height'])<=3 and weights[i]<=6 for i,q in enumerate(catalog))
+assert all(max(q['width'],q['height'])<=3 and
+           (weights[i]<=6 or i==317 and weights[i]==9 and q['price']==0)
+           for i,q in enumerate(catalog))
 model_theme=Counter((id_,p['kind']) for id_,p in zip(data['models'],data['loot']))
 model_count=Counter(data['models'])
 tabs={};prob={}
@@ -52,6 +54,8 @@ def write_csv(fn,rows):
  with fn.open('w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows(rows)
 def directory():
  from PIL import Image
+ from laptop_art import guide_fields
+ from vault_items import guide_fields as vault_fields
  iconroot=out/'assets/seuraid'
  old=load(source/'prizes.json')
  assert all(all(v[q]==catalog[i][q] for q in v if q!='price') for i,v in enumerate(old))
@@ -82,9 +86,12 @@ def directory():
   if any(i in v for v in pool):extras.append('地面散物')
   if i in (0,2,3,6):extras.append('出发点')
   if not choose and extras:choose.append(extras.pop(0))
-  assert choose,i
   med=124<=i<=139
   note='仅限当局乘车一次，不能带出' if i==32 else '专场奖品，不可带入或保护' if 118<=i<=123 else '包扎间隔8秒' if med else '计入异常样本' if 140<=i<=155 else '周年展品' if 96<=i<=115 else ''
+  if 280<=i<=317:
+   main,other,note=guide_fields(i) if i<292 else vault_fields(i)
+   choose,extras=[main],[other] if other else []
+  assert choose,i
   rows.append([i,p['name'],p['group'],p['tier'],f"{p['width']}×{p['height']}",weights[i],prices[i],round(prices[i]/weights[i],2),p['food'] if not med and p['food'] else '',p['food'] if med else '','、'.join(choose),'、'.join(extras),note,p['story']])
  write_csv(here/'物资图鉴.csv',rows)
  print('Validated',len(rows)-1,'items,',len(used),'unique new textures,',len(tabs),'loot tables.',flush=True)

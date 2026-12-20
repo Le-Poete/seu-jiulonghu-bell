@@ -1,0 +1,5 @@
+RELEASE 算力工作站
+RELEASE status 等待第一张额度卡
+RELEASE 出击  ▸  标准
+RELEASE raid (-10.5, 65.0, 1514.5) null chapter=true
+RELEASE 笔记本电脑

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "伯奇与斯温纳顿-戴尔猜想",
+  "description": "第五格里的草稿一直叠到窗台。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:prismarine_crystals"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

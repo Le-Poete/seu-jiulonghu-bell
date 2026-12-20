@@ -14,19 +14,21 @@ public class TestClient {
  void tell(Object a){System.out.println("CHECK "+a);}
  void client(ClientTickEvent.Post ev){
   Minecraft c=Minecraft.getInstance();ticks++;if(c.player!=null)world++;
+  if(delayedShot>0&&--delayedShot==0)shots=1;
+  if((qa.equals("survey")||qa.equals("vaultWorld")||qa.equals("vaultResume"))&&c.player!=null&&!c.gui.hud.isHidden())c.gui.hud.toggle();
   if(qa.equals("movie"))capture(c);if(shots>0){shots--;tell("screen "+c.gui.screen());Screenshot.grab(c,false);}
   if(done||ticks>13000||world==0&&ticks>2100){if(c.level!=null)c.disconnectWithSavingScreen();c.stop();}
  }
  void check(boolean q,String name){if(!q)throw new AssertionError(name);tell("OK "+name);count++;}
  void play(PlayerTickEvent.Post ev){
   Bell b=Bell.instance;if(b==null||ev.getEntity()!=b.p||b.s==null||done||b.tick<when)return;
-  try{if(qa.equals("movie"))movie(b);else if(qa.equals("flight"))flightCase(b);else if(qa.equals("identity"))identity(b);else if(qa.equals("volume"))volume(b);else if(qa.equals("resume"))full(b);else activity(b);}catch(Throwable ex){tell("FAIL step="+step);ex.printStackTrace();done=true;}
+  try{if(qa.equals("vaultCheck")||qa.equals("vaultResume"))vaultChecks(b);else if(qa.equals("vaultWorld"))vaultWorld(b);else if(qa.startsWith("token"))tokens(b);else if(qa.equals("survey"))survey(b);else if(qa.equals("labResume"))labResume(b);else if(qa.equals("lab"))lab(b);else if(qa.equals("movie"))movie(b);else if(qa.equals("flight"))flightCase(b);else if(qa.equals("identity"))identity(b);else if(qa.equals("volume"))volume(b);else if(qa.equals("resume"))full(b);else activity(b);}catch(Throwable ex){tell("FAIL step="+step);ex.printStackTrace();done=true;}
  }
  void activity(Bell b){
   var p=b.p;var s=b.s;var a=s.book;int t=b.tick;
   when=t+15;
   switch(step++){
-  case 0->{check(s.schema==20,"schema");check(prizes.length==280,"280 loot");b.medalTick();check(b.honored.size()>=10,"native advancements "+b.honored.size());b.open(0);}
+  case 0->{check(s.schema==20,"schema");check(prizes.length==318,"317 finds + sealed crate");b.medalTick();check(b.honored.size()>=10,"native advancements "+b.honored.size());b.open(0);}
   case 1->{shots=1;}
   case 2->{b.open(60);}
   case 3->{shots=1;}
@@ -311,4 +313,408 @@ public class TestClient {
  }
 
 
+
+ // Lab QA uses a separate client and a fresh world. Finish "lab", reopen the same save with "labResume".
+ int computer;
+ void desk(Bell b,int slot){
+  Pin a=CampusLab.pin(slot);
+  b.p.teleportTo(b.w,a.x()+.5,a.y()-.94,a.z()+2.17,Set.of(),180f,14f,false);
+  b.p.setInvulnerableTime(200);
+ }
+ boolean marked(Bell b,int i){
+  var a=b.server.getAdvancements().get(key("seuraid:millennium/a0"+i));
+  if(a==null)throw new AssertionError("Missing advancement "+i);
+  return b.p.getAdvancements().getOrStartProgress(a).isDone();
+ }
+ void lab(Bell b){
+  var r=b.s.lab;var s=b.s;int t=b.tick;when=t+14;
+  switch(step++){
+   case 0->{
+    check(CampusLab.sites.length==67&&CampusLab.rooms.size()==35,"desk manifest");
+    check(!marked(b,0)&&!marked(b,2),"hidden at start");
+    var legacy=gson.toJsonTree(s).getAsJsonObject();legacy.remove("lab");
+    check(gson.fromJson(legacy,State.class).lab.target==-1,"2.0 defaults");
+    b.open(0);b.press(0,13);
+   }
+   case 1->{check(b.p.containerMenu.getSlot(4).getItem().getHoverName().getString().contains("第一张"),"panel");shots=1;}
+   case 2->{
+    b.start(0,false);check(s.active&&r.disks.size()==16,"sixteen laptops");
+    check(r.disks.keySet().stream().filter(j->CampusLab.sites[j-CampusLab.OFFSET].dorm()).count()==4,"four dorm rooms");
+    check(r.disks.keySet().stream().map(j->CampusLab.pin(j).name()).distinct().count()==16,"one per room");
+    b.press(0,13);check(s.stopTarget==102 && b.target().equals(b.lab.nearest()),"navigation");
+    computer=r.disks.keySet().stream().filter(j->CampusLab.sites[j-CampusLab.OFFSET].desk()).findFirst().orElseThrow();
+    // Fixed credit for repeatable save/reload assertions.
+    r.cards.remove(computer);r.disks.get(computer)[1]=282;
+    desk(b,computer);when=t+45;
+   }
+   case 3->{
+    b.syncSites();check(b.lab.exists(computer),"dorm spawn "+computer);
+    check(b.w.getBlockState(CampusLab.pin(computer).pos()).getValue(net.minecraft.world.level.block.state.properties.BlockStateProperties.LIT),"lit");
+    tell("looking "+b.looking());shots=1;b.search(computer);when=t+9;
+   }
+   case 4->{check(b.searchLeft>0 && !s.searched.contains(computer),"search delay");b.closePack();check(b.inspect<0,"cancel");when=t+20;}
+   case 5->{check(!s.searched.contains(computer),"cancel does not consume");shots=1;when=t+8;}
+   case 6->{b.search(computer);when=t+42;}
+   case 7->{
+    check(b.browse!=null && b.sheet.offers().size()>=2 && s.searched.size()==1,"desktop offers");
+    check(!b.w.getBlockState(CampusLab.pin(computer).pos()).getValue(net.minecraft.world.level.block.state.properties.BlockStateProperties.LIT),"sleep");
+    shots=1;
+   }
+   case 8->{
+    check(b.handle("take",1,0,0,0).startsWith("✓")&&b.count(282)==1,"take credit");
+    check(!b.protect(282)&&b.handle("safe",s.cargo.getFirst().key(),0,0,0).contains("不能保护"),"credit at risk");
+    check(r.disks.get(computer)[1]==-1,"item removed durably");
+    b.closePack();b.search(computer);check(b.browse.getItem(1).isEmpty() && s.searched.size()==1,"no reroll");
+    b.closePack();b.save();tell("FINISH "+count);done=true;
+   }
+  }
+ }
+ void labResume(Bell b){
+  var r=b.s.lab;var s=b.s;var p=b.p;int t=b.tick;when=t+16;
+  switch(step++){
+   case 0->{
+    check(s.active && r.disks.size()==16 && b.count(282)==1 && s.searched.size()==1,"resumed active");
+    computer=s.searched.iterator().next();
+    b.syncSites();b.search(computer);
+    check(b.browse!=null && b.browse.getItem(1).isEmpty() && !b.browse.getItem(0).isEmpty(),"only remaining files");
+    check(b.handle("take",0,0,0,0).startsWith("✓"),"download application");
+    b.closePack();b.finish(true,"带回第一张额度卡");
+    check(s.gallery[282] && b.count(282)==1 && r.charge==0,"extract credit");
+    b.sell(true,true);check(b.count(282)==1,"bulk sale safe");
+    b.start();check(!s.active && b.count(282)==1,"cannot redeploy with API");
+    b.open(65);b.press(65,12);
+    check(b.count(282)==0 && r.charge==8 && r.target==0,"deposit exactly once");
+    b.press(65,12);check(r.charge==8,"no double deposit");
+    check(!marked(b,0),"locked before Riemann");
+   }
+   case 1->{
+    shots=1;
+    int old=r.work;b.lab.second();check(r.work==old+2,"base speed");
+    b.grant(prize(290,1));b.press(65,15);
+    check(r.gpu==1 && b.count(290)==0,"install GPU");
+    old=r.work;b.lab.second();check(r.work==old+3,"GPU speed");
+   }
+   case 2->{
+    p.closeContainer();b.start(1,true);check(s.active,"second raid");
+    check(s.searched.isEmpty()&&r.disks.values().stream().allMatch(x->x[0]>=284),"refill");
+    computer=r.disks.keySet().stream().filter(j->!CampusLab.sites[j-CampusLab.OFFSET].dorm()).findFirst().orElseThrow();
+    desk(b,computer);when=t+45;
+   }
+   case 3->{
+    b.syncSites();check(b.lab.exists(computer),"teaching spawn");shots=1;
+    r.work=177;int n=r.charge;b.lab.second();
+    check(r.done[0]==1 && r.charge==n-1,"in raid research");
+    check(b.stow(283),"carry high tier credit");
+   }
+   case 4->{
+    b.finish(false,"测试未撤离");check(!s.gallery[283]&&b.count(283)==0&&r.done[0]==1,"lose carried credit only");
+    for(int i=0;i<310;i++)b.lab.second();
+    check(r.total()==2 && r.charge==2&&r.target==-1,"unlock 2/7 + overflow");
+    check(marked(b,0)&&marked(b,1)&&marked(b,2)&&!marked(b,3)&&!marked(b,8),"bread auto-award");
+    b.open(65);
+   }
+   case 5->{
+    b.press(65,31);for(int i=0;i<125;i++)b.lab.second();
+    check(r.done[3]==2 && r.charge==0 && r.target==3,"empty credit pause");
+    b.grant(prize(283,3));for(int i=0;i<3;i++)b.press(65,13);
+    check(r.charge==60,"buffer");
+    b.grant(prize(280,1));b.press(65,10);check(b.count(280)==1,"full buffer leaves item");
+    b.press(65,30);check(r.target==2&&r.done[3]==2,"switch safely");shots=1;
+   }
+   case 6->{
+    for(int i=2;i<7;i++){
+     if(r.charge<CampusLab.COST[i]){
+      b.grant(prize(283,2));b.press(65,13);b.press(65,13);
+     }
+     b.press(65,28+i);
+     for(int j=0;j<CampusLab.COST[i]*60;j++)b.lab.second();
+     check(marked(b,i+1)&&r.solved(i)&&r.total()==i+1,"topic "+i);
+    }
+    check(marked(b,8)&&r.finale && s.gallery[291] && s.mail.contains(291),"seven solved");
+    p.closeContainer();b.mailbox();b.mailbox();b.lab.award();
+    check(b.count(291)==1&&s.mail.isEmpty(),"single delivery");
+    b.sell(true,true);check(b.count(291)==1,"medal protected");
+    b.lab.press(10);int money=s.cash;
+    for(int j=0;j<60;j++)b.lab.second();
+    b.lab.press(42);b.lab.press(42);
+    check(s.cash==money+90,"one payout");
+    when=t+67;
+   }
+   case 7->{check(r.celebrated,"safe finale");shots=1;}
+   case 8->{b.open(65);}
+   case 9->{shots=1;}
+   case 10->{p.closeContainer();b.save();tell("FINISH "+count);done=true;}
+  }
+ }
+
+ void survey(Bell b){
+  int i=step++,offset=CampusLab.OFFSET;var r=b.s.lab;
+  when=b.tick+3;
+  if(i==0){
+   b.start(0,false);r.disks.clear();
+   for(int j=0;j<CampusLab.sites.length;j++)r.disks.put(offset+j,new int[]{287,281,290});
+   computer=offset+13;desk(b,computer);when=b.tick+70;return;
+  }
+  if(i==1){shots=1;when=b.tick+10;return;}
+  if(i==2){computer=offset+5;desk(b,computer);when=b.tick+55;return;}
+  if(i==3){shots=1;when=b.tick+10;return;}
+  if(i==4){b.search(computer);when=b.tick+42;return;}
+  if(i==5){shots=1;when=b.tick+10;return;}
+  if(i==6)b.closePack();
+  int j=i-6;
+  if(j<CampusLab.sites.length){
+   computer=offset+j;var pin=CampusLab.pin(computer);desk(b,computer);
+   var pos=pin.pos();b.w.getChunkAt(pos);b.syncSites();
+   var front=pos.south();
+   check(b.lab.exists(computer)&& !b.w.isEmptyBlock(pos.below()) &&
+    b.w.getBlockState(front).getCollisionShape(b.w,front).isEmpty(),
+    "site "+j+" "+pin.name()+" "+b.w.getBlockState(pos.below())+" front "+b.w.getBlockState(front));
+   var old=r.disks.remove(computer);b.syncSites();
+   check(b.w.isEmptyBlock(pos),"remove stale "+j);r.disks.put(computer,old);return;
+  }
+  b.finish(false,"巡查完毕");tell("FINISH "+count);done=true;
+ }
+
+ ItemStack credit(Bell b,int n){
+  return b.recordItem(TokenCurve.tier(n),new Mark(UUID.randomUUID().toString(),"测试",b.s.round,n));
+ }
+ void tokens(Bell b){
+  int t=b.tick;when=t+15;
+  var r=b.s.lab;var s=b.s;var inv=b.p.getInventory();
+  if(qa.equals("tokenReload")){
+   check(!s.active && r.remainder==1234567 && r.charge==23 && r.target==0,"reopen exact balance");
+   check(CampusLab.tokens(inv.getItem(9))==7654321,"physical card persists");
+   b.open(65);b.press(65,54);
+   check(r.balance()==100888888 && inv.getItem(9).isEmpty(),"spend physical card after reopen");
+   tell("FINISH "+count);done=true;return;
+  }
+  if(qa.equals("tokens")){
+   switch(step++){
+    case 0->{
+     b.start(0,false);
+     check(r.disks.size()==16,"normal roll");
+     for(var e:r.disks.entrySet()){
+      Mark m=r.cards.get(e.getKey());int k=e.getValue()[1];
+      if(k<0 && m!=null || k>=0 && (m==null || TokenCurve.tier(m.tokens())!=k))throw new AssertionError("tier");
+     }
+     check(!r.cards.isEmpty(),"generated credit records "+r.cards.size());
+     computer=r.cards.keySet().iterator().next();desk(b,computer);when=t+54;
+    }
+    case 1->{
+     b.syncSites();b.search(computer);when=t+45;
+    }
+    case 2->{
+     Mark m=r.cards.get(computer);int n=m.tokens();
+     check(CampusLab.tokens(b.browse.getItem(1))==n && b.sheet.offers().size()>=2,"amount generated "+n);
+     check(b.readMark(b.browse.getItem(1)).equals(m),"serial and amount");
+     shots=1;
+    }
+    case 3->{
+     b.closePack();b.search(computer);check(b.readMark(b.browse.getItem(1)).equals(r.cards.get(computer)),"no reroll");
+     b.closePack();b.save();tell("FINISH "+count);done=true;
+    }
+   }return;
+  }
+  switch(step++){
+   case 0->{
+    check(s.active && s.searched.size()==1,"reopened raid");
+    computer=s.searched.iterator().next();
+    Mark m=r.cards.get(computer);int n=m.tokens(),k=TokenCurve.tier(n);
+    b.syncSites();b.search(computer);check(b.readMark(b.browse.getItem(1)).equals(m),"unchanged amount "+n);
+    check(b.handle("take",1,0,0,0).startsWith("✓") && !r.cards.containsKey(computer) && r.disks.get(computer)[1]==-1,"debit exactly once");
+    check(b.tidy() && s.cargo.getFirst().mark().equals(m),"tidy");
+    check(b.handle("unpack",s.cargo.getFirst().key(),0,0,0).startsWith("✓") && s.piles.getFirst().mark().equals(m),"drop on floor");
+    int key=-s.piles.getFirst().key()-1;
+    check(b.handle("take",key,0,0,0).startsWith("✓") && s.cargo.getFirst().mark().equals(m),"pick back up");
+    check(!b.protect(k) && b.apiValue(k)==TokenCurve.price(n),"at risk and exact sell value");
+    b.closePack();b.finish(true,"测试撤离");
+    check(s.report.startsWith("带出 "+TokenCurve.price(n)+"  ") && b.count(k)==1,"matching extraction value");
+    int slot=-1;for(int j=0;j<36;j++)if(id(inv.getItem(j))==k)slot=j;
+    check(slot>=0 && CampusLab.tokens(inv.getItem(slot))==n && b.readMark(inv.getItem(slot)).equals(m),"physical NBT");
+    int cash=s.cash;b.press(2,slot<9?slot+81:slot+45);
+    check(b.count(k)==0 && s.cash==cash+TokenCurve.price(n),"sell specific card");b.queue=-1;
+    inv.setItem(9,credit(b,7654321));inv.setItem(10,credit(b,10000));inv.setItem(11,credit(b,3990000));b.open(65);
+   }
+   case 1->{
+    b.press(65,10);
+    check(r.balance()==10000 && inv.getItem(10).isEmpty() && CampusLab.tokens(inv.getItem(9))==7654321,"smallest of same color");
+    b.lab.second();check(r.work==0 && r.charge==0,"no free work");
+    b.press(65,56);check(r.balance()==4000000 && inv.getItem(11).isEmpty(),"fractional point accumulated");
+    r.work=178;b.lab.second();check(r.balance()==0 && r.done[0]==1,"spend one point");
+    inv.setItem(12,credit(b,100000000));inv.setItem(13,credit(b,100000000));inv.setItem(14,credit(b,50000000));
+    b.press(65,57);b.press(65,58);b.press(65,59);
+    check(r.charge==50 && CampusLab.tokens(inv.getItem(14))==50000000,"capacity and overflow protection");
+    check(CampusLab.price(inv.getItem(14))==813 && TokenCurve.price(100000000)==1625,"price rounding");
+    check(CampusLab.tokens(prize(280,1))==4000000 && CampusLab.tokens(prize(281,1))==12000000 && CampusLab.tokens(prize(282,1))==32000000 && CampusLab.tokens(prize(283,1))==80000000,"2.1 cards");
+    r.charge=0;r.work=0;
+    inv.setItem(15,credit(b,93234567));b.press(65,60);
+    check(r.charge==23 && r.remainder==1234567,"exact balance");
+    b.p.closeContainer();b.save();tell("FINISH "+count);done=true;
+   }
+  }
+ }
+
+ void visitVault(Bell b,int key){
+  var a=Vaults.site(key);var d=a.dir();
+  double distance=Vaults.tall(a.type())?2.35:2.04;
+  double ax=a.x()+.5+d.getStepX()*distance+d.getStepZ()*.20,az=a.z()+.5+d.getStepZ()*distance-d.getStepX()*.20;
+  double h=65.04,y=a.y()+(Vaults.tall(a.type())?.86:.31);
+  b.p.teleportTo(b.w,ax,h,az,Set.of(),(float)Math.toDegrees(Math.atan2(ax-a.x()-.5,a.z()+.5-az)),(float)-Math.toDegrees(Math.atan2(y-h-1.62,distance)),false);
+  b.p.setInvulnerableTime(500);b.w.getChunkAt(a.pin().pos());b.syncSites();
+ }
+ int[] showcase={3,58,83,88,100};
+ void vaultWorld(Bell b){
+  var g=b.vaults;var s=b.s;int t=b.tick;when=t+12;
+  if(step==0){
+   s.mode=0;b.start(0,false);
+   check(s.active&&s.vaults.placed.size()>=43,"vault raid");
+   for(int i=0;i<showcase.length;i++)s.vaults.placed.put(Vaults.BASE+showcase[i],Vaults.generate(i,b.random));
+  }
+  int i=step/6;
+  if(i==5){b.finish(false,"展览结束");tell("FINISH "+count);done=true;return;}
+  int key=Vaults.BASE+showcase[i];
+  switch(step++%6){
+   case 0->{visitVault(b,key);when=t+55;}
+   case 1->{
+    check(g.exists(key),"present "+i+" "+b.looking());
+    var q=Vaults.site(key).pin().pos();
+    if(Vaults.tall(i))check(b.w.getBlockState(q.above()).is(VAULT_TOP.get()),"upper "+i);
+    check(b.w.getBlockState(q).getValue(Vaults.STAGE)==0,"closed "+i);
+    shots=1;
+   }
+   case 2->{g.begin(key,false);check(g.opening==key && b.inspectTime==Vaults.TIME[i],"opening "+i);when=t+Vaults.TIME[i]/2;}
+   case 3->{check(g.frame==1,"midway "+i);when=t+Vaults.TIME[i]/2+12;}
+   case 4->{
+    check(b.browse!=null && b.boxId==key && s.searched.contains(key),"unlocked "+i);
+    check(b.sheet.offers().size()>=1 && b.sheet.origin().equals(Vaults.NAMES[i]),"loot "+i);
+    if(i==4)check(b.sheet.offers().getFirst().id()==311,"photograph");
+    shots=1;
+   }
+   case 5->{b.closePack();check(b.w.getBlockState(Vaults.site(key).pin().pos()).getValue(Vaults.STAGE)==3,"open "+i);when=t+24;delayedShot=9;}
+  }
+ }
+ volatile int delayedShot;
+
+ void vaultChecks(Bell b){
+  var v=b.vaults;var r=b.s.vaults;var s=b.s;int t=b.tick;when=t+3;
+  if(qa.equals("vaultResume")){
+   if(step==0){
+    check(s.active && s.cargo.size()==1 && s.cargo.getFirst().id()==317 && s.cargo.getFirst().mark().round()==s.round,"resume sealed");
+    int stored=Vaults.BASE+88;check(r.placed.get(stored).packed,"only one manifest");
+    int prev=Vaults.BASE+3;visitVault(b,prev);
+    check(s.searched.contains(prev) && r.placed.get(prev).loot[0]==-1,"resume search empty slot");
+    b.search(prev);check(b.browse.getItem(0).isEmpty(),"empty after re-open");b.closePack();
+    visitVault(b,stored);check(!v.exists(stored),"no duplicate physical crate");
+    // Simulate a full equipment return. The raid guard drops unauthorized main-inventory stacks.
+    var receipt=b.p.getPersistentData().getCompoundOrEmpty(BAR16);
+    for(int i=0;i<27;i++)b.hold16(receipt,new ItemStack(Items.COBBLESTONE,64));
+    b.p.getPersistentData().put(BAR16,receipt);
+    for(int i=0;i<9;i++)if(b.p.getInventory().getItem(i).isEmpty())b.p.getInventory().setItem(i,new ItemStack(Items.COBBLESTONE,64));
+    b.finish(true,"整箱上交");check(!s.active && r.packedOut==1 && b.count(317)==0 && !s.gallery[317],"unseal at extraction");
+    check(s.gallery[310]&&s.gallery[315] && r.delivery.size()>=2,"mail overflow gallery");
+    check(b.s.report.startsWith("带出 "+(prizes[310].price()+prizes[315].price()+prizes[306].price())+"  "),"net counts overflow once");
+    b.p.getInventory().clearContent();b.mailbox();b.mailbox();
+    check(r.delivery.isEmpty() && b.count(310)==1 && b.count(315)==1 && b.count(306)==1,"one delivery");
+    b.s.book.done.add("m02");b.aptVisit(0);b.apartmentReturn();
+    b.p.getInventory().clearContent();
+    b.start(3,true);check(s.active && s.searched.isEmpty(),"clean new round");
+    r.placed.put(stored,Vaults.generate(3,b.random));visitVault(b,stored);v.begin(stored,true);
+    check(b.count(317)==1,"second seal");b.finish(false,"失败");
+    check(b.count(317)==0&&r.packedOut==1&&r.delivery.isEmpty(),"failed raid drops crate");
+    b.p.getInventory().clearContent();b.aptVisit(0);
+    if(b.homeStage()<1)b.apartmentAction(10);
+    b.aptVisit(0);check(b.inApartment(),"showcase room");
+    b.p.getInventory().setItem(8,b.recordItem(313,b.stamp(313)));check(b.aptTransfer(0,8).isEmpty(),"put mini on plinth");
+    var q=aptPoint(0,true);
+    b.p.teleportTo(b.w,q.getX()+.5,34.02,q.getZ()+2.45,Set.of(),180,6,false);
+    b.aptRefresh();when=t+85;step++;return;
+   }
+   if(step==1){
+    check(v.stageAt[0]==3,"miniature opens");
+    int n=0;
+    for(var e:b.w.getAllEntities())if(e.entityTags().contains("jl.apt.item.0.313")&&e instanceof net.minecraft.world.entity.Display.BlockDisplay){
+     var data=net.minecraft.world.level.storage.TagValueOutput.createWithContext(net.minecraft.util.ProblemReporter.DISCARDING,b.w.registryAccess());
+     e.saveWithoutId(data);
+     var actual=net.minecraft.world.level.block.state.BlockState.CODEC.parse(net.minecraft.nbt.NbtOps.INSTANCE,data.buildResult().get("block_state")).getOrThrow();
+     check(actual.is(VAULTS.get(1).get())&&actual.getValue(Vaults.STAGE)==3,"display shows open strongbox");n++;
+    }
+    check(n==1,"one 3D miniature");shots=1;step++;when=t+13;return;
+   }
+   if(step==2){
+    b.go(new Pin(40,34,215,"公寓",""),0);step++;when=t+27;return;
+   }
+   check(v.stageAt[0]==0,"miniature closes");
+   check(b.aptTransfer(0,-1).isEmpty()&&b.count(313)==1,"take miniature");
+   check(b.sell(true,true)==0 && b.count(313)==1,"mini kept on bulk sale");
+   for(int id=312;id<317;id++)s.gallery[id]=true;
+   b.nextMedal=0;v.honors();check(b.honored.contains("found/miniatures"),"native miniature award");
+   Random sample=new Random(22013L);
+   Set<Integer> drops=new TreeSet<>();
+   for(int type=0;type<5;type++){
+    int models=0;int[] owners=new int[6];
+    for(int i=0;i<10000;i++){
+     var box=Vaults.generate(type,sample);int size=box.loot.length;
+     if(size==0||Arrays.stream(box.loot).distinct().count()!=size)throw new AssertionError("empty / repeated");
+     int lo=new int[]{292,296,300,306,311}[type],hi=new int[]{295,299,305,310,311}[type];
+     if(box.loot[0]<lo||box.loot[0]>hi)throw new AssertionError("signature");
+     if(type==2){if(box.loot[0]!=300+box.owner)throw new AssertionError("owner");owners[box.owner]++;}
+     var pieces=new ArrayList<Piece>();
+     for(int id:box.loot){
+      if(id>=292)drops.add(id);
+      if(Vaults.miniature(id)){if(id!=312+type)throw new AssertionError("wrong model");models++;}
+      pieces.add(new Piece(pieces.size()+1,id,0,0,0));
+     }
+     if(type<=1 && new Layout(type==0?3:4,type==0?3:5,pieces).solve()==null)throw new AssertionError("layout");
+    }
+    check(Math.abs(models-10*Vaults.MINI_PER_MILLE[type])<160,"10000 "+Vaults.IDS[type]+" mini="+models+(type==2?" owners="+Arrays.toString(owners):""));
+   }
+   check(drops.size()==25 && !drops.contains(317),"25 finds and no sealed credential");
+   tell("FINISH "+count);done=true;return;
+  }
+  if(step==0){
+   b.p.getInventory().clearContent();s.mode=0;b.start(1,false);
+   check(s.active&&s.gallery.length==318,"318 entries");
+   check(b.lab.nearest()!=null&&v.nearest()!=null,"combined navigation");
+   int[] n=new int[5];for(int key:r.placed.keySet())n[Vaults.site(key).type()]++;
+   check(n[0]>=25&&n[0]<=35&&n[1]>=8&&n[1]<=12&&n[2]==5&&n[3]==5&&n[4]<=1,"roll "+Arrays.toString(n));
+   b.press(0,25);check(s.stopTarget==Vaults.TRACK && b.target().equals(v.nearest()),"navigate");
+   r.placed.clear();for(int i=0;i<Vaults.sites.length;i++)r.placed.put(Vaults.BASE+i,Vaults.generate(Vaults.sites[i].type(),b.random));
+   step++;return;
+  }
+  int index=step++-1;
+  if(index<Vaults.sites.length){
+   int k=Vaults.BASE+index;var p=Vaults.site(k);
+   visitVault(b,k);check(v.exists(k),"present "+index);
+   var pos=p.pin().pos();var front=pos.relative(p.dir());
+   check(!b.w.isEmptyBlock(pos.below())&&b.w.getBlockState(front).getCollisionShape(b.w,front).isEmpty(),"front "+index);
+   v.remove(k);check(b.w.isEmptyBlock(pos)&&(!Vaults.tall(p.type())||b.w.isEmptyBlock(pos.above())),"clean "+index);
+   return;
+  }
+  int i=index-Vaults.sites.length,prev=Vaults.BASE+3,k=Vaults.BASE+88;
+  switch(i){
+   case 0->{
+    s.cargo.clear();visitVault(b,prev);
+    v.begin(prev,false);check(b.inspect==prev,"begin");when=t+33;
+   }
+   case 1->{
+    check(v.frame==1,"unlatched");b.go(map.ends[s.origin],0);when=t+5;
+   }
+   case 2->{
+    check(v.opening==-1&&!s.searched.contains(prev),"cancel on distance");visitVault(b,prev);
+    b.search(prev);when=t+85;
+   }
+   case 3->{
+    check(s.searched.contains(prev)&&b.browse!=null,"open after cancellation");
+    check(b.handle("take",0,0,0,0).startsWith("✓") && r.placed.get(prev).loot[0]<0,"remove from manifest");
+    b.closePack();b.search(prev);check(b.browse.getItem(0).isEmpty(),"no duplicate");b.closePack();
+    s.cargo.clear();b.stow(20);visitVault(b,k);r.placed.get(k).loot=new int[]{310,315,306};v.begin(k,true);
+    check(v.exists(k)&&b.count(317)==0,"reject without 3x3 space");s.cargo.clear();
+    v.begin(k,true);check(b.count(317)==1&&!v.exists(k)&&b.areaUsed()==9,"3x3 packed");
+    check(!b.protect(317)&&!b.protect(312),"protection denied");
+    var a=s.cargo.getFirst();check(b.handle("unpack",a.key(),0,0,0).startsWith("✓"),"drop sealed box");
+    var f=s.piles.getFirst();check(b.handle("take",-f.key()-1,0,0,0).startsWith("✓")&&s.cargo.getFirst().mark().equals(a.mark()),"pick up intact");
+    b.save();tell("FINISH "+count);done=true;
+   }
+  }
+ }
 }

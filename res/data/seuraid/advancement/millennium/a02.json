@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "只需要大列巴就能解决吗？！！",
+  "description": "庞加莱猜想已有答案。那一格有人替你填上了。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:bread"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

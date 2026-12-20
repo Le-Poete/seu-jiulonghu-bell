@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "霍奇猜想",
+  "description": "一个人在黑板前，粉笔越写越短。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:amethyst_shard"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

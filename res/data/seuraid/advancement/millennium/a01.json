@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "黎曼猜想",
+  "description": "第一份课题归档。工作站多出六张便签。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:spyglass"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

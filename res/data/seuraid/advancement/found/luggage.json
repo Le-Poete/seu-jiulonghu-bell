@@ -1,0 +1,19 @@
+{
+ "parent": "seuraid:found/a00",
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "寝室灯还亮着",
+  "description": "把六位毕业生的私人物品都带回候车厅。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:blue_bed"
+  },
+  "frame": "goal",
+  "hidden": false
+ }
+}

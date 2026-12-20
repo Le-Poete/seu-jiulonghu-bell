@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "千禧年七大难题",
+  "description": "把机房里的那页草稿翻过来。",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "icon": {
+   "id": "minecraft:bookshelf"
+  },
+  "frame": "task",
+  "hidden": false,
+  "background": "minecraft:gui/advancements/backgrounds/adventure"
+ }
+}

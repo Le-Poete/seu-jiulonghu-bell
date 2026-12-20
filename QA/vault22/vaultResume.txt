@@ -1,0 +1,28 @@
+CHECK OK resume sealed
+CHECK OK only one manifest
+CHECK OK resume search empty slot
+CHECK OK empty after re-open
+CHECK OK no duplicate physical crate
+CHECK OK unseal at extraction
+CHECK OK mail overflow gallery
+CHECK OK net counts overflow once
+CHECK OK one delivery
+CHECK OK clean new round
+CHECK OK second seal
+CHECK OK failed raid drops crate
+CHECK OK showcase room
+CHECK OK put mini on plinth
+CHECK OK miniature opens
+CHECK OK display shows open strongbox
+CHECK OK one 3D miniature
+CHECK OK miniature closes
+CHECK OK take miniature
+CHECK OK mini kept on bulk sale
+CHECK OK native miniature award
+CHECK OK 10000 dispatch mini=152
+CHECK OK 10000 strongbox mini=396
+CHECK OK 10000 suitcase mini=449 owners=[2281, 2314, 1338, 1835, 1919, 313]
+CHECK OK 10000 instrument mini=512
+CHECK OK 10000 locker13 mini=1548
+CHECK OK 25 finds and no sealed credential
+CHECK FINISH 27

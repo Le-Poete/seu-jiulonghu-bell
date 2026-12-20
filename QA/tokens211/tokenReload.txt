@@ -1,0 +1,4 @@
+CHECK OK reopen exact balance
+CHECK OK physical card persists
+CHECK OK spend physical card after reopen
+CHECK FINISH 3

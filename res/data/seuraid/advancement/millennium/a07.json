@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "杨–米尔斯理论和质量缺口",
+  "description": "屏幕暗下去之前，结果终于传回来了。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:end_crystal"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

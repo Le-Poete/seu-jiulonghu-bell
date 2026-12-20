@@ -2,7 +2,7 @@
 Java,25,运行环境,,启动器选择 Java 25
 Minecraft,26.3,游戏本体,,启动器提供
 NeoForge,26.3.0.119,模组加载器,,https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.119/
-九龙湖 · 铃响之前,2.0.0,180 任务、280 物资、120 进度、八方声望、四室公寓及纪忠楼巡航,mods/seu-raid-2.0.jar,整合包内置，源码位于 JAR 的 META-INF/sources,c7043d58b897f8f9eeb251df697236093f409c53,466501ffc8e262242f0cf0f5aff85a8d260ee317a76b5868b4c624efa3c6792a5df87029d62345e6f719a5f971c9b71bc7cbfaae7de838af325650a734808fbf,868827
+九龙湖 · 铃响之前,3.0.0-alpha.1,校园创作工坊、单人搜打撤及第一卷,mods/seu-raid-3.0-alpha.1.jar,整合包内置，源码位于 JAR 的 META-INF/sources,e48cf83bb142db91a1f0ff8e897fb49eb9c3e5d7,fcdeb8484ca470081908255f1ce33485d9922aa1842b6aca7cc052ffd2726543469dfa085d3a26ed69c865631cdb38bc70b5a1c047ad6f34216d8290a40295f4,1179289
 FerriteCore,9.0.0-neoforge,内存优化,mods/ferritecore-9.0.0-neoforge.jar,https://modrinth.com/mod/uXXizFIs/version/LtVvw4uS,b8bfb14ba6ce7068aae08c3a132ca40bda6bd143,e96a99ac5539f56a1f4cd109d62b668ebd5283f0068491ede956f52e67023beba7abe2e40021499352ffc41ead950bebcabce7792352249a1b45c5dccb3cf99c,71947
 Lootr,1.25.42.124,搜刮与跨局重置,mods/lootr-neoforge-26.3-1.25.42.124.jar,https://modrinth.com/mod/EltpO5cN/version/PdFGq3vT,3f50747bfbca75afdfe8cb6cb2b1ed0ff8bc7a9c,e4046fb42bc66584c7b3c1c96063afc95bf8fc2bd45a00b53420ac43f0ed593c8bbd7682d8d1c9225f9529dea399423a9935b36692606d52d39f6a29e7b4508d,1526591
 Macaw's Doors,1.1.5,房间门,mods/mcw-doors-1.1.5-mc26.3neoforge.jar,https://modrinth.com/mod/kNxa8z3e/version/E2VcPSnN,4f076eb7560f77f233a229ff3a73821f3b84bd13,0334d495b433aab9144c4872275b8748c1574853f908d36eacc7a9438a0c19b7bb6671c335a9066cdb04f5ee406f4776fb46fdf5d9df8af546e6419ee7dfe1d7,1531340

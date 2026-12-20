@@ -1,0 +1,252 @@
+CHECK OK schema
+CHECK OK 317 finds + sealed crate
+CHECK OK native advancements 10
+CHECK OK deploy
+CHECK OK lootr
+CHECK OK medicine
+CHECK OK story1
+CHECK OK new item
+CHECK OK apartment
+CHECK OK inside
+CHECK OK display
+CHECK OK take
+CHECK OK return
+CHECK OK 180
+CHECK OK locations
+CHECK OK limits
+CHECK OK safe keep
+CHECK OK large item
+CHECK OK 120 advances present
+CHECK OK place rare
+CHECK OK fit
+CHECK OK start 2
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK failed loot
+CHECK OK settle 2
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK loss
+CHECK OK start 3
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK card
+CHECK OK card removed
+CHECK OK settle 3
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 4
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK checkpoint
+CHECK OK settle 4
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 5
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 5
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK no festival upgrade
+CHECK OK start 6
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 6
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK choice
+CHECK OK one choice
+CHECK OK case 2x2
+CHECK OK start 7
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 7
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 8
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK visit 3 s
+CHECK OK settle 8
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 9
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 9
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK old item id
+CHECK OK start 10
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK checkpoint
+CHECK OK settle 10
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK case 2x3
+CHECK OK home 2
+CHECK OK home 3
+CHECK OK home 4
+CHECK OK house rebuild
+CHECK OK joint requires own run
+CHECK OK start 11
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 11
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 12
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 12
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 13
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 13
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 14
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 14
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK case 3x3
+CHECK OK start 15
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 15
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 16
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 16
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 17
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 17
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 18
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 18
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 19
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 19
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 20
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 20
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 21
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 21
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 22
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 22
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 23
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 23
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 24
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 24
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 25
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 25
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 26
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 26
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 27
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 27
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 28
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 28
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 29
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 29
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 30
+CHECK OK spawn 602
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 30
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK start 31
+CHECK OK spawn 603
+CHECK OK search
+CHECK OK med carry
+CHECK OK settle 31
+CHECK OK one payout
+CHECK OK preserved
+CHECK OK active saved
+CHECK FINISH 251 checks over 30 rounds

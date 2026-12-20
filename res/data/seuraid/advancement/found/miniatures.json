@@ -1,0 +1,19 @@
+{
+ "parent": "seuraid:found/a00",
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "整个九龙湖都被我搬回家了",
+  "description": "成功带出全部五种高级容器的微缩模型。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:end_crystal"
+  },
+  "frame": "challenge",
+  "hidden": false
+ }
+}

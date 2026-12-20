@@ -1,0 +1,14 @@
+CHECK OK schema
+CHECK OK 292 loot
+CHECK OK native advancements 10
+CHECK OK deploy
+CHECK OK lootr
+CHECK OK medicine
+CHECK OK story1
+CHECK OK new item
+CHECK OK apartment
+CHECK OK inside
+CHECK OK display
+CHECK OK take
+CHECK OK return
+CHECK FINISH 13

@@ -1,0 +1,21 @@
+CHECK OK desk manifest
+CHECK OK hidden at start
+CHECK OK 2.0 defaults
+CHECK OK panel
+CHECK OK sixteen laptops
+CHECK OK four dorm rooms
+CHECK OK one per room
+CHECK OK navigation
+CHECK OK dorm spawn 864
+CHECK OK lit
+CHECK looking 宿舍笔记本    右键搜索
+CHECK OK search delay
+CHECK OK cancel
+CHECK OK cancel does not consume
+CHECK OK desktop offers
+CHECK OK sleep
+CHECK OK take credit
+CHECK OK credit at risk
+CHECK OK item removed durably
+CHECK OK no reroll
+CHECK FINISH 19

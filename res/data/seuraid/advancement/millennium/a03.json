@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "P 与 NP 问题",
+  "description": "机房的时钟转了十二圈，验收只用了一秒。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:comparator"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

@@ -1,0 +1,4 @@
+RELEASE workshop=true
+RELEASE campus=true
+RELEASE saved=true
+RELEASE lobby=true

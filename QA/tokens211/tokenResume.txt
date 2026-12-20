@@ -1,0 +1,19 @@
+CHECK OK reopened raid
+CHECK OK unchanged amount 9019787
+CHECK OK debit exactly once
+CHECK OK tidy
+CHECK OK drop on floor
+CHECK OK pick back up
+CHECK OK at risk and exact sell value
+CHECK OK matching extraction value
+CHECK OK physical NBT
+CHECK OK sell specific card
+CHECK OK smallest of same color
+CHECK OK no free work
+CHECK OK fractional point accumulated
+CHECK OK spend one point
+CHECK OK capacity and overflow protection
+CHECK OK price rounding
+CHECK OK 2.1 cards
+CHECK OK exact balance
+CHECK FINISH 18

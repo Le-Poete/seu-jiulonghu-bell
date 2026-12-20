@@ -1,0 +1,7 @@
+STUDIO OK reload live
+STUDIO OK reload journal
+STUDIO OK reload native award
+STUDIO OK reload UI
+STUDIO OK click 22,275
+STUDIO OK reload cash
+STUDIO PASS 6

@@ -1,0 +1,41 @@
+STUDIO OK ready
+STUDIO OK editor opens
+STUDIO OK click 120,46
+STUDIO OK campus
+STUDIO OK 317 display templates
+STUDIO OK right click
+STUDIO OK click 452,218
+STUDIO OK click 474,55
+STUDIO OK click 295,46
+STUDIO OK click 376,90
+STUDIO OK type 32426
+STUDIO OK type 24544
+STUDIO OK type 27004
+STUDIO OK type 20540
+STUDIO OK type 29677
+STUDIO OK type 21592
+STUDIO OK click 382,46
+STUDIO OK click 467,275
+STUDIO OK draft invisible
+STUDIO OK click 375,275
+STUDIO OK trial begins
+STUDIO OK trial isolated
+STUDIO OK click 469,46
+STUDIO OK click 411,228
+STUDIO OK click 329,176
+STUDIO OK published
+STUDIO OK Chinese author saved 纪忠楼值班员
+STUDIO OK native advancement registered
+STUDIO OK click 43,275
+STUDIO OK exit restores
+STUDIO OK journal
+STUDIO OK raid
+STUDIO OK raid aim
+STUDIO OK search
+STUDIO OK take
+STUDIO OK one item
+STUDIO OK same name rejected
+STUDIO OK raid success
+STUDIO OK native achievement
+STUDIO OK no replay
+STUDIO PASS 40

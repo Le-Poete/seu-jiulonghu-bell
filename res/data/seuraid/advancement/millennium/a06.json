@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "纳维–斯托克斯方程",
+  "description": "夜雨敲着机房的玻璃。最后一行随着水声落下。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:water_bucket"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "parent": "seuraid:millennium/a00"
+}

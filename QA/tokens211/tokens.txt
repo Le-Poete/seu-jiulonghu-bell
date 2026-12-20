@@ -1,0 +1,6 @@
+CHECK OK normal roll
+CHECK OK generated credit records 6
+CHECK OK amount generated 9019787
+CHECK OK serial and amount
+CHECK OK no reroll
+CHECK FINISH 5

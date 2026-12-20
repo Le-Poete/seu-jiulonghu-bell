@@ -1,0 +1,135 @@
+CHECK OK site 0 李文正 · 闭架书库 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 0
+CHECK OK site 1 李文正 · 闭架书库 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 1
+CHECK OK site 2 李文正 · 夜读阅览室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 2
+CHECK OK site 3 中庭借阅台 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 3
+CHECK OK site 4 中庭借阅台 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 4
+CHECK OK site 5 纪忠 · 模拟考场 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 5
+CHECK OK site 6 纪忠 · 模拟考场 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 6
+CHECK OK site 7 纪忠 · 模拟考场 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 7
+CHECK OK site 8 纪忠 · 模拟考场 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 8
+CHECK OK site 9 纪忠 · 讲义室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 9
+CHECK OK site 10 纪忠 · 讲义室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 10
+CHECK OK site 11 纪忠 · 讲义室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 11
+CHECK OK site 12 纪忠 · 讲义室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 12
+CHECK OK site 13 梅园 · 宿舍客厅 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 13
+CHECK OK site 14 梅园 · 宿舍客厅 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 14
+CHECK OK site 15 桃园 · 车协宿舍 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 15
+CHECK OK site 16 桃园 · 车协宿舍 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 16
+CHECK OK site 17 桃园 · 社区工坊 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 17
+CHECK OK site 18 橘园 · 生活角 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 18
+CHECK OK site 19 橘园 · 生活角 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 19
+CHECK OK site 20 兰园 · 共享洗衣房 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 20
+CHECK OK site 21 兰园 · 共享洗衣房 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 21
+CHECK OK site 22 兰园 · 通宵自习室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 22
+CHECK OK site 23 计算机楼 · 机房 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 23
+CHECK OK site 24 软件楼 · 通宵工作室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 24
+CHECK OK site 25 电工电子 · 实验间 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 25
+CHECK OK site 26 教一 · 早八阶梯教室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 26
+CHECK OK site 27 教一 · 早八阶梯教室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 27
+CHECK OK site 28 教一 · 早八阶梯教室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 28
+CHECK OK site 29 教一 · 早八阶梯教室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 29
+CHECK OK site 30 教八 · 打印店 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 30
+CHECK OK site 31 工科 · 课程设计展 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 31
+CHECK OK site 32 人文 · 校刊编辑室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 32
+CHECK OK site 33 人文 · 校刊编辑室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 33
+CHECK OK site 34 钟山 · 书画室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 34
+CHECK OK site 35 钟山 · 书画室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 35
+CHECK OK site 36 信息 · 电子实验室 Block{mcwfurnitures:oak_desk}[connection=single,facing=north] front Block{minecraft:air}
+CHECK OK remove stale 36
+CHECK OK site 37 李文正 · 旧刊修复室 Block{minecraft:dark_oak_planks} front Block{minecraft:air}
+CHECK OK remove stale 37
+CHECK OK site 38 李文正 · 旧刊修复室 Block{minecraft:dark_oak_planks} front Block{minecraft:air}
+CHECK OK remove stale 38
+CHECK OK site 39 李文正 · 夜间还书处 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 39
+CHECK OK site 40 李文正 · 夜间还书处 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 40
+CHECK OK site 41 纪忠 · 试卷装订室 Block{minecraft:green_concrete} front Block{minecraft:air}
+CHECK OK remove stale 41
+CHECK OK site 42 纪忠 · 试卷装订室 Block{minecraft:green_concrete} front Block{minecraft:air}
+CHECK OK remove stale 42
+CHECK OK site 43 纪忠 · 黑板报工坊 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 43
+CHECK OK site 44 纪忠 · 黑板报工坊 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 44
+CHECK OK site 45 梅园 · 针线角 Block{minecraft:pink_terracotta} front Block{minecraft:air}
+CHECK OK remove stale 45
+CHECK OK site 46 梅园 · 针线角 Block{minecraft:pink_terracotta} front Block{minecraft:air}
+CHECK OK remove stale 46
+CHECK OK site 47 桃园 · 单车维修间 Block{minecraft:iron_block} front Block{minecraft:air}
+CHECK OK remove stale 47
+CHECK OK site 48 桃园 · 单车维修间 Block{minecraft:iron_block} front Block{minecraft:air}
+CHECK OK remove stale 48
+CHECK OK site 49 兰园 · 晾晒间 Block{minecraft:pink_terracotta} front Block{minecraft:air}
+CHECK OK remove stale 49
+CHECK OK site 50 兰园 · 晾晒间 Block{minecraft:pink_terracotta} front Block{minecraft:air}
+CHECK OK remove stale 50
+CHECK OK site 51 兰园 · 晚间讨论室 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 51
+CHECK OK site 52 兰园 · 晚间讨论室 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 52
+CHECK OK site 53 计算机楼 · 存储实验室 Block{minecraft:black_concrete} front Block{minecraft:air}
+CHECK OK remove stale 53
+CHECK OK site 54 计算机楼 · 存储实验室 Block{minecraft:black_concrete} front Block{minecraft:air}
+CHECK OK remove stale 54
+CHECK OK site 55 电工电子 · 焊接工坊 Block{minecraft:iron_block} front Block{minecraft:air}
+CHECK OK remove stale 55
+CHECK OK site 56 电工电子 · 焊接工坊 Block{minecraft:iron_block} front Block{minecraft:air}
+CHECK OK remove stale 56
+CHECK OK site 57 教一 · 讲义校对室 Block{minecraft:green_concrete} front Block{minecraft:air}
+CHECK OK remove stale 57
+CHECK OK site 58 教一 · 讲义校对室 Block{minecraft:green_concrete} front Block{minecraft:air}
+CHECK OK remove stale 58
+CHECK OK site 59 教八 · 晒图室 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 59
+CHECK OK site 60 教八 · 晒图室 Block{minecraft:bookshelf} front Block{minecraft:air}
+CHECK OK remove stale 60
+CHECK OK site 61 人文 · 口述史工作室 Block{minecraft:dark_oak_planks} front Block{minecraft:air}
+CHECK OK remove stale 61
+CHECK OK site 62 人文 · 口述史工作室 Block{minecraft:dark_oak_planks} front Block{minecraft:air}
+CHECK OK remove stale 62
+CHECK OK site 63 钟山 · 印谱室 Block{minecraft:dark_oak_planks} front Block{minecraft:air}
+CHECK OK remove stale 63
+CHECK OK site 64 钟山 · 印谱室 Block{minecraft:dark_oak_planks} front Block{minecraft:air}
+CHECK OK remove stale 64
+CHECK OK site 65 信息 · 光纤实验室 Block{minecraft:black_concrete} front Block{minecraft:air}
+CHECK OK remove stale 65
+CHECK OK site 66 信息 · 光纤实验室 Block{minecraft:black_concrete} front Block{minecraft:air}
+CHECK OK remove stale 66
+CHECK FINISH 134

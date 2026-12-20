@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "成功——瘫坐眩晕",
+  "description": "七题归档。天亮了，去梅园吃早饭吧。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:nether_star"
+  },
+  "frame": "challenge",
+  "hidden": true
+ },
+ "parent": "seuraid:millennium/a01"
+}

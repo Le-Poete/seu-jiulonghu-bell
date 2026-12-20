@@ -1,0 +1,19 @@
+{
+ "parent": "seuraid:found/a00",
+ "criteria": {
+  "mark": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "display": {
+  "title": "密封交接",
+  "description": "没有拆开科研仪器箱，带着整箱物资成功撤离。",
+  "announce_to_chat": false,
+  "show_toast": true,
+  "icon": {
+   "id": "minecraft:chest"
+  },
+  "frame": "goal",
+  "hidden": false
+ }
+}

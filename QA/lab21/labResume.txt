@@ -1,0 +1,35 @@
+CHECK OK resumed active
+CHECK OK only remaining files
+CHECK OK download application
+CHECK OK extract credit
+CHECK OK bulk sale safe
+CHECK OK cannot redeploy with API
+CHECK OK deposit exactly once
+CHECK OK no double deposit
+CHECK OK locked before Riemann
+CHECK OK base speed
+CHECK OK install GPU
+CHECK OK GPU speed
+CHECK OK second raid
+CHECK OK refill
+CHECK OK teaching spawn
+CHECK OK in raid research
+CHECK OK carry high tier credit
+CHECK OK lose carried credit only
+CHECK OK unlock 2/7 + overflow
+CHECK OK bread auto-award
+CHECK OK empty credit pause
+CHECK OK buffer
+CHECK OK full buffer leaves item
+CHECK OK switch safely
+CHECK OK topic 2
+CHECK OK topic 3
+CHECK OK topic 4
+CHECK OK topic 5
+CHECK OK topic 6
+CHECK OK seven solved
+CHECK OK single delivery
+CHECK OK medal protected
+CHECK OK one payout
+CHECK OK safe finale
+CHECK FINISH 34

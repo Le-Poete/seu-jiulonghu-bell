@@ -56,7 +56,12 @@ def entry(p,w):
 def identifier(v):return v['modifier']['components']['minecraft:custom_data']['seu']
 def create():
  items,styles=read()
- put(out/'prizes.json',items)
+ # This generator owns 0–279. Later catalogs (e.g. laptop_art.py) append
+ # their own items without entering the 2.0 container pools.
+ catalog=out/'prizes.json'
+ extra=load(catalog)[len(items):] if catalog.exists() else []
+ assert all(p['id']==i for i,p in enumerate(extra,len(items)))
+ put(catalog,items+extra)
  # Fixed, reusable weighted themes. Preserve the separate one-pass and exhibit rolls.
  themes={
   'aid':(0,0,0,0,2,3),'food':(2,2,2,8,3),'market':(2,2,3,3,8,0),

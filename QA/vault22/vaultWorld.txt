@@ -1,0 +1,40 @@
+CHECK OK vault raid
+CHECK OK present 0 找回准考证  41%
+CHECK OK closed 0
+CHECK OK opening 0
+CHECK OK midway 0
+CHECK OK unlocked 0
+CHECK OK loot 0
+CHECK OK open 0
+CHECK OK present 1 校级保密柜  ·  右键开锁 9 秒  ·  当心声响
+CHECK OK upper 1
+CHECK OK closed 1
+CHECK OK opening 1
+CHECK OK midway 1
+CHECK OK unlocked 1
+CHECK OK loot 1
+CHECK OK open 1
+CHECK OK present 2 毕业生行李箱  ·  右键解开行李带
+CHECK OK closed 2
+CHECK OK opening 2
+CHECK OK midway 2
+CHECK OK unlocked 2
+CHECK OK loot 2
+CHECK OK open 2
+CHECK OK present 3 科研仪器箱  ·  右键拆封 12 秒  /  潜行右键整箱带走 3×3
+CHECK OK closed 3
+CHECK OK opening 3
+CHECK OK midway 3
+CHECK OK unlocked 3
+CHECK OK loot 3
+CHECK OK open 3
+CHECK OK present 4 13    ·    门缝里夹着一张相纸
+CHECK OK upper 4
+CHECK OK closed 4
+CHECK OK opening 4
+CHECK OK midway 4
+CHECK OK unlocked 4
+CHECK OK loot 4
+CHECK OK photograph
+CHECK OK open 4
+CHECK FINISH 39

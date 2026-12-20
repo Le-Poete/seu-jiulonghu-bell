@@ -1,6 +1,8 @@
 # 九龙湖 · 铃响之前
 
-东南大学九龙湖校区的 Minecraft 离线单人搜打撤项目。2.0 首测版收录第一卷《第七个夜晚》，包含 180 封委托、280 种物资和 120 项原版进度。
+3.0 Alpha 1 在 2.2 基础上开放 [校园创作工坊](docs/wiki/07-社团版本与试玩/06-校园创作工坊.md)。在候车厅输入 `/jl dev`。新委托和荣誉在游戏里编辑，原始任务仍沿用原稿流程。专服准备与可选 WorldEdit 见[安装说明](tools/studio/server_zh.md)。
+
+东南大学九龙湖校区的 Minecraft 离线单人搜打撤项目。2.2 试玩版收录第一卷《第七个夜晚》，包含 180 封委托、317 种入册物资和 133 项原版进度。
 
 [社团 Wiki](docs/wiki/00-首页.md) · [游玩说明](player.txt) · [维护手册](README_zh.md) · [首测记录](QA/测试记录.md)
 
@@ -10,6 +12,8 @@
 | --- | --- |
 | 任务、台词、回信和奖励 | [写信手册](story/创作手册.md)、[六份任务原稿](story/) |
 | 物资、占格、价格 | [物资表](res/prizes.json)、[战利品表](res/data/seuraid/loot_table/) |
+| 笔记本与算力工作站 | [玩法](docs/wiki/05-物资与交易/13-亮屏的笔记本.md)、[抽取曲线](production/TokenCurve.java)、[实现](production/CampusLab.java)、[刷新位置](res/laptop_sites.json) |
+| 高级容器与展柜 | [玩法与掉落](docs/wiki/05-物资与交易/14-第十三号柜.md)、[开合和结算](production/Vaults.java)、[候选点位](res/vault_sites.json)、[建模](tools/loot/vault_art.py) |
 | 对局判定、成长和公寓 | [Bell.java](production/Bell.java) |
 | 行囊和委托界面 | [CargoPanel.java](production/CargoPanel.java)、[Letters.java](production/Letters.java) |
 | 房间、搜刮点与室内陈设 | [点位](res/jiulong.json)、[陈设](res/interiors.json) |
@@ -28,11 +32,11 @@ python -B tools/loot/atlas20.py
 
 ## 构建整合包
 
-使用 Java 25、Minecraft 26.3、NeoForge 26.3.0.119。请在仓库外准备同版社团底包 `SEU_Bell_2.0_26.3.mrpack`。只更新任务时使用第一条命令。重编核心时使用第二条，还需要 JDK 25 和本机编译类路径。详见[维护手册](README_zh.md)。
+使用 Java 25、Minecraft 26.3、NeoForge 26.3.0.119。请在仓库外准备同版社团底包 `SEU_Bell_3.0-alpha.1_26.3.mrpack`。只更新任务时使用第一条命令。重编核心时使用第二条，还需要 JDK 25 和本机编译类路径。详见[维护手册](README_zh.md)。
 
 ```powershell
-python -B team_update.py "..\SEU_Bell_2.0_26.3.mrpack" story01
-python -B rebuild.py "..\SEU_Bell_2.0_26.3.mrpack" "..\classpath.txt" core01
+python -B team_update.py "..\SEU_Bell_3.0-alpha.1_26.3.mrpack" story01
+python -B rebuild.py "..\SEU_Bell_3.0-alpha.1_26.3.mrpack" "..\classpath.txt" core01
 ```
 
 两个脚本均在底包旁生成新文件，并沿用底包中的校园存档、配置与外部模组清单。`pack/` 用作版本对照，脚本不会自动将此处的修改写入新包。仓库不含世界存档、游戏客户端、外部模组 JAR 和本机类路径。

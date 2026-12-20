@@ -369,8 +369,8 @@ public final class CargoPanel extends Screen {
   g.fill(0,0,width,height,0x960a0b0f);
   var pose=g.pose();pose.pushMatrix();pose.translate(originX,originY);pose.scale(scale,scale);
   panel(g);left(g,s.active());
-  int count=0,sum=0,focus=-1,rotation=0;
-  for(Piece a:s.goods()){count+=area(a.id());sum+=prizes[a.id()].price();}
+  int count=0,sum=0,focus=-1,rotation=0,credit=0;
+  for(Piece a:s.goods()){count+=area(a.id());sum+=CampusLab.price(a.id(),a.mark());}
   int tier=s.tier(),cw=CASE_W[tier],ch=CASE_H[tier];
   lock(g,L,18);txt(g,"安全箱",L+13,20,INK);
   txt(g,caseName(tier),L+12,37,0xff664119);
@@ -395,10 +395,10 @@ public final class CargoPanel extends Screen {
   for(Piece a:s.goods()){
    int X=x0+a.x()*K,Y=y0+a.y()*K,w=span(a.id(),a.r(),0)*K,h=span(a.id(),a.r(),1)*K;
    boolean over=pointed&&hot(X,Y,w,h);card(g,a.id(),X,Y,w,h,a.key()==selected,over,false);
-   if(over){focus=a.id();rotation=a.r();}
+   if(over){focus=a.id();rotation=a.r();credit=CampusLab.tokens(focus,a.mark());}
   }
   Piece chosen=selected(s);
-  button(g,"保护 F",L,221,52,19,chosen!=null);
+  button(g,"保护 F",L,221,52,19,chosen!=null&&!CampusLab.api(chosen.id())&&chosen.id()!=Vaults.SEALED&&!Vaults.miniature(chosen.id()));
   button(g,chosen!=null&&chosen.id()>=124&&chosen.id()<=139?"治疗":"食用",L+55,221,52,19,chosen!=null&&s.active()&&prizes[chosen.id()].food()>0);
   button(g,s.active()?"卸下 X":"取出 X",L+110,221,52,19,chosen!=null);
   for(int i=0;i<9;i++)slot(g,i+36,L+i*18,HB,18,"",i+36==current());
@@ -429,9 +429,11 @@ public final class CargoPanel extends Screen {
     int vx=OX+w-5;
     txt(g,cut(o.name(),vx-OX-34-font.width(label)),OX+31,yy+5,color);
     right(g,label,vx,yy+5,0xffcfdae4);
-    txt(g,k<0?"普通补给":prizes[k].group(),OX+31,yy+17,0xffb6c2cc);
-    right(g,k<0?"单击收取":k==32?"限本局":prizes[k].price()+" 币",vx,yy+17,0xffefe5c4);
-    if(over){if(k<0)tip=o.stack();else{focus=k;rotation=0;}}
+    int units=CampusLab.tokens(o.stack());
+    String category=units>0?TokenCurve.digits(units)+" T":k<0?"普通补给":prizes[k].group();
+    txt(g,category,OX+31,yy+17,0xffb6c2cc);
+    right(g,k<0?"单击收取":k==32?"限本局":CampusLab.price(o.stack())+" 币",vx,yy+17,0xffefe5c4);
+    if(over){if(k<0)tip=o.stack();else{focus=k;rotation=0;credit=units;}}
    }
    if(n>ROWCOUNT){
     int h=RH*ROWCOUNT-2,sz=Math.max(8,h*ROWCOUNT/n);
@@ -444,7 +446,7 @@ public final class CargoPanel extends Screen {
     Piece target=position(s,x,y);
     if(drag||incoming!=null||chosen==null||target.x()!=chosen.x()||target.y()!=chosen.y()||target.r()!=chosen.r())preview(g,s,target);
    }
-   if(drag||incoming!=null){focus=item;rotation=rotate;}
+   if(drag||incoming!=null){focus=item;rotation=rotate;credit=incoming!=null?CampusLab.tokens(incoming.stack()):chosen==null?0:CampusLab.tokens(item,chosen.mark());}
   }
   pose.popMatrix();
   portrait(g,mx,my);
@@ -462,8 +464,8 @@ public final class CargoPanel extends Screen {
     var q=prizes[focus];int d=area(focus);
     g.setComponentTooltipForNextFrame(font,List.of(text(q.name(),COLORS[q.t()]&0xffffff),
      text(q.group()+"  ·  "+q.tier()+"  ·  "+dims(focus,rotation),0xcad9df),
-     text(focus==32?"仅限本局":q.price()+" 币   "+Math.round((float)q.price()/d)+" 币/格",0xffd369),
-     text(vault(s,x,y)?"单击取出":hot(OX,OY,162,ROWCOUNT*RH)?"单击收取   拖动放置":"R 旋转   F 保护   X "+(s.active()?"卸下":"取出"),0x9cabb5)),mx,my);
+     text(focus==Vaults.SEALED?"内容未知  ·  占九格":credit>0?TokenCurve.label(credit)+"   "+TokenCurve.price(credit)+" 币":focus==CampusLab.MEDAL?"荣誉纪念":focus==32?"仅限本局":q.price()+" 币   "+Math.round((float)q.price()/d)+" 币/格",0xffd369),
+     text(focus==Vaults.SEALED?"成功撤离后拆封  ·  X 卸下":Vaults.miniature(focus)?"带回后可在公寓陈列":CampusLab.api(focus)?"需随身撤离  ·  局外投入工作站":vault(s,x,y)?"单击取出":hot(OX,OY,162,ROWCOUNT*RH)?"单击收取   拖动放置":"R 旋转   F 保护   X "+(s.active()?"卸下":"取出"),0x9cabb5)),mx,my);
    }
   }
  }
