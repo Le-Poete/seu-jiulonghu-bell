@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>折叠校园 · 九龙湖 | 铃响之前</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#152e40;font-family:"Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1570px;margin:auto;padding:26px 3.1vw}
+header,nav,footer,.switch,.row{display:flex;align-items:center;gap:14px}
+header{border-bottom:1px solid #bac2bf;padding-bottom:19px;justify-content:space-between}
+h1{font-size:26px;margin:0;font-weight:800;letter-spacing:.05em}
+.small,footer{font-size:13px;color:#53686f}header b{color:#99702d;margin-right:10px}
+nav{justify-content:space-between;margin:18px 0 0}
+button{appearance:none;font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.switch{border:1px solid #a1aeaf;border-radius:6px;overflow:hidden;gap:0;font-size:14px}
+.switch button{padding:8px 20px}button:hover{background:#eceadf}.switch button.active{background:#153347;color:white}
+section{display:grid;grid-template-columns:minmax(0,1fr) 305px;gap:32px;align-items:start}
+aside{padding-top:22px}
+h2{font-size:21px;margin:0 0 8px}
+#plate{position:relative;background:#e5e8db;margin-top:14px;border:1px solid #a6b1ad;overflow:hidden;border-radius:4px;touch-action:none;cursor:crosshair}
+canvas{width:100%;display:block;aspect-ratio:1.262}
+#hint{position:absolute;padding:8px 12px;background:#183345ef;color:white;border-radius:3px;font-size:13px;pointer-events:none}
+#routes{margin:14px 0 19px;border-bottom:1px solid #c6ceca}
+#routes button{width:100%;padding:17px 10px 17px 12px;border-top:1px solid #c6ceca;text-align:left}
+#routes .active{background:white;box-shadow:inset 4px 0 var(--t)}
+.row{justify-content:space-between;gap:4px}
+.row strong{font-size:16px}.row small{font-size:14px;color:var(--t);font-weight:bold}
+.row strong:before{content:"";display:inline-block;width:10px;height:10px;background:var(--t);border-radius:50%;margin-right:8px}
+.bar{height:6px;background:#d7dbd4;position:relative;margin:13px 0 9px}
+.bar i{background:var(--t);display:block;height:6px}
+.row span{font-variant-numeric:tabular-nums;color:#43585e;font-size:13px}
+details{margin:16px 0;font-size:14px}summary{cursor:pointer}
+input{accent-color:#14354b;vertical-align:-1px}
+label{font-size:14px;cursor:pointer}
+.step{font-size:34px;font-weight:800;margin:10px 0 4px;letter-spacing:-.04em}
+#detail{line-height:1.7;font-size:14px;color:#405a68;min-height:70px}
+footer{margin-top:17px;justify-content:space-between;flex-wrap:wrap}
+#note{line-height:1.75;font-size:13px;color:#60727a;border-top:1px solid #c6ceca;margin-top:21px;padding-top:15px}
+@media(max-width:950px){section{grid-template-columns:1fr;gap:0}#routes{display:grid;grid-template-columns:1fr 1fr}main{padding:14px 3%}header,nav{flex-wrap:wrap;gap:8px}.switch button{padding:8px 12px}h1{font-size:21px}.row{flex-wrap:wrap}#detail{min-height:0}#routes button{padding:12px 8px}.row strong{font-size:14px}.row span{font-size:12px}}
+</style>
+<main>
+<header><h1>九龙湖  ·  折叠校园</h1><div class="small"><b>3.2 ALPHA 1</b> 铃响之前　/　步行路线图</div></header>
+<section>
+<div>
+<nav><div id="modes" class="switch"><button>3.1 原校园</button><button class="active">3.2 折叠版</button><button>同尺度叠放</button></div>
+<div><label><input id="bus" type="checkbox"> 校车站</label>　<label><input id="room" type="checkbox"> 60 间房</label></div></nav>
+<div id="plate"><canvas id="map" width="2000" height="1584"></canvas><div id="hint" hidden></div></div>
+</div>
+<aside><div class="row"><h2>穿校路线</h2><button class="small" id="all">全部显示 ↗</button></div>
+<div class="small">选一条路线查看变化，点地图可读坐标。</div>
+<div id="routes"></div><div class="small" id="reason"></div><div class="step" id="saving"></div><div id="detail"></div>
+<div id="note">按每秒 5.5 格连续跑步估算。实际时间会受冲刺加速、交战和搜刮影响。各路线均可反向出发。</div>
+</aside>
+</section>
+<footer><span>东南大学九龙湖校区　·　基于游戏方块绘制</span><span>原地理数据 © OpenStreetMap contributors · ODbL</span></footer>
+</main>
+<script>
+const data=/*DATA*/;
+const $=s=>document.getElementById(s), c=$('map'), ctx=c.getContext('2d');
+const colors=['#b34a2e','#085b98','#83519b','#007265'], names=['橘园 ⇄ 东门','南门 ⇄ 北门','钟山书院 ⇄ 梅园','兰园 ⇄ 梅园'];
+let mode=1,active=-1,ready=0;
+const time=n=>{let s=Math.round(n/5.5);return Math.floor(s/60)+'分'+String(s%60).padStart(2,'0')+'秒'};
+const walk=data[1].lengths,old=data[0].lengths;
+const pics=data.map(d=>{let im=new Image();im.onload=()=>{if(++ready===2)draw()};im.src='data:image/png;base64,'+d.img;return im});
+const buttons=names.map((n,i)=>{
+ let b=document.createElement('button');b.style.setProperty('--t',colors[i]);
+ b.innerHTML='<div class="row"><strong>'+n+'</strong><small>−'+Math.round(100-100*walk[i]/old[i])+'%</small></div><div class="bar"><i style="width:'+100*walk[i]/old[i]+'%"></i></div><div class="row"><span>'+old[i].toLocaleString()+' → '+walk[i].toLocaleString()+' 格</span><span>'+time(walk[i])+'</span></div>';
+ b.onclick=()=>{active=i===active?-1:i;draw()};$('routes').appendChild(b);return b;
+});
+const meta=()=>data[mode===1?1:0];
+function draw(){
+ if(ready<2)return;
+ const q=meta(),sx=2000/q.w,sy=1584/q.h, X=x=>(x-q.x)*sx,Y=z=>(z-q.z)*sy;
+ ctx.globalAlpha=1;ctx.imageSmoothingQuality='high';
+ ctx.drawImage(pics[mode===1?1:0],0,0,2000,1584);
+ if(mode===2){
+  ctx.fillStyle='#fffef9ad';ctx.fillRect(0,0,2000,1584);
+  const b=data[1];ctx.strokeStyle='#152e40';ctx.lineWidth=5;
+  ctx.drawImage(pics[1],X(b.x),Y(b.z),b.w*sx,b.h*sy);
+  ctx.strokeRect(X(b.x),Y(b.z),b.w*sx,b.h*sy);
+ }
+ const d=data[mode===0?0:1];
+ ctx.lineJoin='round';ctx.lineCap='round';
+ function line(pts,color,w){
+  ctx.beginPath();for(let [x,z] of pts)ctx.lineTo(X(x),Y(z));ctx.strokeStyle=color;ctx.lineWidth=w;ctx.stroke()
+ }
+ const show=i=>active===-1||active===i;
+ if(mode===2){ctx.setLineDash([12,12]);data[0].paths.forEach((p,i)=>{if(show(i))line(p,colors[i],6)});ctx.setLineDash([])}
+ d.paths.forEach((p,i)=>{if(show(i)){line(p,'#fffefa',15);line(p,colors[i],8)}});
+ function dot(x,y,r,bg,border){
+  ctx.fillStyle=bg;ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill();ctx.strokeStyle=border;ctx.lineWidth=3;ctx.stroke();
+ }
+ if($('room').checked)for(let [x,z] of d.rooms)dot(X(x),Y(z),8,'#df9321','#fff');
+ if($('bus').checked)for(let [x,z]of d.stops){ctx.fillStyle='#103547';ctx.fillRect(X(x)-16,Y(z)-16,32,32);ctx.fillStyle='white';ctx.font='bold 24px Arial';ctx.textAlign='center';ctx.fillText('B',X(x),Y(z)+8)}
+ d.marks.forEach(([x,z,name],i)=>{
+  let xx=X(x),yy=Y(z);const end=i<7;
+  if(!end&&mode===2)return;
+  if(!end&&c.clientWidth<550)return;
+  const fs=end?34:29;
+  ctx.textAlign='center';ctx.font='bold '+fs+'px "Microsoft YaHei",sans-serif';
+  let w=ctx.measureText(name).width+24,dx=i===1?-w*.5-18:i===4?w*.5+18:0,dy=i===3||i===6?44:i===2?-42:i===1||i===4?0:-36;
+  if(end){dot(xx,yy,14,'#152f40','#fff');ctx.fillStyle='#152f40';ctx.fillRect(xx+dx-w/2,yy+dy-23,w,46);ctx.fillStyle='white'}
+  else{ctx.fillStyle='#152f40';ctx.lineWidth=9;ctx.strokeStyle='#fffdf4';ctx.strokeText(name,xx,yy+8);dy=0}
+  ctx.fillText(name,xx+dx,yy+dy+(end?12:8));
+ });
+ ctx.textAlign='left';ctx.font='bold 26px "Microsoft YaHei"';ctx.fillStyle='#153347';
+ let scale=mode===1?100:200;ctx.fillRect(40,1542,sx*scale,5);ctx.fillText(scale+' 格',40,1533);ctx.fillText('北 ↑',1890,63);
+ buttons.forEach((b,i)=>b.classList.toggle('active',active===i));
+ $('reason').textContent=active<0?'四线平均节省':names[active]+'  ·  预计节省';
+ $('saving').textContent=time(active<0?old.reduce((s,v,i)=>s+v-walk[i],0)/4:old[active]-walk[active]);
+ $('detail').textContent=mode===2?'以图书馆为原点。虚线为原路线，深框内是按相同比例放置的新校园。':mode===0?'这里显示 3.1 的原始布局。切到同尺度叠放可以直接比较两版的实际占地。':active<0?'最长一线约 5 分钟。每局仍有 20 分钟，可以绕去教学楼，或沿湖多搜一轮。':['从橘园出发，途中可以转去大草坪或体育馆。','适合第一次出击。顺着草坪的中轴走，就能看到图书馆。','直达线经过图书馆东侧。也可以绕到纪忠楼，走折影桥返回主路。','穿过东侧生活区，沿途可去桃园和焦廷标馆。'][active];
+ $('hint').hidden=true;
+}
+$('modes').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{mode=i;for(let t of b.parentElement.children)t.classList.toggle('active',t===b);draw()});
+$('bus').onchange=$('room').onchange=draw;$('all').onclick=()=>{active=-1;draw()};
+function locate(e){
+ const r=c.getBoundingClientRect(),u=e.clientX-r.left,v=e.clientY-r.top,q=meta(),x=Math.floor(u*q.w/r.width+q.x),z=Math.floor(v*q.h/r.height+q.z);
+ let d=data[mode===0?0:1];if(mode===2&&(x<d.x||z<d.z||x>=d.x+d.w||z>=d.z+d.h))d=data[0];
+ let pts=[...($('room').checked?d.rooms:[]),...($('bus').checked?d.stops:[]),...d.marks];
+ let near=pts.map(p=>[Math.hypot(p[0]-x,p[1]-z),p]).sort((a,b)=>a[0]-b[0])[0];
+ const h=$('hint'),p=near[0]<q.w/r.width*10?near[1]:[x,z,''];
+ h.textContent=(p[2]?p[2]+'　':'')+'X '+p[0]+'   Z '+p[1];h.hidden=false;
+ h.style.left=Math.max(2,Math.min(r.width-h.offsetWidth-3,u+12))+'px';h.style.top=Math.max(2,v-48)+'px';
+}
+c.onpointermove=c.onclick=locate;c.onpointerleave=()=>$('hint').hidden=true;window.onresize=draw;
+</script></html>

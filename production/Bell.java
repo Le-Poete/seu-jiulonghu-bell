@@ -695,11 +695,26 @@ public class Bell {
  }
 
  static final String[] acts={"穹顶来信","九曲回潮"};
+ // Optional map metadata. The original campaign works without a fold.json.
+ record Fold(boolean folded,int[][] sites,int[] track,int[] lengths){
+  Fold{
+   if(!folded){
+    sites=new int[][]{{-50,540},{-68,536},{-32,536},{-50,557},{-472,38},{-472,29},{-472,18},{-472,7}};
+    track=new int[]{1900,-246};
+   }
+   if(sites==null||sites.length!=8||Arrays.stream(sites).anyMatch(v->v==null||v.length!=2)
+      ||track==null||track.length!=2||Arrays.equals(sites[4],sites[7]))
+    throw new IllegalArgumentException("fold.json 需要 8 个活动点和 1 个田径场坐标，潮汐首尾不能重合");
+  }
+  Pin site(int i,String name){return new Pin(sites[i][0],65,sites[i][1],name,"");}
+ }
+ static final Fold fold=Bell.class.getResource("/fold.json")==null?new Fold(false,null,null,null):data("fold",Fold.class);
+ static final Pin runningTrack=new Pin(fold.track[0],65,fold.track[1],"桃园田径场","");
  static final Pin[][] sites={{
-  new Pin(-50,65,540,"草坪 · 星图台",""),new Pin(-68,65,536,"西侧 · 初弦",""),
-  new Pin(-32,65,536,"东侧 · 望月",""),new Pin(-50,65,557,"南侧 · 归星","")},{
-  new Pin(-472,65,38,"九曲桥 · 潮汐暗房",""),new Pin(-472,65,29,"第一片 · 桥灯",""),
-  new Pin(-472,65,18,"第二片 · 倒影",""),new Pin(-472,65,7,"第三片 · 夏天","")}};
+  fold.site(0,"草坪 · 星图台"),fold.site(1,"西侧 · 初弦"),
+  fold.site(2,"东侧 · 望月"),fold.site(3,"南侧 · 归星")},{
+  fold.site(4,"九曲桥 · 潮汐暗房"),fold.site(5,"第一片 · 桥灯"),
+  fold.site(6,"第二片 · 倒影"),fold.site(7,"第三片 · 夏天")}};
  static final int[][][] guide=data("specialpaths",int[][][].class);
  int launchType=-1;
  void launch(int kind){
@@ -769,10 +784,15 @@ public class Bell {
     }
    }
   }else if(s.phase>=0){
-   double u=tideBeat(),z0=calm()?7+31*u/72:38-31*(u-72)/68;
+   Pin end=sites[1][3];
+   double u=tideBeat(),t=calm()?u/72:1-(u-72)/68;
+   double dx=c.x-end.x,dz=c.z-end.z,len=Math.hypot(dx,dz);
+   double x0=end.x+.5+t*dx,z0=end.z+t*dz;
    for(int k=-6;k<=6;k++){
     double y=65.3+.23*Math.cos(k*.8+u*.16);
-    w.sendParticles(calm()?ParticleTypes.END_ROD:ParticleTypes.SPLASH,-471.5+k*.31,y,z0+.55*Math.cos(k*.52),calm()?1:4,.06,.12,.04,.04);
+    double side=k*.31/len,wave=.55*Math.cos(k*.52)/len;
+    w.sendParticles(calm()?ParticleTypes.END_ROD:ParticleTypes.SPLASH,
+      x0+side*dz+wave*dx,y,z0-side*dx+wave*dz,calm()?1:4,.06,.12,.04,.04);
    }
   }
  }
@@ -1093,6 +1113,9 @@ public class Bell {
    inputOwner=null;server=pl.level().getServer();p=null;w=null;s=null;statefile=null;
    Path root=server.getWorldPath(LevelResource.ROOT);
    if(!Files.isRegularFile(root.resolve("seu-bell.world"))||!server.isSingleplayer())return false;
+   if(fold.folded!=Files.isRegularFile(root.resolve("bell-fold.world"))){
+      pl.sendSystemMessage(text("当前地图与实例不匹配，请从主菜单选择对应的校园存档。",RED));return false;
+   }
    statefile=root.resolve("bell-progress.json");
    try{
     if(Files.exists(statefile)){
@@ -1429,7 +1452,10 @@ public class Bell {
   if(k==101)return s.book.bonusEvent<0?map.ends[s.exit]:map.rooms[bonusRooms[s.book.bonusEvent]];if(k==-3&&running())return opGoal();return k==-2?map.ends[s.other]:k<0?map.ends[s.exit]:k<8?map.stops[k]:k<12?map.boss[k-8]:k<16?map.roads[k-12]:eventPin(k-20);}
  int near(Pin[] ar,double max){int res=-1;for(int i=0;i<ar.length;i++){double d=ar[i].d(p);if(d<=max){max=d;res=i;}}return res;}
  boolean canRide(int i){
-  Pin a=map.stops[i],e=map.ends[s.exit],h=map.ends[s.other];return s.active&&!s.used&&s.elapsed<21600&&near(map.stops,7)>=0&&a.d(p)>350&&Math.hypot(a.x-e.x,a.z-e.z)>180&&Math.hypot(a.x-h.x,a.z-h.z)>180&&count(32)>0;
+  Pin a=map.stops[i],e=map.ends[s.exit],h=map.ends[s.other];
+  int minRide=fold.folded?210:350,exitGap=fold.folded?110:180;
+  return s.active&&!s.used&&s.elapsed<21600&&near(map.stops,7)>=0&&a.d(p)>minRide
+      &&Math.hypot(a.x-e.x,a.z-e.z)>exitGap&&Math.hypot(a.x-h.x,a.z-h.z)>exitGap&&count(32)>0;
  }
 
  void use(PlayerInteractEvent.RightClickItem e){
@@ -1728,7 +1754,7 @@ public class Bell {
  Pin byRoom(String key){for(Pin a:map.rooms)if(a.name.contains(key))return a;return map.stage;}
  Pin eventPin(int k){
   return switch(k){
-   case 0->byRoom("教一");case 1->new Pin(1900,65,-246,"桃园田径场","");case 2->byRoom("社团库房");
+   case 0->byRoom("教一");case 1->runningTrack;case 2->byRoom("社团库房");
    case 3->byRoom("快递");case 4->map.stage;default->byRoom("夜读");
   };
  }
@@ -1740,7 +1766,7 @@ public class Bell {
   for(int k:s.quests){
    if(s.eventDone[k])continue;
    double d=eventPin(k).d(p);
-   if(d>(k==1?75:10))continue;
+   if(d>(k==1?(fold.folded?40:75):10))continue;
    if(k==0&&s.elapsed>9600)continue;
    if(k==3&&!take(76)){flash("需要快递取件码",GOLD);continue;}
    if(k==4&&(s.elapsed<9600||s.elapsed>20400))continue;
@@ -2266,11 +2292,22 @@ void factionMenu(){
 }
 static final int[] exchangeID={69,41,127,3,51,88,78,142};
 int exchangeCost(int i){return Math.max(30,prizes[exchangeID[i]].price*(152-8*rank(i))/100);}
+static String routeDescription(int route){
+ if(!fold.folded)return "正常步行约 "+new String[]{"13分28秒","11分56秒","12分58秒","9分24秒"}[route];
+ if(fold.lengths!=null&&fold.lengths.length==4){
+  int d=fold.lengths[route],sec=(int)Math.round(d/5.5);
+  return "约 "+d+" 格  ·  跑步约 "+sec/60+" 分 "+sec%60+" 秒";
+ }
+ int[][] path=map.paths[route];
+ double length=0;
+ for(int i=1;i<path.length;i++)length+=Math.hypot(path[i][0]-path[i-1][0],path[i][1]-path[i-1][1]);
+ return "折叠路线约 "+Math.round(length)+" 格";
+}
 void routesMenu(){
  if(s.active){open(0);return;}var inv=new SimpleContainer(54);
  for(int i=0;i<8;i++){
   Pin a=map.ends[pairs[i/2][i%2]],c=map.ends[pairs[i/2][1-i%2]];
-  inv.setItem(10+i/4*9+i%4*2,icon("map",a.name+" → "+c.name,s.book.preferred==i?GOLD:BLUE,"沿线冲刺 3 秒后加速","正常步行约 "+new String[]{"13分28秒","11分56秒","12分58秒","9分24秒"}[i/2]));
+  inv.setItem(10+i/4*9+i%4*2,icon("map",a.name+" → "+c.name,s.book.preferred==i?GOLD:BLUE,"沿线冲刺 3 秒后加速",routeDescription(i/2)));
  }
  inv.setItem(30,icon("compass","按首项任务选路",GOLD));inv.setItem(32,icon("ender_eye","随机穿校",BLUE));
  board("选择下次出击路线",inv,(j,m)->{

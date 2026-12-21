@@ -61,7 +61,7 @@ final class Studio {
     void start(ServerStartedEvent ev){
         host=ev.getServer();nextRefresh=0;broken=false;
         Path root=host.getWorldPath(LevelResource.ROOT);
-        if(!Files.isRegularFile(root.resolve("seu-bell.world")))return;
+        if(!Files.isRegularFile(root.resolve("seu-bell.world"))||Bell.fold.folded()!=Files.isRegularFile(root.resolve("bell-fold.world")))return;
         path=root.resolve("bell-studio");
         try{
             ledger=new StudioLedger(path);refresh();
@@ -261,7 +261,7 @@ final class Studio {
                 return;
             }
             if(action.equals("campus")){
-                Entry a=relocate(template(p),new BlockPos(-695,65,112),newId(),"south");
+                Entry a=relocate(template(p),Bell.map.rooms[3].pos(),newId(),"south");
                 warp(p,a);chat(p,"纪忠楼 · 模拟考场   对准桌面或地面，右键新建点位。",BLUE);return;
             }
             if(Set.of("use","open","refresh").contains(action)){

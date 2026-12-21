@@ -147,7 +147,8 @@ public final class TestGallery {
                     test(!b.s.active && b.s.wins>=1,"extracted");
                     g.depositBag();b.start(0,false);
                     test(f.active()&&!f.core.isRoomUnlocked("r00"),"next raid resets rooms");
-                    b.go(new Pin(-13,65,50,"图书馆",""),0);
+                    var a=Expedition31.sites[site];
+                    b.go(new Pin(a.x()+1,a.y(),a.z(),a.roomName(),""),0);
                 });
                 case 9->run(()->{
                     b.syncSites();
