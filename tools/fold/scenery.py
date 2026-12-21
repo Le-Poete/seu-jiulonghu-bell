@@ -1,4 +1,4 @@
-"""An impossible clock and two walkable folds, built as real blocks."""
+"""An impossible clock and a walkable bridge, built as real blocks."""
 import math,random,json
 from mesh import OX,OZ
 from anvil import props,name
@@ -101,25 +101,6 @@ def install(vol,states,mesh,res):
                 at(x,y-1,z,dark);at(x,y-2,z,light);at(x,y-3,z,brass)
             if abs(j)==4 and x%8:
                 at(x,y-1,z,glass)
-    # An eastbound trail follows one edge of a row of dephased doorways.
-    for z in range(150,385):
-        x=289+round((z-150)*.78)
-        for i in range(-6,7):
-            a=x+i
-            if mesh.keep[z-OZ,a-OX]:continue
-            if not all(get(a,y,z).endswith(('_leaves','_log','air','short_grass')) for y in range(65,69)):continue
-            for y in range(65,87):
-                if get(a,y,z).endswith(('_leaves','_log','short_grass')):at(a,y,z,'air')
-            at(a,64,z,('waxed_oxidized_cut_copper' if z%9 else light) if abs(i)>=5 else 'andesite' if abs(i)>1 else 'polished_diorite')
-    for n,z in enumerate([173,194,237,252,270,288,327,347,369]):
-        x=289+round((z-150)*.78)
-        base=64 if n%3==0 else 68+n%4
-        for h in range(15):
-            shift=round(h*(n%3-1)*.33)
-            for i in range(-10,11):
-                if abs(i)>=9 or h>=13 or h==0 and base>=68:
-                    for d in [-1,0,1]:
-                        at(x+i+shift,base+h,z+d,blue if not d else glow if (abs(i)==9 or h==13) else dark)
     # Remove floating tree clumps after the cut. Keep vegetation planted
     # at the surface and decorative hedges anchored to a building or exhibit.
     import numpy as np
@@ -140,5 +121,5 @@ def install(vol,states,mesh,res):
     plan=json.loads((res/'jiulong.json').read_bytes())
     plan['signs'].extend(dict(x=x,y=y,z=z,name=v,kind='gold')for x,y,z,v in
        [(4,68,226,'07  ∶  59    ·    上课铃还差一分钟'),(-268,69,83,'折影桥    →    李文正图书馆'),
-        (-140,69,80,'纪忠楼    ←    折影桥'),(289,69,151,'穿林道    ↘    梅园'),(472,69,382,'教学区    ↖    穿林道')])
+        (-140,69,80,'纪忠楼    ←    折影桥')])
     (res/'jiulong.json').write_text(json.dumps(plan,ensure_ascii=False,separators=(',',':')),encoding='utf8')

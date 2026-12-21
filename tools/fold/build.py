@@ -5,11 +5,12 @@ import numpy as np
 import nbtlib as nt
 from anvil import ROOT,REG,decode,tag,make_regions
 import mesh,points,route,scenery
-from mesh import OX,OZ
+from districts import OX,OZ
+import districts
 base=P(__file__).resolve().parents[2]
-version='3.2.0-alpha.1'
-stem='SEU_Bell_3.2-alpha.1_Fold'
-jarname='overrides/mods/seu-raid-3.2-alpha.1.jar'
+version='3.2.0-alpha.2'
+stem='SEU_Bell_3.2-alpha.2_Fold'
+jarname='overrides/mods/seu-raid-3.2-alpha.2.jar'
 
 def make_field(v,states):
     def walk(t):
@@ -30,7 +31,6 @@ def prepare(stock,build):
     result=points.transform(src,res,warp)
     print('anchors',result,flush=True)
     assert not result['collisions']
-    info=dict(folded=True,sites=[warp(*p) for p in mesh.OPS],track=warp(1900,-246))
     states,layers=json.loads((cache/'states.json').read_bytes())
     vol={y:warp.fold(np.load(cache/f'v{y}.npy',mmap_mode='r'))for y in layers}
     # The southern outer margin extends one chunk beyond the 3.1 region.
@@ -40,8 +40,17 @@ def prepare(stock,build):
         sample=np.load(cache/f'v{y}.npy',mmap_mode='r')[-17,-mesh.X0]
         vol[y][edge]=sample
     assert np.all(vol[3][:,:,0])
+    footprint=districts.features(vol,states,warp)
     scenery.install(vol,states,warp,res)
+    signs=json.loads((res/'jiulong.json').read_bytes())['signs'][-3:]
+    vol,warp=districts.build(vol,states,warp,cache,footprint)
+    result=points.transform(src,res,warp)
+    print('relocated pins',str(result)[:450],flush=True)
+    info=dict(folded=True,sites=[warp(*p) for p in mesh.OPS],track=warp(1900,-246))
+    assert not result['collisions']
     plan=json.loads((res/'jiulong.json').read_bytes())
+    plan['signs'].extend(signs)
+    (res/'jiulong.json').write_text(json.dumps(plan,ensure_ascii=False,separators=(',',':')),encoding='utf8')
     for p in plan['loot'][:602]:
         assert states[vol[4][p['z']-OZ,p['x']-OX,p['y']-64]].startswith('seuraid:')
     for group,dz,key in [('boss',6,'amethyst_block'),('stops',0,'gold_block')]:
@@ -81,7 +90,7 @@ def make_jar(cp,build):
 def package(stock,cp,build):
     main=make_jar(cp,build)
     dest=build/(stem+'_26.3.mrpack')
-    warp=mesh.Mesh(build/'cache')
+    warp=districts.Cut(mesh.Mesh(build/'cache'),build/'cache')
     with zipfile.ZipFile(stock)as old,zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,6)as pack:
         for key in old.namelist():
             if key.startswith(REG) or key==ROOT+'游玩说明.txt':continue
@@ -89,11 +98,17 @@ def package(stock,cp,build):
             if key=='modrinth.index.json':
                 m=json.loads(obj)
                 assert m['versionId']=='3.1.0-alpha.1'
-                m.update(name='九龙湖 · 铃响之前 | 折叠校园',versionId=version,summary='九龙湖的最后一分钟。压缩地图，四条穿校线，十八条步行导航。')
+                m.update(name='九龙湖 · 铃响之前 | 折叠校园',versionId=version,summary='保留大草坪，去掉外围林地和空草场。四条穿校线，十八条步行导航。')
                 obj=json.dumps(m,ensure_ascii=False,indent=2).encode()
+            if key==ROOT+'data/minecraft/world_gen_settings.dat':
+                t=nt.File.parse(io.BytesIO(gzip.decompress(obj)))
+                layers=t['data']['dimensions']['minecraft:overworld']['generator']['settings']['layers']
+                assert str(layers[-1]['block'])=='minecraft:grass_block'
+                layers[-1]['block']=nt.String('minecraft:water')
+                obj=gzip.compress(tag(t),mtime=0)
             if key==ROOT+'level.dat':
                 t=nt.File.parse(io.BytesIO(gzip.decompress(obj)))
-                t['Data']['LevelName']=nt.String('九龙湖 · 铃响之前  |  3.2 折叠校园')
+                t['Data']['LevelName']=nt.String('九龙湖 · 铃响之前  |  3.2 折叠校园 · 紧凑版')
                 x,z=warp(0,202)
                 t['Data']['spawn']['pos']=nt.IntArray([x,65,z])
                 obj=gzip.compress(tag(t),mtime=0)
@@ -101,7 +116,7 @@ def package(stock,cp,build):
                 key=jarname;obj=main
             pack.writestr(key,obj)
         for p in sorted((build/'region').glob('r.*.*.mca')):pack.write(p,REG+p.name)
-        pack.writestr(ROOT+'bell-fold.world',b'fold-1')
+        pack.writestr(ROOT+'bell-fold.world',b'fold-2')
         pack.writestr(ROOT+'游玩说明.txt',(base/'tools/fold/guide.md').read_bytes())
     with zipfile.ZipFile(dest)as p,zipfile.ZipFile(build/(stem+'_world.zip'),'w',zipfile.ZIP_DEFLATED,6)as world:
         assert p.testzip()is None

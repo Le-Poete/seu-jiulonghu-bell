@@ -1107,13 +1107,19 @@ public class Bell {
   try{gallery.save();Path f=statefile.resolveSibling("bell.tmp");Files.writeString(f,gson.toJson(s));Files.move(f,statefile,StandardCopyOption.REPLACE_EXISTING,StandardCopyOption.ATOMIC_MOVE);}
   catch(Exception e){System.err.println("SEU save failure "+e);}
  }
+ static boolean matchesCampus(Path root){
+  Path marker=root.resolve("bell-fold.world");
+  if(!fold.folded)return !Files.isRegularFile(marker);
+  try{return Files.isRegularFile(marker)&&"fold-2".equals(Files.readString(marker).trim());}
+  catch(java.io.IOException e){return false;}
+ }
  boolean ready(ServerPlayer pl){
   if(!pl.level().getServer().isSingleplayer()||!pl.level().getServer().isSingleplayerOwner(pl.nameAndId()))return false;
   if(server!=pl.level().getServer()){
    inputOwner=null;server=pl.level().getServer();p=null;w=null;s=null;statefile=null;
    Path root=server.getWorldPath(LevelResource.ROOT);
    if(!Files.isRegularFile(root.resolve("seu-bell.world"))||!server.isSingleplayer())return false;
-   if(fold.folded!=Files.isRegularFile(root.resolve("bell-fold.world"))){
+   if(!matchesCampus(root)){
       pl.sendSystemMessage(text("当前地图与实例不匹配，请从主菜单选择对应的校园存档。",RED));return false;
    }
    statefile=root.resolve("bell-progress.json");

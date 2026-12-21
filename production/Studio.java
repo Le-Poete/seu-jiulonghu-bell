@@ -61,7 +61,7 @@ final class Studio {
     void start(ServerStartedEvent ev){
         host=ev.getServer();nextRefresh=0;broken=false;
         Path root=host.getWorldPath(LevelResource.ROOT);
-        if(!Files.isRegularFile(root.resolve("seu-bell.world"))||Bell.fold.folded()!=Files.isRegularFile(root.resolve("bell-fold.world")))return;
+        if(!Files.isRegularFile(root.resolve("seu-bell.world"))||!Bell.matchesCampus(root))return;
         path=root.resolve("bell-studio");
         try{
             ledger=new StudioLedger(path);refresh();

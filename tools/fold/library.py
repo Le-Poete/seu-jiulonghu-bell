@@ -1,7 +1,7 @@
 """Check two-block headroom and step-height connectivity inside the library."""
 import json,numpy as np
 from collections import deque
-from mesh import OZ,OX
+from districts import OZ,OX
 
 def check(res,nav):
     state=json.loads((nav/'palette.json').read_bytes())

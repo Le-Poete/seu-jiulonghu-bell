@@ -25,13 +25,19 @@ def export(pack,publication,outdir):
                         or "/players/" in k or "/playerdata/" in k for k in names),"必须使用未经游玩的干净创作版底包")
         meta=json.loads(src.read(INDEX))
         version=meta["versionId"].split("-",1)[0].removesuffix(".0")
-        require(version in ("3.0","3.1","3.2") and meta["versionId"]==version+".0-alpha.1" and "overrides/mods/seu-raid-"+version+"-alpha.1.jar" in names,"需要 3.0、3.1 或 3.2 Alpha 1 底包")
+        compact=meta["versionId"]=="3.2.0-alpha.2"
+        suffix="-alpha.2" if compact else "-alpha.1"
+        require(version in ("3.0","3.1","3.2") and meta["versionId"]==version+".0"+suffix and "overrides/mods/seu-raid-"+version+suffix+".jar" in names,"需要 3.0、3.1 或 3.2 校园底包")
+        marker=SAVES+"bell-fold.world"
+        expected=(b"fold-2" if compact else b"fold-1") if version=="3.2" else None
+        require((src.read(marker).strip() if marker in names else None)==expected,"底包的校园版本标记不一致")
         if version=="3.0":require(all(x["item"]<317 for x in doc["entries"]),"新版藏品需要 3.1 或更新的底包")
         world=publication.parent.parent
         if (world/"seu-bell.world").is_file():
-            require((version=="3.2")== (world/"bell-fold.world").is_file(),"工坊存档和底包使用的地图不一致，请核对折叠版坐标")
+            mark=world/"bell-fold.world"
+            require((mark.read_bytes().strip() if mark.is_file() else None)==expected,"工坊存档和底包使用的地图不一致，请核对折叠版坐标")
         meta["versionId"]+="-club."+str(doc["release"])
-        dest=outdir/("SEU_Bell_"+version+"_club_"+str(doc["release"])+"_26.3.mrpack")
+        dest=outdir/("SEU_Bell_"+version+("-alpha.2" if compact else "")+"_club_"+str(doc["release"])+"_26.3.mrpack")
         require(not dest.exists(),"该版本文件已存在，换一个输出目录")
         with tempfile.TemporaryDirectory(dir=outdir) as t:
             candidate=Path(t)/"pack.mrpack"
