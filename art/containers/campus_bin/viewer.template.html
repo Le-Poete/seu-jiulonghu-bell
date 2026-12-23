@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校园分类桶 · 九龙湖</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:15px system-ui,"Microsoft YaHei",sans-serif;color:#173349;background:radial-gradient(ellipse at 48% 72%,#f8f7f0,#e9eeed 62%,#cedbe1);overflow:hidden;user-select:none}
+main{width:100vw;height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
+header{padding:clamp(10px,3vh,32px) 5vw 0;display:flex;align-items:center;justify-content:space-between}
+h1{font-size:clamp(18px,2.3vw,26px);margin:0;letter-spacing:.075em}
+h1:before{content:"";display:inline-block;width:.48em;height:.85em;margin-right:.5em;box-shadow:inset 0 .29em #efb050;background:#1982bc;vertical-align:-.02em}
+section{min-height:0;position:relative}
+canvas{position:absolute;width:100%;height:100%;inset:0;cursor:grab;touch-action:none;outline-offset:-4px}
+canvas:active{cursor:grabbing}
+#shade{position:absolute;transform:translate(-50%,-50%);background:radial-gradient(closest-side,#0f263c59,#23374723 61%,transparent);pointer-events:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;border-radius:40px;background:transparent;transition:background .16s,color .16s}
+button:hover{background:#dce7ee}button:focus-visible{outline:3px solid #cf9229}
+header button{background:#ffffff96;width:40px;height:40px;display:grid;place-items:center}
+nav{display:flex;align-items:center;gap:6px;padding:5px;margin:0 auto clamp(12px,4vh,40px);background:#ffffffce;border-radius:40px;box-shadow:0 6px 28px #11242f11}
+nav button{font-weight:600;padding:10px 26px}
+button[aria-pressed=true]{color:#fff;background:#18394f}
+@media(max-height:440px){header{position:absolute;z-index:1;width:100%;padding:8px 3vw}h1{font-size:16px}nav{margin-bottom:7px}nav button{padding:6px 18px}}
+</style>
+<main>
+<header><h1>校园分类桶</h1><button id="reset" title="重置视角" aria-label="重置视角"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6h6M4 10a8 8 0 1 1 1.4 7"/></svg></button></header>
+<section><div id="shade"></div><canvas tabindex="0" aria-label="拖动或用方向键旋转，滚轮缩放，空格切换状态"></canvas></section>
+<nav><button aria-pressed="true">未搜查</button><button aria-pressed="false">已搜查</button></nav>
+</main>
+<script>
+'use strict';
+const faces=__GEOMETRY__, canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d'), shade=document.querySelector('#shade'), switches=Array.from(document.querySelectorAll('nav button'));
+const tex=new Image(), clamp=(a,x,b)=>Math.max(a,Math.min(x,b));
+let atlas,yaw=-.49,pitch=.36,zoom=1,slide=0,target=0,drag=null,raf,depth,frame;
+tex.onload=()=>{
+  const c=document.createElement('canvas');c.width=c.height=256;
+  const t=c.getContext('2d');t.drawImage(tex,0,0);atlas=t.getImageData(0,0,256,256).data;
+  draw();
+};
+tex.src='data:image/png;base64,__TEXTURE__';
+function draw() {
+  if(!atlas)return;
+  const W=canvas.clientWidth,H=canvas.clientHeight;
+  if(!W||!H)return;
+  const ratio=Math.min(drag?1.1:Math.max(1.6,devicePixelRatio),1600/Math.max(W,H),1350/Math.min(W,H));
+  const w=Math.round(W*ratio),h=Math.round(H*ratio);
+  if(!frame||w!=canvas.width||h!=canvas.height){
+    canvas.width=w;canvas.height=h;
+    depth=new Float32Array(w*h);frame=ctx.createImageData(w,h);
+  }
+  const s=Math.min(w/22,h/24.7)*zoom, cx=w*.5,cy=h*.5;
+  const a=Math.cos(yaw),b=Math.sin(yaw),c=Math.cos(pitch),d=Math.sin(pitch);
+  const out=frame.data;out.fill(0);depth.fill(-999);
+  const progress=slide*slide*(3-2*slide);
+  function project(p,ds){
+    let [x,y,z]=p; z+=ds;
+    const f=b*x+a*z;
+    return [cx+s*(a*x-b*z),cy+s*(d*f-c*y),c*f+d*y];
+  }
+  const foot=project([0,-8,-.5],0);
+  Object.assign(shade.style,{left:foot[0]/ratio+'px',top:foot[1]/ratio+'px',width:22*s/ratio+'px',height:(3+12*Math.max(0,d))*s/ratio+'px',opacity:clamp(0,d*8+1,1)});
+  const light=[1.035,.9,.83,.91,1.10,.65];
+  // Under orthographic projection each visible face is a parallelogram.
+  for(const [q,uv0,uv1,travel,n] of faces) {
+    const dz=travel*progress;
+    const [x,y,z]=project(q[0],dz),[x1,y1,z1]=project(q[1],dz),[x2,y2,z2]=project(q[2],dz);
+    const i=x1-x,j=y1-y,k=x2-x,l=y2-y,det=i*l-j*k;
+    if(det<=.001)continue;
+    const [u,v,du,dv]=slide<.5?uv0:uv1;
+    const xa=Math.max(0,Math.floor(x+Math.min(i,0)+Math.min(k,0))),xb=Math.min(w,Math.ceil(x+Math.max(i,0)+Math.max(k,0)));
+    const ya=Math.max(0,Math.floor(y+Math.min(j,0)+Math.min(l,0))),yb=Math.min(h,Math.ceil(y+Math.max(j,0)+Math.max(l,0)));
+    const tint=light[n]*(q[0][1]<-6?.89:1);
+    for(let r=ya;r<yb;r++) {
+      const py=r+.5-y;
+      let A=((xa+.5-x)*l-py*k)/det,B=(py*i-(xa+.5-x)*j)/det;
+      for(let col=xa,idx=r*w+xa;col<xb;col++,idx++,A+=l/det,B-=j/det){
+        if(A<0||A>=1||B<0||B>=1)continue;
+        const D=z+(z1-z)*A+(z2-z)*B;
+        if(depth[idx]>=D)continue;
+        depth[idx]=D;
+        const p=4*((u+A*du|0)+256*(v+B*dv|0)),o=idx*4;
+        out[o]=atlas[p]*tint;out[o+1]=atlas[p+1]*tint;out[o+2]=atlas[p+2]*tint;out[o+3]=255;
+      }
+    }
+  }
+  ctx.putImageData(frame,0,0);
+}
+function setState(which){
+  target=which;switches.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===which)));
+  cancelAnimationFrame(raf);const start=performance.now(),initial=slide,ms=matchMedia('(prefers-reduced-motion: reduce)').matches?1:380;
+  function tick(t){
+    const f=clamp(0,(t-start)/ms,1);
+    slide=initial+(target-initial)*f;draw();if(f<1)raf=requestAnimationFrame(tick);
+  }
+  raf=requestAnimationFrame(tick);
+}
+switches.forEach((el,i)=>el.onclick=()=>setState(i));
+document.querySelector('#reset').onclick=()=>{yaw=-.49;pitch=.36;zoom=1;draw()};
+canvas.onpointerdown=e=>{if(!e.isPrimary)return;canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]};
+canvas.onpointermove=e=>{
+  if(!drag||!e.isPrimary)return;
+  yaw=drag[2]-(e.clientX-drag[0])*.01;pitch=clamp(-1.55,drag[3]+(e.clientY-drag[1])*.009,1.55);draw();
+};
+canvas.onlostpointercapture=()=>{drag=null;draw()};
+canvas.onwheel=e=>{e.preventDefault();zoom=clamp(.6,zoom*Math.exp(-e.deltaY*.0012),2.6);draw()};
+canvas.onkeydown=e=>{
+  if(e.key===' '){e.preventDefault();setState(1-target);return}
+  if(!['ArrowLeft','ArrowRight','ArrowDown','ArrowUp'].includes(e.key))return;
+  e.preventDefault();yaw+=((e.key==='ArrowRight')-(e.key==='ArrowLeft'))*.15;
+  pitch=clamp(-1.55,pitch+((e.key==='ArrowUp')-(e.key==='ArrowDown'))*.12,1.55);draw();
+};
+new ResizeObserver(draw).observe(canvas);
+</script></html>

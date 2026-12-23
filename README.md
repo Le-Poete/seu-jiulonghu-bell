@@ -1,5 +1,9 @@
 # 九龙湖 · 铃响之前
 
+[![十九款校园容器](art/containers/lineup.png)](art/containers/README.md)
+
+[5K 原图](art/containers/lineup-5k.png) · [分类桶模型与离线预览](art/containers/campus_bin/README.md)
+
 3.3 Alpha 1 [三校区](tools/triad/guide.md)在梅园南侧接入四牌楼、橘园北侧接入丁家桥。新增十二封校史来信、两处条件撤离点和可单独导出的建筑组团。[开发手册](tools/triad/README.md) · [组团编辑](tools/triad/modules.md) · [测试记录](QA/三校区-3.3A1.md)
 
 3.2 Alpha 2 [紧凑校园](tools/fold/guide.md)使用独立存档。保留大草坪，移除其他成片林地和草地。四条穿校线长约 1,056 至 1,412 格。[制作方法](tools/fold/README.md) · [测试与限制](QA/折叠校园-3.2A2.md)

@@ -1,0 +1,4 @@
+*.blend[0-9]*
+/opened.png
+/hero.png
+/proof*.png
