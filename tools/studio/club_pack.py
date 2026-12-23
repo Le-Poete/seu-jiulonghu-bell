@@ -27,9 +27,9 @@ def export(pack,publication,outdir):
         version=meta["versionId"].split("-",1)[0].removesuffix(".0")
         compact=meta["versionId"]=="3.2.0-alpha.2"
         suffix="-alpha.2" if compact else "-alpha.1"
-        require(version in ("3.0","3.1","3.2") and meta["versionId"]==version+".0"+suffix and "overrides/mods/seu-raid-"+version+suffix+".jar" in names,"需要 3.0、3.1 或 3.2 校园底包")
+        require(version in ("3.0","3.1","3.2","3.3") and meta["versionId"]==version+".0"+suffix and "overrides/mods/seu-raid-"+version+suffix+".jar" in names,"需要 3.0、3.1、3.2 或 3.3 校园底包")
         marker=SAVES+"bell-fold.world"
-        expected=(b"fold-2" if compact else b"fold-1") if version=="3.2" else None
+        expected={"3.2":b"fold-2" if compact else b"fold-1","3.3":b"fold-3"}.get(version)
         require((src.read(marker).strip() if marker in names else None)==expected,"底包的校园版本标记不一致")
         if version=="3.0":require(all(x["item"]<317 for x in doc["entries"]),"新版藏品需要 3.1 或更新的底包")
         world=publication.parent.parent

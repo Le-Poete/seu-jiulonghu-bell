@@ -709,6 +709,8 @@ public class Bell {
   Pin site(int i,String name){return new Pin(sites[i][0],65,sites[i][1],name,"");}
  }
  static final Fold fold=Bell.class.getResource("/fold.json")==null?new Fold(false,null,null,null):data("fold",Fold.class);
+ static final boolean triad=Bell.class.getResource("/triad.json")!=null;
+ static final int[][][] campusGuides=triad?data("triad_paths",int[][][].class):null;
  static final Pin runningTrack=new Pin(fold.track[0],65,fold.track[1],"桃园田径场","");
  static final Pin[][] sites={{
   fold.site(0,"草坪 · 星图台"),fold.site(1,"西侧 · 初弦"),
@@ -1109,8 +1111,8 @@ public class Bell {
  }
  static boolean matchesCampus(Path root){
   Path marker=root.resolve("bell-fold.world");
-  if(!fold.folded)return !Files.isRegularFile(marker);
-  try{return Files.isRegularFile(marker)&&"fold-2".equals(Files.readString(marker).trim());}
+  if(!fold.folded)return !triad&&!Files.isRegularFile(marker);
+  try{return Files.isRegularFile(marker)&&(triad?"fold-3":"fold-2").equals(Files.readString(marker).trim());}
   catch(java.io.IOException e){return false;}
  }
  boolean ready(ServerPlayer pl){
@@ -1218,6 +1220,13 @@ public class Bell {
   s.origin=pairs[route][rev?1:0];s.exit=pairs[route][rev?0:1];
   s.other=new int[][]{{5,3,6},{1,3,5},{6,1,4},{0,1,4},{5,6,2},{0,3,4},{0,5,2}}[s.origin][random.nextInt(3)];
   if(s.other==s.exit)s.other=(s.exit==1?3:1);
+  // Keep the seven original departures. Only ordinary raids can draw an annex exit.
+  if(triad&&launchType<0&&random.nextBoolean()){
+   Pin start=map.ends[s.origin];
+   int k=7+random.nextInt(2);
+   if(Math.hypot(start.x-map.ends[k].x,start.z-map.ends[k].z)<480)k=15-k;
+   s.other=k;
+  }
   s.quest=random.nextInt(3);s.required=new int[]{5+s.mode*2,3+s.mode,1}[s.quest];
   s.task=0;s.quests=new int[]{random.nextInt(2),2+random.nextInt(2),4+random.nextInt(2)};
   resetCourses();beginOp();rollGround();lab.roll();vaults.roll();field.begin();muster();campaign.begin();pickupDelay=0;s.carried=items();queue=-1;s.wait=0;cooldown=0;inspect=-1;ringLast=-1;fatal=false;
@@ -1737,6 +1746,9 @@ public class Bell {
    return;
   }
  }
+ static final String[] REGULAR_WAVE={"旷课影子","珍珠奶茶团","织网蛛","书蠹","逃课星","迟到大王"};
+ static final String[] HALL_WAVE={"迟到的听众","松脂团","断弦蛛","啃谱书蠹","走调音符","谢幕人"};
+ static final String[] WARD_WAVE={"换班残影","蓝墨团","连廊蛛","啃签蠹","漏拍的秒针","旧楼巡夜人"};
  void spawn(){
   int count=0;
   for(Entity e:w.getAllEntities())if(e instanceof ItemEntity&&e.getY()>50&&(!s.active||!e.entityTags().contains("jl.wave."+s.round))){e.discard();}
@@ -1752,8 +1764,10 @@ public class Bell {
    if(period==0||period==3)how=Math.min(1,how);
    if(period==2&&s.mode>0&&i%3==0)how++;
    how=Math.min(how,cap-count);
+   String[] names=triad&&"sipailou".equals(a.kind)?HALL_WAVE:
+                  triad&&"dingjiaqiao".equals(a.kind)?WARD_WAVE:REGULAR_WAVE;
    for(int j=0;j<how;j++){
-    int k=period==2&&i%3==0&&j==0?2:random.nextInt(6);spawnAt(a.x,a.z,new String[]{"旷课影子","珍珠奶茶团","织网蛛","书蠹","逃课星","迟到大王"}[k],k);
+    int k=period==2&&i%3==0&&j==0?2:random.nextInt(6);spawnAt(a.x,a.z,names[k],k);
    }return;
   }
  }
@@ -1856,11 +1870,16 @@ public class Bell {
   if(opHud())return;
   String looking=looking();if(!looking.isEmpty()){flash(left+looking,GOLD);return;}
   Pin t=target();Pin arrow=t;boolean path=false;
-  if((s.stopTarget==-1||s.stopTarget==-3||s.op>=0&&s.stopTarget==-2)&&t.d(p)>16){
-   int[][] a=s.op<0?map.paths[s.route]:guide[7*s.op+(s.stopTarget==-3?s.origin:s.stopTarget==-2?s.other:s.exit)];int idx=-1;double min=36;
+  if(triad&&s.stopTarget==100&&t.d(p)<18){
+   Quest q=storyIndex.get(s.book.guided);
+   if(q!=null&&q.goal.equals("trace"))w.sendParticles(ParticleTypes.SOUL_FIRE_FLAME,t.x+.5,t.y+1.1,t.z+.5,3,.08,.08,.08,0);
+  }
+  boolean annex=triad&&s.op<0&&s.stopTarget==-2&&s.other>=7;
+  if((s.stopTarget==-1||s.stopTarget==-3||s.op>=0&&s.stopTarget==-2||annex)&&t.d(p)>16){
+   int[][] a=annex?campusGuides[s.origin*2+s.other-7]:s.op<0?map.paths[s.route]:guide[7*s.op+(s.stopTarget==-3?s.origin:s.stopTarget==-2?s.other:s.exit)];int idx=-1;double min=36;
    for(int j=0;j<a.length;j++){double d=Math.hypot(p.getX()-a[j][0]-.5,p.getZ()-a[j][1]-.5);if(d<min){min=d;idx=j;}}
    if(idx>=0){
-    int step=(s.op>=0?s.stopTarget==-3:s.reverse)?-1:1;
+    int step=!annex&&(s.op>=0?s.stopTarget==-3:s.reverse)?-1:1;
     if(min<7)idx+=step;
     if(idx>=0&&idx<a.length){
      arrow=new Pin(a[idx][0],65,a[idx][1],"","");path=true;
@@ -2000,7 +2019,7 @@ static final String[] tierHelp={"初始赠送","第一章结章及后勤第一�
 static class Journal{
  int version=2,lastRound=-1,run,attention,medical,books,delivered,guardCount,quiet,fast,late,perfect,wealth,unhurt,samples,redFinds,readCount,day,forecast,dragon,distinct,walks;
  boolean injured,wing,sighting;
- int[] rep=new int[8],exits=new int[7],runs=new int[8],events=new int[18];
+ int[] rep=new int[8],exits=new int[triad?9:7],runs=new int[8],events=new int[18];
  Set<String> done=new LinkedHashSet<>(),pending=new LinkedHashSet<>(),eligible=new LinkedHashSet<>(),visits=new HashSet<>(),announced=new HashSet<>();
  Set<Integer> firstFinds=new HashSet<>(),places=new HashSet<>(),looted=new HashSet<>(),stations=new HashSet<>(),rivals=new HashSet<>();
  Map<String,Integer> watch=new HashMap<>(),decisions=new HashMap<>(),ledger=new HashMap<>();
@@ -2030,10 +2049,15 @@ void advanceCase(){
 int rank(int i){int n=s.book.rep[i];return n>=100?5:n>=68?4:n>=40?3:n>=20?2:n>=8?1:0;}
 String rankLabel(int i){return new String[]{"初识","熟面孔","可靠","信赖","知己","同行者"}[rank(i)];}
 Quest lead(){for(String k:s.book.tracked)if(storyIndex.containsKey(k)&&live(s.book,storyIndex.get(k)))return storyIndex.get(k);return null;}
+String traceName(int i){
+ Integer alias=Expedition31.positions.get(map.loot[i].pos());
+ return alias!=null&&s.gallery31.enabled?field.label(Expedition31.BASE+alias):LABELS[map.models[i]];
+}
 Pin goalPin(Quest q){
  if(q==null)return null;int t=q.target;
  return switch(q.goal){
  case "visit","guard"->map.rooms[t];case "boss"->map.boss[t];case "event"->eventPin(t);
+ case "trace"->{Pin a=map.loot[t];yield new Pin(a.x,a.y,a.z,traceName(t),a.kind);}
  case "exit"->map.ends[t];case "road"->map.roads[Math.min(3,s.road)];
  case "bus"->{int k=near(map.stops,10000);yield k<0?null:map.stops[k];}
  case "operation"->sites[t][0];
@@ -2051,6 +2075,7 @@ String brief(Quest q){
  int t=q.target,n=q.amount;
  return switch(q.goal){
  case "visit","guard"->map.rooms[t].name+"  "+(q.goal.equals("guard")?"潜行":"停留")+n+" 秒";
+ case "trace"->"搜完指定的"+traceName(t);
  case "search"->"搜完 "+n+" 个不同容器";
  case "loose"->"捡起 "+n+" 件露天物资";
  case "event"->"完成「"+events[t]+"」";
@@ -2076,6 +2101,7 @@ boolean met(Quest q,Map<String,Integer> now,int value,boolean special,int end){
  int t=q.target,n=q.amount;var b=s.book;
  return switch(q.goal){
  case "visit","guard"->b.visits.contains(q.id);
+ case "trace"->s.searched.contains(t);
  case "search"->s.searched.size()>=n;
  case "loose"->s.taken>=n;
  case "event"->s.eventDone[t];
@@ -2126,7 +2152,10 @@ void settleStories(int net,boolean special,int end){
  if(!b.done.contains("joint")&&b.eligible.contains("joint")&&badges()==4&&careerTier()==8&&net>=1500&&s.taken>0&&s.searched.size()>=3){
   b.done.add("joint");say("联合保管委托完成。八方已签收样本。",GREEN);
  }
- if(end>=0)b.exits[end]++;
+ if(end>=0){
+  if(end>=b.exits.length)b.exits=Arrays.copyOf(b.exits,end+1);
+  b.exits[end]++;
+ }
  if(s.op<0&&end==s.exit)b.runs[s.route*2+(s.reverse?1:0)]++;
  for(int i=0;i<6;i++)if(s.eventDone[i])b.events[i]++;
  if(s.used)b.stations.add(s.spin);
@@ -2185,7 +2214,9 @@ void journalTick(){
  for(String id:b.eligible){
   Quest q=storyIndex.get(id);if(q==null||b.visits.contains(id))continue;
   if(q.goal.equals("visit")||q.goal.equals("guard")){
-   if(map.rooms[q.target].d(p)>15||q.goal.equals("guard")&&!p.isShiftKeyDown()){b.watch.remove(id);continue;}
+   Pin r=map.rooms[q.target];
+   boolean outside=triad&&id.startsWith("triad")?(r.d(p)>6||Math.abs(r.y-p.getY())>2):r.d(p)>15;
+   if(outside||q.goal.equals("guard")&&!p.isShiftKeyDown()){b.watch.remove(id);continue;}
    int n=b.watch.merge(id,1,Integer::sum);
    if(n>=q.amount*2){b.visits.add(id);say("调查完成  ·  "+q.title+"   安全撤离后交卷",GREEN);ding("entity.experience_orb.pickup");}
    else if(b.tracked.contains(id))notice(q.title+"  "+(n/2.0)+" / "+q.amount+" 秒");
@@ -2194,7 +2225,7 @@ void journalTick(){
  if(s.elapsed%20==0){
   for(int j=0;j<map.rooms.length;j++)if(map.rooms[j].d(p)<15)b.places.add(j);
   for(String id:b.tracked){Quest q=storyIndex.get(id);if(q==null||!b.eligible.contains(id)||b.announced.contains(id))continue;
-   if(Set.of("visit","guard","search","loose","event","bus","boss","kill","campus","road").contains(q.goal)&&met(q,Map.of(),0,false,-1)){
+   if(Set.of("visit","guard","trace","search","loose","event","bus","boss","kill","campus","road").contains(q.goal)&&met(q,Map.of(),0,false,-1)){
     b.announced.add(id);notice("✓ "+q.title+"   ·   可以撤离");if(s.stopTarget==100&&b.guided.equals(q.id))s.stopTarget=-1;
    }
   }
@@ -2674,6 +2705,7 @@ void medalTick(){var b=s.book;lab.award();vaults.honors();campaign.medals();gall
  honor("memory/a09",s.gallery[96]);
  honor("memory/a10",s.gallery[102]);
  honor("memory/a11",s.gallery[113]);
+ if(triad)honor("memory/overdue",b.done.contains("triad12"));
  honor("home/a00",true);
  honor("home/a01",homeStage()>=1);
  honor("home/a02",homeStage()>=2);

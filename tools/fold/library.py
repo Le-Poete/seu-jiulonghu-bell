@@ -30,7 +30,8 @@ def check(res,nav):
                     a[i,k,u]=1;q.append((i,k,u))
     total=0;missing=[]
     for p in j['loot']+j['loose']:
-        if p['y']<68:continue
+        # Other campuses have their own stair and loot adjacency audit.
+        if p['y']<68 or not (-145<=p['x']<=145 and -143<=p['z']<=108):continue
         total+=1
         x,z=p['x'],p['z']
         if not a[143+z-2:143+z+3,145+x-2:145+x+3,10].any():missing.append([x,z])

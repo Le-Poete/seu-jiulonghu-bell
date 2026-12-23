@@ -1,5 +1,7 @@
 # 九龙湖 · 铃响之前
 
+3.3 Alpha 1 [三校区](tools/triad/guide.md)在梅园南侧接入四牌楼、橘园北侧接入丁家桥。新增十二封校史来信、两处条件撤离点和可单独导出的建筑组团。[开发手册](tools/triad/README.md) · [组团编辑](tools/triad/modules.md) · [测试记录](QA/三校区-3.3A1.md)
+
 3.2 Alpha 2 [紧凑校园](tools/fold/guide.md)使用独立存档。保留大草坪，移除其他成片林地和草地。四条穿校线长约 1,056 至 1,412 格。[制作方法](tools/fold/README.md) · [测试与限制](QA/折叠校园-3.2A2.md)
 
 3.1 Alpha 1 新增[典藏寻访与公寓陈列](docs/wiki/05-物资与交易/15-典藏寻访.md)。在候车厅输入 `/jl`，点书架进入典藏馆。新档默认开启典藏寻访，旧档可在候车厅切换。
@@ -36,6 +38,10 @@ python -B tools/loot/atlas20.py
 修改 `.story` 后先运行 `python -B story/build.py`，再运行上面的校验命令。提交时请一并保留生成的 `res/quests.json`。Wiki 是首测时的文档快照，文字修改不会自动改变游戏规则。
 
 ## 构建整合包
+
+**3.3 三校区** 请按[三校区开发手册](tools/triad/README.md)使用 3.2 Alpha 2 紧凑校园底包。构建时会把 12 封校史来信追加到原有的 180 封委托中。
+
+### 3.0 创作工坊
 
 使用 Java 25、Minecraft 26.3、NeoForge 26.3.0.119。请在仓库外准备同版社团底包 `SEU_Bell_3.0-alpha.1_26.3.mrpack`。只更新任务时使用第一条命令。重编核心时使用第二条，还需要 JDK 25 和本机编译类路径。详见[维护手册](README_zh.md)。
 
