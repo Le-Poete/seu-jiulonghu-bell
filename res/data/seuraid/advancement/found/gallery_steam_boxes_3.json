@@ -1,0 +1,19 @@
+{
+  "parent": "seuraid:found/a00",
+  "criteria": {
+    "mark": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "title": "校园 Steam 实体三部曲",
+    "description": "集齐「校园 Steam 实体三部曲」的所有藏品。",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "frame": "goal",
+    "hidden": false
+  }
+}

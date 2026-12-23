@@ -1,0 +1,7642 @@
+{
+  "schema": 21,
+  "summary": {
+    "totalItems": 177,
+    "collectibles": 126,
+    "byDomain": {
+      "COLLECTIBLE": 126,
+      "CONSUMABLE": 12,
+      "KEYCARD": 14,
+      "TRADE_PART": 25
+    },
+    "collectiblesByTier": {
+      "1": 24,
+      "2": 33,
+      "3": 27,
+      "4": 23,
+      "5": 14,
+      "6": 5
+    },
+    "collectiblesBySeries": {
+      "life_cats": 22,
+      "club_stage": 23,
+      "hardcore_eng": 25,
+      "century_hist": 25,
+      "bell_anomaly": 22,
+      "miniatures": 9
+    }
+  },
+  "series": {
+    "life_cats": {
+      "name": "梅桃橘兰 · 校园烟火与猫",
+      "order": 1,
+      "favContact": 3
+    },
+    "club_stage": {
+      "name": "焦廷标与赛场 · 社团与青春星光",
+      "order": 2,
+      "favContact": 4
+    },
+    "hardcore_eng": {
+      "name": "硬核工科 · 电子、机械与超算",
+      "order": 3,
+      "favContact": 1
+    },
+    "century_hist": {
+      "name": "百年文脉 · 校史与建筑藏品",
+      "order": 4,
+      "favContact": 5
+    },
+    "bell_anomaly": {
+      "name": "铃响异常 · 校园怪谈与时空造物",
+      "order": 5,
+      "favContact": 7
+    },
+    "miniatures": {
+      "name": "匠心微缩 & 纪念秘宝",
+      "order": 6,
+      "favContact": 6
+    }
+  },
+  "sets": [
+    {
+      "id": "four_gardens_badges",
+      "name": "四园珐琅套章",
+      "series": "life_cats",
+      "reward": "解锁公寓墙饰「四园木框画」"
+    },
+    {
+      "id": "campus_cats_4",
+      "name": "九龙湖猫猫四连拍",
+      "series": "life_cats",
+      "reward": "解锁客厅书桌「校园猫窝摆件」"
+    },
+    {
+      "id": "club_emblems_4",
+      "name": "四大社团器物徽章",
+      "series": "club_stage",
+      "reward": "解锁小满隐藏来信《百团散场后》"
+    },
+    {
+      "id": "steam_boxes_3",
+      "name": "校园 Steam 实体三部曲",
+      "series": "hardcore_eng",
+      "reward": "解锁书房陈设「复古主机卡带架」"
+    },
+    {
+      "id": "four_eras_cards",
+      "name": "四校沿革铜版明信片",
+      "series": "century_hist",
+      "reward": "解锁沈苇隐藏来信《四牌楼来电》"
+    },
+    {
+      "id": "anomaly_low_set",
+      "name": "异常怪谈初探集",
+      "series": "bell_anomaly",
+      "reward": "解锁第九席「异象微光台灯」"
+    },
+    {
+      "id": "vault_minis_5",
+      "name": "五款可开合微缩箱柜",
+      "series": "miniatures",
+      "reward": "解锁成就「掌中九龙湖」与公寓全箱共振"
+    },
+    {
+      "id": "prestige_pillars",
+      "name": "九龙湖镇馆奇珍录",
+      "series": "bell_anomaly",
+      "reward": "授予「至善策展人」金色荣誉铭牌"
+    }
+  ],
+  "items": [
+    {
+      "key": "c001_plum_badge",
+      "legacyId": 271,
+      "name": "梅园青梅珐琅徽章",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "four_gardens_badges",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 85,
+      "pricePerCell": 85.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "镀铜梅枝浮雕配青绿烤漆，背刻梅园序号。"
+    },
+    {
+      "key": "c002_peach_badge",
+      "legacyId": null,
+      "name": "桃园桃花珐琅徽章",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "four_gardens_badges",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 85,
+      "pricePerCell": 85.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "粉白渐变珐琅桃花配单车轮辐纹。"
+    },
+    {
+      "key": "c003_orange_badge",
+      "legacyId": null,
+      "name": "橘园金橘珐琅徽章",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "four_gardens_badges",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 85,
+      "pricePerCell": 85.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "亮橙立体橘瓣徽章，边缘有一处俏皮缺口。"
+    },
+    {
+      "key": "c004_orchid_badge",
+      "legacyId": null,
+      "name": "兰园幽兰珐琅徽章",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "four_gardens_badges",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 85,
+      "pricePerCell": 85.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "靛蓝素兰叶片造型，背面带金属别针。"
+    },
+    {
+      "key": "c005_canteen_clip",
+      "legacyId": 7,
+      "name": "老食堂复古铝制饭票夹",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 110,
+      "pricePerCell": 110.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "loose_hi"
+      ],
+      "flags": [],
+      "story": "银白铝夹内夹着三张盖了红戳的旧年饭票。"
+    },
+    {
+      "key": "c006_gate_keychain",
+      "legacyId": 266,
+      "name": "东大老校门铜制钥匙扣",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 95,
+      "pricePerCell": 95.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        0,
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "沉甸甸的黄铜浮雕大礼堂穹顶牌。"
+    },
+    {
+      "key": "c007_sakura_tumbler",
+      "legacyId": 8,
+      "name": "梅园春樱热变色随行杯",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 340,
+      "pricePerCell": 170.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "loose_hi",
+        "wardrobe",
+        "flight"
+      ],
+      "flags": [],
+      "story": "遇热显现六朝松剪影的磨砂保温杯，吸管系着小纸松。"
+    },
+    {
+      "key": "c008_cat_library",
+      "legacyId": 267,
+      "name": "猫猫拍立得 · 图书馆睡猫",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "campus_cats_4",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 220,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        4
+      ],
+      "pools": [
+        "loose_hi",
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "橘猫枕着《高数》在阳光窗台打盹的特写相纸。"
+    },
+    {
+      "key": "c009_cat_peach_black",
+      "legacyId": null,
+      "name": "猫猫拍立得 · 桃园车棚小黑",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "campus_cats_4",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 220,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "express",
+        "suitcase"
+      ],
+      "flags": [],
+      "story": "绿眼黑猫蹲在单车车篮里探头的夜拍。"
+    },
+    {
+      "key": "c010_cat_rain_calico",
+      "legacyId": null,
+      "name": "猫猫拍立得 · 雨天三花",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "campus_cats_4",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 220,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "express",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "屋檐下甩水珠的三花猫，边框贴着小鱼贴纸。"
+    },
+    {
+      "key": "c011_cat_lawn_cow",
+      "legacyId": null,
+      "name": "猫猫拍立得 · 草坪奶牛猫",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "campus_cats_4",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 220,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "flight",
+        "express"
+      ],
+      "flags": [],
+      "story": "翘着一条尾巴遮住镜头的傲娇奶牛猫。"
+    },
+    {
+      "key": "c012_bridge_fan",
+      "legacyId": 54,
+      "name": "手绘九曲桥檀木折扇",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        3,
+        1
+      ],
+      "price": 520,
+      "pricePerCell": 173.3,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        3,
+        5
+      ],
+      "pools": [
+        "flight",
+        "suitcase",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "细长檀木扇骨，展开是水墨九曲桥长卷。"
+    },
+    {
+      "key": "c013_alumni_band",
+      "legacyId": 35,
+      "name": "校友返校鎏金编织手环",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 260,
+      "pricePerCell": 260.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        4
+      ],
+      "pools": [
+        "suitcase",
+        "wardrobe"
+      ],
+      "flags": [],
+      "story": "蓝金双股编织带配刻着入学年份的黄铜扣。"
+    },
+    {
+      "key": "c014_dorm_plate",
+      "legacyId": 268,
+      "name": "宿舍门牌手绘搪瓷板",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 380,
+      "pricePerCell": 190.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "wardrobe",
+        "suitcase"
+      ],
+      "flags": [],
+      "story": "蓝底白字带磨损掉漆的旧宿舍门号牌，每位数字都描过色。"
+    },
+    {
+      "key": "c015_wax_seal_box",
+      "legacyId": 278,
+      "name": "四园火漆主题印章礼盒",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1050,
+      "pricePerCell": 525.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        5
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "天鹅绒木盒内嵌黄铜手柄与四枚不同园徽铜头。"
+    },
+    {
+      "key": "c016_snow_globe",
+      "legacyId": 275,
+      "name": "毕业季草坪水晶雪景球",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2100,
+      "pricePerCell": 525.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        2,
+        3
+      ],
+      "pools": [
+        "flight",
+        "suitcase",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "透明球内微缩大草坪与摇动即飘起的学士帽。"
+    },
+    {
+      "key": "c017_brass_clock",
+      "legacyId": 186,
+      "name": "兰园复古铜壳机械座钟",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1180,
+      "pricePerCell": 590.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        2,
+        3
+      ],
+      "pools": [
+        "suitcase",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "带夜光涂层的绿面双铃老闹钟，静夜滴答作响。"
+    },
+    {
+      "key": "c018_chef_bowl",
+      "legacyId": 11,
+      "name": "主厨退休铭文青瓷纪念碗",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 1960,
+      "pricePerCell": 490.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "龙泉青瓷质感大碗，碗底阳刻“晚归留饭”。"
+    },
+    {
+      "key": "c019_slide_box",
+      "legacyId": 272,
+      "name": "校园四季胶片幻灯片盒",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1120,
+      "pricePerCell": 560.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        3,
+        5
+      ],
+      "pools": [
+        "drawer",
+        "suitcase",
+        "flight"
+      ],
+      "flags": [],
+      "story": "可推拉观片器配十二帧九龙湖四季正片。"
+    },
+    {
+      "key": "c020_cat_album",
+      "legacyId": 34,
+      "name": "全校猫猫档案胡桃木影集",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 4200,
+      "pricePerCell": 1050.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        3,
+        4
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "厚实胡桃木壳精装本，每页都有猫名与喂养手记。"
+    },
+    {
+      "key": "c021_garden_bookends",
+      "legacyId": 269,
+      "name": "四园四季纯铜书立套装",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        3,
+        1
+      ],
+      "price": 3600,
+      "pricePerCell": 1200.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        3,
+        5
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "两尊铸铜亭台造型厚重书挡，把书页稳稳夹住。"
+    },
+    {
+      "key": "c022_garden_musicbox",
+      "legacyId": 171,
+      "name": "四园风物微缩八音盒",
+      "domain": "COLLECTIBLE",
+      "series": "life_cats",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        3,
+        2
+      ],
+      "price": 14800,
+      "pricePerCell": 2466.7,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "food",
+        "dorm"
+      ],
+      "favContacts": [
+        3
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint",
+        "music_interact"
+      ],
+      "story": "梅桃橘兰四格精雕微缩景，开启后内部校车小模型随音乐绕行。"
+    },
+    {
+      "key": "c023_guitar_picks",
+      "legacyId": 49,
+      "name": "吉他社铜质三角拨片盒",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "club_emblems_4",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 90,
+      "pricePerCell": 90.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "吉他琴头造型小铁盒，内有三枚刻字铜拨片。"
+    },
+    {
+      "key": "c024_astro_pendant",
+      "legacyId": null,
+      "name": "天文社黄铜星图吊坠",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "club_emblems_4",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 95,
+      "pricePerCell": 95.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "可微转的双层黄铜旋转星盘小吊坠。"
+    },
+    {
+      "key": "c025_mystery_loupe",
+      "legacyId": null,
+      "name": "推理社黄铜放大镜挂饰",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "club_emblems_4",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 90,
+      "pricePerCell": 90.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "drawer",
+        "express"
+      ],
+      "flags": [],
+      "story": "拇指大小真光学凸透镜，手柄刻着社团暗码。"
+    },
+    {
+      "key": "c026_aero_propeller",
+      "legacyId": null,
+      "name": "航模社木制螺旋桨胸针",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "club_emblems_4",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 105,
+      "pricePerCell": 105.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club",
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "toolbox",
+        "express"
+      ],
+      "flags": [],
+      "story": "榉木精细打磨的迷你双叶螺旋桨胸针。"
+    },
+    {
+      "key": "c027_nightrun_set",
+      "legacyId": 69,
+      "name": "校运会编号夜光环套装",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        2,
+        1
+      ],
+      "price": 160,
+      "pricePerCell": 80.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [
+        0,
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "flight"
+      ],
+      "flags": [],
+      "story": "三只不同荧光色的参赛限定腕带装进透明盒。"
+    },
+    {
+      "key": "c028_singer_pin",
+      "legacyId": 56,
+      "name": "十佳歌手微型话筒银别针",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 240,
+      "pricePerCell": 240.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "wardrobe"
+      ],
+      "flags": [],
+      "story": "精致复古电容麦造型银领针，别在胸口刚刚好。"
+    },
+    {
+      "key": "c029_clapperboard",
+      "legacyId": 260,
+      "name": "焦廷标馆黄铜场记板",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 440,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "黑白木纹配黄铜合页，写着“毕业大戏 · 第7幕”。"
+    },
+    {
+      "key": "c030_sprint_medal",
+      "legacyId": 240,
+      "name": "校运会百米纯铜纪念牌",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 280,
+      "pricePerCell": 280.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [
+        0,
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "loose_hi"
+      ],
+      "flags": [],
+      "story": "红蓝绶带配跑步雕塑浮雕铜牌。"
+    },
+    {
+      "key": "c031_swim_weight",
+      "legacyId": 247,
+      "name": "游泳馆水波琉璃镇纸",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 260,
+      "pricePerCell": 260.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "flight"
+      ],
+      "flags": [],
+      "story": "透明蓝琉璃方块内封存着凝固气泡与泳道线。"
+    },
+    {
+      "key": "c032_concert_ticket",
+      "legacyId": 58,
+      "name": "毕业歌会烫金副券完整票",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 460,
+      "pricePerCell": 230.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "suitcase"
+      ],
+      "flags": [],
+      "story": "副券完整未撕的激光防伪金箔门票装框件。"
+    },
+    {
+      "key": "c033_metronome",
+      "legacyId": 244,
+      "name": "合唱团复古黄铜节拍器",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 480,
+      "pricePerCell": 240.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "经典金字塔木壳配黄铜摆锤，停在合唱的速度。"
+    },
+    {
+      "key": "c034_grad_note_card",
+      "legacyId": 300,
+      "name": "推免复试祝福金属书签卡",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 310,
+      "pricePerCell": 310.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "suitcase",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "金属蚀刻备忘卡，背面只有一句“过了，梅园请客”。"
+    },
+    {
+      "key": "c035_tlr_camera",
+      "legacyId": 81,
+      "name": "复古银黑双反胶片相机",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1350,
+      "pricePerCell": 675.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "parcel",
+        "club"
+      ],
+      "favContacts": [
+        4,
+        5
+      ],
+      "pools": [
+        "flight",
+        "strongbox",
+        "loose_hi"
+      ],
+      "flags": [],
+      "story": "经典立式双镜头胶片机，底片仓里只剩一场夕阳。"
+    },
+    {
+      "key": "c036_trumpet_mouthpiece",
+      "legacyId": 248,
+      "name": "铜管乐团镀金小号嘴礼盒",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1150,
+      "pricePerCell": 575.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "深蓝绒布盒中静卧着锃亮的镀金黄铜号嘴。"
+    },
+    {
+      "key": "c037_signed_ball",
+      "legacyId": 249,
+      "name": "校队全员签名实心纪念球",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2280,
+      "pricePerCell": 570.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [
+        0,
+        4
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "带亚克力展示底座的签名竞赛用球，每块拼皮挤满名字。"
+    },
+    {
+      "key": "c038_bed4_gamepad",
+      "legacyId": 301,
+      "name": "四号床限定白色联机手柄",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1240,
+      "pricePerCell": 620.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "suitcase",
+        "wardrobe"
+      ],
+      "flags": [],
+      "story": "开始键磨白了。最后一次联机，四个人都没按退出。"
+    },
+    {
+      "key": "c039_club_photobook",
+      "legacyId": 59,
+      "name": "百团大战复古胶片画册",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2350,
+      "pricePerCell": 587.5,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "suitcase"
+      ],
+      "flags": [],
+      "story": "厚实方正的硬壳布面摄影集，末页留给未成立的社团。"
+    },
+    {
+      "key": "c040_rc_glider",
+      "legacyId": null,
+      "name": "航模社木骨遥控滑翔机",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        3,
+        2
+      ],
+      "price": 6400,
+      "pricePerCell": 1066.7,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club",
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "flight",
+        "toolbox",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "完整翼展轻木蒙皮滑翔机大件，机翼涂装 SEU-2026。"
+    },
+    {
+      "key": "c041_conductor_baton",
+      "legacyId": 298,
+      "name": "校庆典礼象牙白鎏金指挥棒",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        2
+      ],
+      "price": 2980,
+      "pricePerCell": 1490.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4,
+        5
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "轻敲三下，焦廷标馆空荡的后台传来翻谱声。"
+    },
+    {
+      "key": "c042_gold_mic",
+      "legacyId": 250,
+      "name": "十佳歌手纯金麦架摆件",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        2
+      ],
+      "price": 2850,
+      "pricePerCell": 1425.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "金色金属网罩复古话筒，网罩里夹着一片彩带。"
+    },
+    {
+      "key": "c043_club_banner_box",
+      "legacyId": 302,
+      "name": "百团创始鎏金交接锦旗匣",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        2
+      ],
+      "price": 2740,
+      "pricePerCell": 1370.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "suitcase",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "历届会长都在背面签了名，最下面一行还留着空。"
+    },
+    {
+      "key": "c044_gramophone",
+      "legacyId": 251,
+      "name": "焦廷标馆黄铜留声机&母盘",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        2
+      ],
+      "price": 11800,
+      "pricePerCell": 2950.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint",
+        "music_interact"
+      ],
+      "story": "经典黄铜喇叭留声机配金黑胶母盘，走近响起湖畔现场倒数。"
+    },
+    {
+      "key": "c045_champion_trophy",
+      "legacyId": 71,
+      "name": "全国竞赛纯金冠军奖杯",
+      "domain": "COLLECTIBLE",
+      "series": "club_stage",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        3
+      ],
+      "price": 15600,
+      "pricePerCell": 2600.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "sport",
+        "club"
+      ],
+      "favContacts": [
+        0,
+        4
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "占六格的庞然重器，纯金奖座底部刻着全队昵称。"
+    },
+    {
+      "key": "c046_switch_tester",
+      "legacyId": 207,
+      "name": "透明机械键盘试轴器",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 115,
+      "pricePerCell": 115.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "server",
+        "express"
+      ],
+      "flags": [],
+      "story": "透明亚克力底座嵌着四颗蓝红青茶轴，按下去咔哒响。"
+    },
+    {
+      "key": "c047_pcb_ruler",
+      "legacyId": null,
+      "name": "镀金蚀刻电路板纪念尺",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        2
+      ],
+      "price": 175,
+      "pricePerCell": 87.5,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "server",
+        "drawer"
+      ],
+      "flags": [],
+      "story": "黑金 PCB 工艺直尺，印着封装参考与九曲桥走线。"
+    },
+    {
+      "key": "c048_gyro_fidget",
+      "legacyId": null,
+      "name": "全金属微型陀螺仪摆件",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 120,
+      "pricePerCell": 120.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "express"
+      ],
+      "flags": [],
+      "story": "黄铜与不锈钢三轴同心圆环桌面玩具，一拨转半分钟。"
+    },
+    {
+      "key": "c049_steam_bus",
+      "legacyId": 284,
+      "name": "Steam《梅园末班车》实体盒",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "steam_boxes_3",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 130,
+      "pricePerCell": 130.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "server",
+        "wardrobe"
+      ],
+      "flags": [],
+      "story": "驾驶模拟典藏铁盒。全寝室还差一个成就：准点到站。"
+    },
+    {
+      "key": "c050_proctor_armband",
+      "legacyId": 292,
+      "name": "纪忠楼考务镀金监考袖章",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 145,
+      "pricePerCell": 145.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        0,
+        1
+      ],
+      "pools": [
+        "drawer",
+        "wardrobe"
+      ],
+      "flags": [],
+      "story": "金线绣着一只钟，指针永远停在交卷前五分钟。"
+    },
+    {
+      "key": "c051_diy_handheld",
+      "legacyId": null,
+      "name": "复古透明紫课设掌机",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 460,
+      "pricePerCell": 230.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "server",
+        "suitcase",
+        "express"
+      ],
+      "flags": [],
+      "story": "透明紫壳可见自焊绿色 PCB，开机画面是宿舍四人。"
+    },
+    {
+      "key": "c052_walkman",
+      "legacyId": 209,
+      "name": "银蓝复古磁带随身听",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 490,
+      "pricePerCell": 245.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "wardrobe",
+        "suitcase",
+        "loose_hi"
+      ],
+      "flags": [],
+      "story": "透明小窗可见磁带卷轴，里面还留着迎新歌单。"
+    },
+    {
+      "key": "c053_mini_tesla",
+      "legacyId": null,
+      "name": "迷你桌面特斯拉线圈",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 540,
+      "pricePerCell": 270.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "server"
+      ],
+      "flags": [],
+      "story": "紫铜绕组配金属放电顶球，暗处偶闪微弱电弧。"
+    },
+    {
+      "key": "c054_nixie_clock",
+      "legacyId": null,
+      "name": "辉光管（Nixie）桌面小钟",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 580,
+      "pricePerCell": 290.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "server",
+        "toolbox",
+        "loose_hi"
+      ],
+      "flags": [],
+      "story": "橙红暖光数字管配胡桃木底座，通宵机房的桌面灯塔。"
+    },
+    {
+      "key": "c055_steam_star",
+      "legacyId": 285,
+      "name": "Steam《九曲观星台》双人盒",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "steam_boxes_3",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 295,
+      "pricePerCell": 295.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "server",
+        "wardrobe"
+      ],
+      "flags": [],
+      "story": "蓝色双碟装纪念盒。一人读星图，一人捞湖中倒影。"
+    },
+    {
+      "key": "c056_steel_caliper",
+      "legacyId": 306,
+      "name": "精密全钢游标卡尺（典藏盒）",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        3,
+        1
+      ],
+      "price": 690,
+      "pricePerCell": 230.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "instrument"
+      ],
+      "flags": [],
+      "story": "红木盒装高精度卡尺，卡爪停在验收差的三毫米。"
+    },
+    {
+      "key": "c057_3d_auditorium",
+      "legacyId": 45,
+      "name": "3D 打印微缩大礼堂白模",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2150,
+      "pricePerCell": 537.5,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        5
+      ],
+      "pools": [
+        "toolbox",
+        "flight"
+      ],
+      "flags": [],
+      "story": "光固化精细树脂白模，连每一根柱廊都一丝不苟。"
+    },
+    {
+      "key": "c058_raid_array",
+      "legacyId": 304,
+      "name": "四盘位金属热插拔存储阵列",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1420,
+      "pricePerCell": 710.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "server",
+        "suitcase"
+      ],
+      "flags": [],
+      "story": "外壳贴了七层“终稿”，四颗蓝灯还在规律闪烁。"
+    },
+    {
+      "key": "c059_survey_drone",
+      "legacyId": null,
+      "name": "四旋翼折叠测绘无人机",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2480,
+      "pricePerCell": 620.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "flight"
+      ],
+      "flags": [],
+      "story": "炭黑机身配橙色桨叶，曾航拍过清晨无人的九龙湖。"
+    },
+    {
+      "key": "c060_med_monitor",
+      "legacyId": 139,
+      "name": "校医院便携生命监护仪",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2620,
+      "pricePerCell": 655.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [
+        2
+      ],
+      "pools": [
+        "med_case",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "硬质白色便携监护终端，屏幕平稳跳动晨光心电波。"
+    },
+    {
+      "key": "c061_laser_prism",
+      "legacyId": 216,
+      "name": "高精度激光测距棱镜仪",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1360,
+      "pricePerCell": 680.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "instrument"
+      ],
+      "flags": [],
+      "story": "黑黄双目光学测距仪，第一次标定选在九曲桥边。"
+    },
+    {
+      "key": "c062_steam_clubs",
+      "legacyId": 286,
+      "name": "Steam《百团夜航》铁盒典藏",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "steam_boxes_3",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 680,
+      "pricePerCell": 680.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech",
+        "club"
+      ],
+      "favContacts": [
+        1,
+        4
+      ],
+      "pools": [
+        "server",
+        "suitcase"
+      ],
+      "flags": [],
+      "story": "带原声小碟的限量铁盒，片尾滚满社团同学的名字。"
+    },
+    {
+      "key": "c063_fpga_rig",
+      "legacyId": 307,
+      "name": "强耦合 FPGA 亮灯验证整机",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 4600,
+      "pricePerCell": 1150.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "server",
+        "instrument",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "密密麻麻排针与八盏流水 LED，拨到末档模仿校车报站。"
+    },
+    {
+      "key": "c064_oscilloscope",
+      "legacyId": 308,
+      "name": "双通道数字波形示波器",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        3
+      ],
+      "price": 6800,
+      "pricePerCell": 1133.3,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "instrument",
+        "toolbox",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "两根探头悬空，屏幕上却跃动着下课铃的正弦波。"
+    },
+    {
+      "key": "c065_astro_camera",
+      "legacyId": 218,
+      "name": "深空天文冷冻制冷相机",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 5410,
+      "pricePerCell": 1352.5,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "flight",
+        "server",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "阳极氧化红金属冷机外壳，镜头盖背面写着“今晚少云”。"
+    },
+    {
+      "key": "c066_carbon_chassis",
+      "legacyId": 230,
+      "name": "竞赛全碳纤维无人车底盘",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        3,
+        2
+      ],
+      "price": 6200,
+      "pricePerCell": 1033.3,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "toolbox",
+        "instrument"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "全碳纤底盘配激光雷达支架，轮胎还粘着赛道纸屑。"
+    },
+    {
+      "key": "c067_chip_sample",
+      "legacyId": 309,
+      "name": "工程加密晶圆小样盒",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 1580,
+      "pricePerCell": 1580.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "server",
+        "instrument"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "手写编号排到三位数，终于有一枚能稳定点亮了。"
+    },
+    {
+      "key": "c068_wafer_12inch",
+      "legacyId": 310,
+      "name": "未公开 12 寸光刻流片晶圆盒",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        2
+      ],
+      "price": 12400,
+      "pricePerCell": 3100.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "instrument",
+        "server",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "防静电盒里全尺寸彩虹硅晶，显微电路中藏着一座九曲桥。"
+    },
+    {
+      "key": "c069_hpc_gpu_core",
+      "legacyId": 219,
+      "name": "九龙湖超算水冷多卡核心",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        2
+      ],
+      "price": 11600,
+      "pricePerCell": 2900.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "server",
+        "strongbox",
+        "loose_hi"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "紫铜水冷头配多卡算力矩阵，散热片夹着“答辩前勿拔”。"
+    },
+    {
+      "key": "c070_quantum_interferometer",
+      "legacyId": 235,
+      "name": "科研级高精度量子干涉仪",
+      "domain": "COLLECTIBLE",
+      "series": "hardcore_eng",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        3
+      ],
+      "price": 15200,
+      "pricePerCell": 2533.3,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1
+      ],
+      "pools": [
+        "instrument",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "铝镁合金防震箱内嵌镀金光学谐振腔与微弱红斑激光。"
+    },
+    {
+      "key": "c071_card_sanjiang",
+      "legacyId": 96,
+      "name": "三江学堂复刻铜版明信片",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "four_eras_cards",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 100,
+      "pricePerCell": 100.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "1902 年三江师范学堂筹备旧影，卡纸烫铜压纹。"
+    },
+    {
+      "key": "c072_card_liangjiang",
+      "legacyId": 97,
+      "name": "两江师范复刻铜版明信片",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "four_eras_cards",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 100,
+      "pricePerCell": 100.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "青砖牌坊烫银线稿，右上角印着两江藏书邮戳。"
+    },
+    {
+      "key": "c073_card_nangao",
+      "legacyId": 98,
+      "name": "南高师复刻铜版明信片",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "four_eras_cards",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 100,
+      "pricePerCell": 100.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "1915 年南京高等师范学校老校舍线稿配绿邮齿。"
+    },
+    {
+      "key": "c074_card_nangong",
+      "legacyId": 104,
+      "name": "南工院复刻铜版明信片",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "four_eras_cards",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 100,
+      "pricePerCell": 100.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "1952 年南京工学院大礼堂草图版画卡。"
+    },
+    {
+      "key": "c075_envelope_1988",
+      "legacyId": 105,
+      "name": "1988 复名实寄纪念封",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        2,
+        1
+      ],
+      "price": 190,
+      "pricePerCell": 95.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer",
+        "express"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "1988 年 5 月恢复东南大学校名时的实寄邮戳封。"
+    },
+    {
+      "key": "c076_mengfang_mark",
+      "legacyId": 100,
+      "name": "孟芳图书馆黄铜镂空书签",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 290,
+      "pricePerCell": 290.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer",
+        "flight"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "纪念 1923 年孟芳图书馆落成的精雕窗花黄铜书签。"
+    },
+    {
+      "key": "c077_tag_2006",
+      "legacyId": 108,
+      "name": "2006 迁入九龙湖铜行李牌",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 280,
+      "pricePerCell": 280.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "suitcase",
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "2006 年首批本科生从浦口迁入九龙湖时的金属牌。"
+    },
+    {
+      "key": "c078_jtb_stub",
+      "legacyId": 111,
+      "name": "焦廷标首演烫金纪念铜票根",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 310,
+      "pricePerCell": 310.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive",
+        "club"
+      ],
+      "favContacts": [
+        4,
+        5
+      ],
+      "pools": [
+        "flight",
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "重磅金属纪念票根，装下许多东大人的第一次登台。"
+    },
+    {
+      "key": "c079_pine_amber",
+      "legacyId": 113,
+      "name": "六朝松琥珀树脂切片镇纸",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 340,
+      "pricePerCell": 340.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer",
+        "flight"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "晶莹琥珀块内封存着一片四牌楼苍翠六朝松枝。"
+    },
+    {
+      "key": "c080_campus_map_v1",
+      "legacyId": 106,
+      "name": "九龙湖第一代折叠手绘舆图",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 880,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer",
+        "flight"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "2003 年新校区规划征集启动时的复古折叠大蓝图。"
+    },
+    {
+      "key": "c081_bridge_silver",
+      "legacyId": 112,
+      "name": "毕业纪念铜框九曲留影",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 520,
+      "pricePerCell": 260.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "suitcase",
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "银盐黑白照片镶嵌铜边框，桥面转弯处多了一片湖。"
+    },
+    {
+      "key": "c082_suspend_notice",
+      "legacyId": 293,
+      "name": "停课通知复写红印底联盒",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1080,
+      "pricePerCell": 540.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        0,
+        5
+      ],
+      "pools": [
+        "drawer",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "复写纸印了两遍：好消息明天停课，坏消息明天补课。"
+    },
+    {
+      "key": "c083_belltower_statue",
+      "legacyId": 273,
+      "name": "老钟楼微缩铜铸摆件",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1260,
+      "pricePerCell": 630.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "尖顶古铜钟楼小雕塑，每天清晨指针轻轻一跳。"
+    },
+    {
+      "key": "c084_rare_book",
+      "legacyId": 94,
+      "name": "绝版图书馆皮面藏书",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2180,
+      "pricePerCell": 545.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "drawer",
+        "flight",
+        "strongbox"
+      ],
+      "flags": [],
+      "story": "烫金皮面书脊，扉页后贴着一整排跨越半世纪的借阅日期。"
+    },
+    {
+      "key": "c085_bingwen_medallion",
+      "legacyId": 99,
+      "name": "秉文先生铜质纪念浮雕大章",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 760,
+      "pricePerCell": 760.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox",
+        "drawer"
+      ],
+      "flags": [
+        "anniversary"
+      ],
+      "story": "纪念郭秉文倡导创办国立东南大学的天鹅绒盒大铜章。"
+    },
+    {
+      "key": "c086_boarding_crystal",
+      "legacyId": 303,
+      "name": "毕业生单程登机牌水晶座",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 770,
+      "pricePerCell": 770.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "parcel"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "suitcase",
+        "flight"
+      ],
+      "flags": [],
+      "story": "去机场前绕了一趟九曲桥，票根里压着一片梧桐叶。"
+    },
+    {
+      "key": "c087_clock_escapement",
+      "legacyId": 203,
+      "name": "老钟楼外露黄铜擒纵机芯",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 4500,
+      "pricePerCell": 1125.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive",
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        5
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "透明罩内精密齿轮缓慢咬合的复古黄铜机芯。"
+    },
+    {
+      "key": "c088_yang_scroll",
+      "legacyId": 103,
+      "name": "杨廷宝手绘建筑蓝图紫檀筒",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        3
+      ],
+      "price": 3850,
+      "pricePerCell": 1283.3,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint",
+        "anniversary"
+      ],
+      "story": "1933 年中央大学图书馆扩建手稿复刻卷轴，紫檀铜箍装。"
+    },
+    {
+      "key": "c089_wu_spectrum",
+      "legacyId": 102,
+      "name": "吴健雄金箔纪念光谱校准板",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        1
+      ],
+      "price": 2680,
+      "pricePerCell": 1340.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive",
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        5
+      ],
+      "pools": [
+        "instrument",
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "anniversary"
+      ],
+      "story": "纪念 1934 年物理系校友吴健雄的深蓝绒盒分光面板。"
+    },
+    {
+      "key": "c090_lwz_seal",
+      "legacyId": 109,
+      "name": "李文正馆藏朱砂玉石大印",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        3
+      ],
+      "price": 3420,
+      "pricePerCell": 1140.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint",
+        "anniversary"
+      ],
+      "story": "2007 年李文正图书馆开馆纪念寿山石长方大印。"
+    },
+    {
+      "key": "c091_zhishan_seal",
+      "legacyId": 115,
+      "name": "止于至善纯金方印",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        2
+      ],
+      "price": 11200,
+      "pricePerCell": 2800.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "anniversary"
+      ],
+      "story": "纯金铸造的沉重校训大方印，刻四校沿革碑文。"
+    },
+    {
+      "key": "c092_silver_spade",
+      "legacyId": 299,
+      "name": "图书馆奠基雕花银铲",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        2
+      ],
+      "price": 11800,
+      "pricePerCell": 2950.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "镀银雕花铲面镌刻李文正馆轮廓，天窗嵌着一粒九龙湖砂。"
+    },
+    {
+      "key": "c093_ncu_plaque",
+      "legacyId": 101,
+      "name": "中央大学鎏金铜铸校牌",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        3,
+        2
+      ],
+      "price": 14500,
+      "pricePerCell": 2416.7,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "anniversary"
+      ],
+      "story": "1928 年国立中央大学复古铜铸匾额，厚重霸气占六格。"
+    },
+    {
+      "key": "c094_lwz_diorama",
+      "legacyId": 276,
+      "name": "李文正图书馆全息微缩沙盘",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        3,
+        2
+      ],
+      "price": 15400,
+      "pricePerCell": 2566.7,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5
+      ],
+      "pools": [
+        "strongbox",
+        "flight"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "亚克力罩下精密建筑沙盘，二楼阅览室真的亮着暖黄小灯。"
+    },
+    {
+      "key": "c095_bluegold_watch",
+      "legacyId": 279,
+      "name": "九龙湖蓝金镂空怀表",
+      "domain": "COLLECTIBLE",
+      "series": "century_hist",
+      "setId": "prestige_pillars",
+      "tier": 6,
+      "tierName": "秘宝",
+      "color": "#ff2e93",
+      "size": [
+        1,
+        2
+      ],
+      "price": 18500,
+      "pricePerCell": 9250.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5,
+        6
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "prestige_red"
+      ],
+      "story": "镂空蓝金表壳，内盖镌刻着“铃响之前见”。极罕见秘宝。"
+    },
+    {
+      "key": "c096_late_clock",
+      "legacyId": 140,
+      "name": "永远晚一分钟响的黄铜小钟",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "anomaly_low_set",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 145,
+      "pricePerCell": 145.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "drawer",
+        "express"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "每到整点，它比墙上的钟晚响一次，秒针逆走。"
+    },
+    {
+      "key": "c097_two_moons_clip",
+      "legacyId": 142,
+      "name": "双月亮夜班车票玻璃夹",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "anomaly_low_set",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 160,
+      "pricePerCell": 160.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "parcel"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "wardrobe",
+        "loose_hi"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "永不干涸的湿润票面上，班次栏挤着两轮满月。"
+    },
+    {
+      "key": "c098_return_compass",
+      "legacyId": 143,
+      "name": "总是指向来路的折返罗盘",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "anomaly_low_set",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 360,
+      "pricePerCell": 360.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        0,
+        7
+      ],
+      "pools": [
+        "wardrobe",
+        "loose_hi"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "不管你怎么转身，猩红表针永远死死指着身后。"
+    },
+    {
+      "key": "c099_reverse_rain",
+      "legacyId": 144,
+      "name": "逆雨滴玻璃沙漏",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "anomaly_low_set",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 520,
+      "pricePerCell": 260.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        2,
+        7
+      ],
+      "pools": [
+        "drawer",
+        "med_case",
+        "flight"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "液滴违反重力，从瓶底缓缓向上空飘落。"
+    },
+    {
+      "key": "c100_yesterday_chalk",
+      "legacyId": 141,
+      "name": "朝向昨天书写的粉笔盒",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 440,
+      "pricePerCell": 220.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "drawer"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "用它在黑板写下的字迹，笔顺总是倒着指向昨日。"
+    },
+    {
+      "key": "c101_windless_chime",
+      "legacyId": 145,
+      "name": "无风自鸣的玻璃风铃",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 590,
+      "pricePerCell": 295.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "flight",
+        "suitcase"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "静室无风时，耳边会忽然响起半声清脆的下课铃。"
+    },
+    {
+      "key": "c102_backlight_mirror",
+      "legacyId": 149,
+      "name": "背对光才显影的银框小镜",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 640,
+      "pricePerCell": 320.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "wardrobe",
+        "suitcase"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "正对窗户一片空白，背对光才看得见合照里的站立剪影。"
+    },
+    {
+      "key": "c103_ownerless_print",
+      "legacyId": 146,
+      "name": "无主脚印石膏拓模",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1380,
+      "pricePerCell": 690.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        0,
+        7
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "石膏板上陷着一只带湿润湖泥的鞋印，从湖心走来。"
+    },
+    {
+      "key": "c104_echo_cassette",
+      "legacyId": 148,
+      "name": "录着未说出口道别的透明磁带",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 1290,
+      "pricePerCell": 645.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        4,
+        7
+      ],
+      "pools": [
+        "flight",
+        "suitcase"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "没有放进播放器，透明壳里的磁带卷仍在自己缓缓空转。"
+    },
+    {
+      "key": "c105_extra_stair",
+      "legacyId": 147,
+      "name": "多出一阶的楼梯木雕模型",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 2360,
+      "pricePerCell": 590.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "怎么数都是十三阶的诡异螺旋木梯，总比图纸多出一阶。"
+    },
+    {
+      "key": "c106_floating_key",
+      "legacyId": 151,
+      "name": "空教室铜质钥匙悬空架",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1460,
+      "pricePerCell": 730.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        0,
+        7
+      ],
+      "pools": [
+        "drawer",
+        "strongbox"
+      ],
+      "flags": [
+        "anomaly_sample"
+      ],
+      "story": "齿纹勾出一整排空座椅，铜钥匙微微悬离木架半寸。"
+    },
+    {
+      "key": "c107_tide_glass",
+      "legacyId": 122,
+      "name": "九曲水纹逆光玻璃砖",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 4200,
+      "pricePerCell": 1050.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "event_award"
+      ],
+      "story": "逆光看，四角刻着二十年前的校门水纹。"
+    },
+    {
+      "key": "c108_star_orrery",
+      "legacyId": 119,
+      "name": "毕业双环星象仪（初弦版）",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 3900,
+      "pricePerCell": 975.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "event_award"
+      ],
+      "story": "转动黄铜底座，微缩星光正好落在大草坪正中。"
+    },
+    {
+      "key": "c109_stop_nine",
+      "legacyId": 150,
+      "name": "第九站悬浮黄铜站牌",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        3
+      ],
+      "price": 3850,
+      "pricePerCell": 1283.3,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "parcel"
+      ],
+      "favContacts": [
+        0,
+        7
+      ],
+      "pools": [
+        "strongbox",
+        "locker13"
+      ],
+      "flags": [
+        "glint",
+        "anomaly_sample"
+      ],
+      "story": "全校巴士时刻表上永远找不到的神秘“第九站”站牌。"
+    },
+    {
+      "key": "c110_week8_book",
+      "legacyId": 153,
+      "name": "永远不点名的周八课程簿",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 4100,
+      "pricePerCell": 1025.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "anomaly_sample"
+      ],
+      "story": "厚重黑皮烫银金边笔记本，封底印着“周八永远不点名”。"
+    },
+    {
+      "key": "c111_letter_12909",
+      "legacyId": 120,
+      "name": "第 12909 封火漆时空密匣",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        1,
+        2
+      ],
+      "price": 10800,
+      "pricePerCell": 5400.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "locker13",
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "event_award"
+      ],
+      "story": "至善亭寄来的最后一封暗红火漆密信匣，收件人是你。"
+    },
+    {
+      "key": "c112_blank_diploma",
+      "legacyId": 305,
+      "name": "留守者的空白镀金毕业证",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        1
+      ],
+      "price": 11400,
+      "pricePerCell": 5700.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "suitcase",
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "anomaly_sample"
+      ],
+      "story": "日期写着明天，姓名栏空白，证件照却和你一模一样。"
+    },
+    {
+      "key": "c113_future_photo",
+      "legacyId": 311,
+      "name": "尚未发生的毕业合照（银框）",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        2,
+        2
+      ],
+      "price": 13600,
+      "pricePerCell": 3400.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "locker13"
+      ],
+      "flags": [
+        "glint",
+        "anomaly_sample"
+      ],
+      "story": "第十三号柜必出核心大红：照片里有所有人，包括正看它的你。"
+    },
+    {
+      "key": "c114_tide_projector",
+      "legacyId": 123,
+      "name": "潮声手摇铜制放映机",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        3,
+        2
+      ],
+      "price": 16200,
+      "pricePerCell": 2700.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "event_award"
+      ],
+      "story": "摇动手柄，重看九龙湖启用以来的二十个夏天。"
+    },
+    {
+      "key": "c115_dusk_loop",
+      "legacyId": 154,
+      "name": "暮色回环（莫比乌斯双环仪）",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "prestige_pillars",
+      "tier": 6,
+      "tierName": "秘宝",
+      "color": "#ff2e93",
+      "size": [
+        2,
+        2
+      ],
+      "price": 22000,
+      "pricePerCell": 5500.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox",
+        "locker13"
+      ],
+      "flags": [
+        "glint",
+        "anomaly_sample",
+        "prestige_red"
+      ],
+      "story": "双环永不停止交错旋转，落日金光一次又一次升起。极罕见秘宝。"
+    },
+    {
+      "key": "c116_lake_heart",
+      "legacyId": 116,
+      "name": "九龙湖之心（潮汐水晶体）",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "prestige_pillars",
+      "tier": 6,
+      "tierName": "秘宝",
+      "color": "#ff2e93",
+      "size": [
+        3,
+        2
+      ],
+      "price": 26000,
+      "pricePerCell": 4333.3,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox",
+        "locker13"
+      ],
+      "flags": [
+        "glint",
+        "prestige_red"
+      ],
+      "story": "里面封着一小片九龙湖。每次铃响，水面就多出一道涟漪。"
+    },
+    {
+      "key": "c117_zero_bell",
+      "legacyId": 155,
+      "name": "第零声钟（原初悬浮铜钟核）",
+      "domain": "COLLECTIBLE",
+      "series": "bell_anomaly",
+      "setId": "prestige_pillars",
+      "tier": 6,
+      "tierName": "秘宝",
+      "color": "#ff2e93",
+      "size": [
+        2,
+        3
+      ],
+      "price": 36000,
+      "pricePerCell": 6000.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        7
+      ],
+      "pools": [
+        "strongbox",
+        "locker13",
+        "instrument"
+      ],
+      "flags": [
+        "glint",
+        "anomaly_sample",
+        "prestige_red",
+        "hourly_chime"
+      ],
+      "story": "全游镇馆之巅。指针尚未走动，整片湖面已随它的轻鸣苏醒。"
+    },
+    {
+      "key": "c118_mini_bike",
+      "legacyId": 27,
+      "name": "微缩公共自行车合金车模",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 125,
+      "pricePerCell": 125.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [
+        3,
+        6
+      ],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "story": "经典蓝白东大校园小单车合金摆件，车轮可轻拨转动。"
+    },
+    {
+      "key": "c119_mini_bus",
+      "legacyId": 294,
+      "name": "微缩“小白”校园巴士车模",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 480,
+      "pricePerCell": 240.0,
+      "displayMode": "2d_corkboard",
+      "questGroups": [
+        "parcel"
+      ],
+      "favContacts": [
+        3,
+        6
+      ],
+      "pools": [
+        "flight",
+        "suitcase",
+        "loose_hi"
+      ],
+      "flags": [],
+      "story": "精致还原九龙湖接驳小白车涂装与前挡风班次牌。"
+    },
+    {
+      "key": "c120_mini_dispatch",
+      "legacyId": 312,
+      "name": "迷你档案文件箱（可开合）",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "vault_minis_5",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 1100,
+      "pricePerCell": 1100.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        6
+      ],
+      "pools": [
+        "drawer"
+      ],
+      "flags": [
+        "no_safe",
+        "animated_mini"
+      ],
+      "story": "铜扣只有米粒大，展柜走近照样“咔哒”一声弹开。"
+    },
+    {
+      "key": "c121_mini_suitcase",
+      "legacyId": 314,
+      "name": "迷你毕业生行李箱（可开合）",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "vault_minis_5",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 1250,
+      "pricePerCell": 1250.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [
+        6
+      ],
+      "pools": [
+        "suitcase"
+      ],
+      "flags": [
+        "no_safe",
+        "animated_mini"
+      ],
+      "story": "走近自动半掀箱盖，箱底贴着日期写着“随时”的车票。"
+    },
+    {
+      "key": "c122_mini_strongbox",
+      "legacyId": 313,
+      "name": "迷你双门保险柜（可开合）",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "vault_minis_5",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 2800,
+      "pricePerCell": 2800.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        6
+      ],
+      "pools": [
+        "strongbox"
+      ],
+      "flags": [
+        "glint",
+        "no_safe",
+        "animated_mini"
+      ],
+      "story": "小转盘背面刻着一圈年份，第一格是 1902。"
+    },
+    {
+      "key": "c123_mini_instrument",
+      "legacyId": 315,
+      "name": "迷你科研运输箱（可开合）",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "vault_minis_5",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 2950,
+      "pricePerCell": 2950.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [
+        1,
+        6
+      ],
+      "pools": [
+        "instrument"
+      ],
+      "flags": [
+        "glint",
+        "no_safe",
+        "animated_mini"
+      ],
+      "story": "防震棉里嵌了一把更小的游标卡尺，走近自动开盖。"
+    },
+    {
+      "key": "c124_mini_locker13",
+      "legacyId": 316,
+      "name": "迷你第十三号柜（可开合）",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "vault_minis_5",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 3600,
+      "pricePerCell": 3600.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        6,
+        7
+      ],
+      "pools": [
+        "locker13"
+      ],
+      "flags": [
+        "glint",
+        "no_safe",
+        "animated_mini"
+      ],
+      "story": "关灯以后，柜门上的数字 13 还会微微发亮一会儿。"
+    },
+    {
+      "key": "c125_bronze_bridge",
+      "legacyId": 277,
+      "name": "铜铸九曲桥长卷镇纸",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        3,
+        1
+      ],
+      "price": 3900,
+      "pricePerCell": 1300.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [
+        5,
+        6
+      ],
+      "pools": [
+        "flight",
+        "strongbox"
+      ],
+      "flags": [
+        "glint"
+      ],
+      "story": "每一弯都单独刻了一道水纹的沉重纯铜案头重器。"
+    },
+    {
+      "key": "c126_seven_star_medal",
+      "legacyId": 291,
+      "name": "千禧年纪念 · 七星奖章",
+      "domain": "COLLECTIBLE",
+      "series": "miniatures",
+      "setId": "prestige_pillars",
+      "tier": 6,
+      "tierName": "秘宝",
+      "color": "#ff2e93",
+      "size": [
+        1,
+        2
+      ],
+      "price": 0,
+      "pricePerCell": 0.0,
+      "displayMode": "3d_pedestal",
+      "questGroups": [],
+      "favContacts": [],
+      "pools": [],
+      "flags": [
+        "glint",
+        "no_safe",
+        "unsellable",
+        "milestone_only",
+        "prestige_red"
+      ],
+      "story": "攻克算力工作站七大难题后的唯一至高荣耀，不可出售。"
+    },
+    {
+      "key": "food_riceball",
+      "legacyId": 0,
+      "name": "早八便携饭团",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 0,
+      "tierName": "实用",
+      "color": "#d7e4f1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 25,
+      "pricePerCell": 25.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "loose_std"
+      ],
+      "flags": [],
+      "extra": {
+        "food": 5,
+        "heal": 1,
+        "stackMax": 4
+      },
+      "story": "梅园窗口顺手揣的早八口粮，快捷回体力，不占藏品格。"
+    },
+    {
+      "key": "food_soymilk",
+      "legacyId": 2,
+      "name": "温热豆浆杯",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 0,
+      "tierName": "实用",
+      "color": "#d7e4f1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 30,
+      "pricePerCell": 30.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "loose_std"
+      ],
+      "flags": [],
+      "extra": {
+        "food": 4,
+        "heal": 1,
+        "stackMax": 4
+      },
+      "story": "杯壁还暖，跑图路上快速补水回饱食。"
+    },
+    {
+      "key": "food_egg_pancake",
+      "legacyId": 6,
+      "name": "桃园加蛋煎饼",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 65,
+      "pricePerCell": 65.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "loose_std"
+      ],
+      "flags": [],
+      "extra": {
+        "food": 8,
+        "heal": 2,
+        "stackMax": 3
+      },
+      "story": "双蛋满酱的热煎饼，吃一份能顶半场穿校。"
+    },
+    {
+      "key": "food_sport_drink",
+      "legacyId": 65,
+      "name": "冰镇电解质饮",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 75,
+      "pricePerCell": 75.0,
+      "displayMode": "none",
+      "questGroups": [
+        "sport",
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "loose_std",
+        "med_case"
+      ],
+      "flags": [],
+      "extra": {
+        "food": 4,
+        "speedSec": 20,
+        "stackMax": 3
+      },
+      "story": "补水并附带 20 秒轻快疾跑，绕开异怪必备。"
+    },
+    {
+      "key": "food_hot_coffee",
+      "legacyId": 166,
+      "name": "六点半美式热咖",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 120,
+      "pricePerCell": 120.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "loose_std",
+        "drawer"
+      ],
+      "flags": [
+        "clearSlow"
+      ],
+      "extra": {
+        "food": 3,
+        "speedSec": 35,
+        "clearSlow": true,
+        "stackMax": 2
+      },
+      "story": "赶早班车提神利器，解除减速并提升 35 秒机动。"
+    },
+    {
+      "key": "food_bento_box",
+      "legacyId": 10,
+      "name": "食堂夜班大餐盒",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 220,
+      "pricePerCell": 110.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "loose_std"
+      ],
+      "flags": [],
+      "extra": {
+        "food": 16,
+        "heal": 4,
+        "stackMax": 1
+      },
+      "story": "留给晚归人的满格热量盒饭，一顿补满状态。"
+    },
+    {
+      "key": "med_patch",
+      "legacyId": 124,
+      "name": "快速止血敷贴",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 0,
+      "tierName": "实用",
+      "color": "#d7e4f1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 35,
+      "pricePerCell": 35.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "med_case",
+        "loose_std"
+      ],
+      "flags": [],
+      "extra": {
+        "heal": 4,
+        "medCooldown": 6,
+        "stackMax": 4
+      },
+      "story": "3 秒内快速止血回复 4 点生命。"
+    },
+    {
+      "key": "med_bandage",
+      "legacyId": 125,
+      "name": "战术弹力绷带",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 70,
+      "pricePerCell": 70.0,
+      "displayMode": "none",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [],
+      "pools": [
+        "med_case",
+        "wardrobe"
+      ],
+      "flags": [],
+      "extra": {
+        "heal": 6,
+        "medCooldown": 7,
+        "stackMax": 3
+      },
+      "story": "校医院标配宽绷带，稳妥回复 6 点生命。"
+    },
+    {
+      "key": "med_ice_pack",
+      "legacyId": 126,
+      "name": "去负重冷敷贴",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        2
+      ],
+      "price": 130,
+      "pricePerCell": 65.0,
+      "displayMode": "none",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [],
+      "pools": [
+        "med_case",
+        "wardrobe"
+      ],
+      "flags": [],
+      "extra": {
+        "heal": 3,
+        "ignoreOverweightSec": 45,
+        "medCooldown": 8,
+        "stackMax": 2
+      },
+      "story": "45 秒内无视 48 格以上超重减速，背大红撤离神器。"
+    },
+    {
+      "key": "med_field_kit",
+      "legacyId": 134,
+      "name": "校医野战急救包",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 260,
+      "pricePerCell": 130.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "med_case"
+      ],
+      "flags": [],
+      "extra": {
+        "heal": 10,
+        "medCooldown": 10,
+        "stackMax": 1
+      },
+      "story": "扎实回血 10 点，面对区域首领时的保底血线。"
+    },
+    {
+      "key": "med_adrenaline",
+      "legacyId": 138,
+      "name": "高浓度提神针剂",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 520,
+      "pricePerCell": 520.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "med_case",
+        "strongbox"
+      ],
+      "flags": [],
+      "extra": {
+        "heal": 8,
+        "speedSec": 30,
+        "ignoreOverweightSec": 30,
+        "medCooldown": 10,
+        "stackMax": 2
+      },
+      "story": "注射后立刻回血并进入 30 秒高机动状态，绝境冲撤离点利器。"
+    },
+    {
+      "key": "med_eyedrops",
+      "legacyId": 136,
+      "name": "清神防暗影滴眼液",
+      "domain": "CONSUMABLE",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 210,
+      "pricePerCell": 210.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "med_case",
+        "drawer"
+      ],
+      "flags": [
+        "clearDarkness"
+      ],
+      "extra": {
+        "heal": 2,
+        "clearDarkness": true,
+        "resistDarkSec": 60,
+        "medCooldown": 8,
+        "stackMax": 2
+      },
+      "story": "驱散第十三号柜与异怪施加的暗影失明效果。"
+    },
+    {
+      "key": "key_closed_stack_red",
+      "legacyId": 92,
+      "name": "闭架特藏红卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        1,
+        1
+      ],
+      "price": 4600,
+      "pricePerCell": 4600.0,
+      "displayMode": "none",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "drawer",
+        "express"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 3,
+        "roomId": "r00",
+        "cardTier": "red"
+      },
+      "story": "开启「r00 李文正·闭架书库」红卡密室（3 次耐久，可进安全箱）。"
+    },
+    {
+      "key": "key_supercomp_red",
+      "legacyId": null,
+      "name": "超算枢纽红卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        1,
+        1
+      ],
+      "price": 4800,
+      "pricePerCell": 4800.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "server",
+        "express"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 3,
+        "roomId": "r32",
+        "cardTier": "red"
+      },
+      "story": "开启「r32 信息·电子实验室」红卡密室（3 次耐久，可进安全箱）。"
+    },
+    {
+      "key": "key_jtb_vip_red",
+      "legacyId": 53,
+      "name": "VIP 调音室红卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        1,
+        1
+      ],
+      "price": 4400,
+      "pricePerCell": 4400.0,
+      "displayMode": "none",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "flight",
+        "express"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 3,
+        "roomId": "r17",
+        "cardTier": "red"
+      },
+      "story": "开启「r17 焦廷标馆·演出后台」红卡密室（3 次耐久，可进安全箱）。"
+    },
+    {
+      "key": "key_jizhong_red",
+      "legacyId": null,
+      "name": "纪忠禁闭档案红卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 5,
+      "tierName": "至宝",
+      "color": "#ff5a5f",
+      "size": [
+        1,
+        1
+      ],
+      "price": 4500,
+      "pricePerCell": 4500.0,
+      "displayMode": "none",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "drawer"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 3,
+        "roomId": "r04",
+        "cardTier": "red"
+      },
+      "story": "开启「r04 纪忠·讲义室密档间」红卡密室（3 次耐久，可进安全箱）。"
+    },
+    {
+      "key": "key_clinic_gold",
+      "legacyId": null,
+      "name": "特药隔离库金卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 2200,
+      "pricePerCell": 2200.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "med_case"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 4,
+        "roomId": "r31",
+        "cardTier": "gold"
+      },
+      "story": "开启「r31 校医院·恢复室」金卡密室（4 次耐久）。"
+    },
+    {
+      "key": "key_cleanroom_gold",
+      "legacyId": null,
+      "name": "无尘超净间金卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 2400,
+      "pricePerCell": 2400.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "toolbox"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 4,
+        "roomId": "r53",
+        "cardTier": "gold"
+      },
+      "story": "开启「r53 电工电子·焊接工坊」金卡密室（4 次耐久）。"
+    },
+    {
+      "key": "key_champion_gold",
+      "legacyId": null,
+      "name": "冠军密库金卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 2300,
+      "pricePerCell": 2300.0,
+      "displayMode": "none",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "flight"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 4,
+        "roomId": "r21",
+        "cardTier": "gold"
+      },
+      "story": "开启「r21 体育馆·冠军展厅」金卡密室（4 次耐久）。"
+    },
+    {
+      "key": "key_zhongshan_gold",
+      "legacyId": 261,
+      "name": "钟山暗室金卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 2250,
+      "pricePerCell": 2250.0,
+      "displayMode": "none",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "drawer"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 4,
+        "roomId": "r57",
+        "cardTier": "gold"
+      },
+      "story": "开启「r57 钟山·印谱室」金卡密室（4 次耐久）。"
+    },
+    {
+      "key": "key_coldroom_purple",
+      "legacyId": null,
+      "name": "食堂冷库紫卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 950,
+      "pricePerCell": 950.0,
+      "displayMode": "none",
+      "questGroups": [
+        "food"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 2,
+        "roomId": "r13",
+        "cardTier": "purple"
+      },
+      "story": "开启「r13 橘园·后厨秘库」紫卡密室（2 次耐久，新人友好）。"
+    },
+    {
+      "key": "key_clubvault_purple",
+      "legacyId": null,
+      "name": "百团总库紫卡",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 980,
+      "pricePerCell": 980.0,
+      "displayMode": "none",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "extra": {
+        "maxUses": 2,
+        "roomId": "r48",
+        "cardTier": "purple"
+      },
+      "story": "开启「r48 大活·海报总仓」紫卡密室（2 次耐久）。"
+    },
+    {
+      "key": "pass_campus_card",
+      "legacyId": 32,
+      "name": "校园一卡通",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 0,
+      "pricePerCell": 0.0,
+      "displayMode": "none",
+      "questGroups": [],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "drawer",
+        "express",
+        "loose_std"
+      ],
+      "flags": [
+        "raidOnly",
+        "noSafe",
+        "busPass"
+      ],
+      "extra": {
+        "raidOnly": true,
+        "noSafe": true,
+        "busPass": true
+      },
+      "story": "当局有效，站台刷卡乘校车，限乘一次。"
+    },
+    {
+      "key": "pass_no_run",
+      "legacyId": 70,
+      "name": "免跑操撤离券",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 520,
+      "pricePerCell": 520.0,
+      "displayMode": "none",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "drawer",
+        "flight"
+      ],
+      "flags": [
+        "altExitPass"
+      ],
+      "extra": {
+        "altExitPass": true
+      },
+      "story": "提交即可开启金色条件撤离点。"
+    },
+    {
+      "key": "pass_parcel_code",
+      "legacyId": 76,
+      "name": "东门加急提货码",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 120,
+      "pricePerCell": 120.0,
+      "displayMode": "none",
+      "questGroups": [
+        "parcel"
+      ],
+      "favContacts": [],
+      "pools": [
+        "express",
+        "wardrobe"
+      ],
+      "flags": [],
+      "extra": {
+        "eventTicket": "parcel"
+      },
+      "story": "东门快递站加急提货凭证。"
+    },
+    {
+      "key": "pass_locker13_beacon",
+      "legacyId": null,
+      "name": "十三号柜共鸣信标",
+      "domain": "KEYCARD",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 1800,
+      "pricePerCell": 1800.0,
+      "displayMode": "none",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [],
+      "pools": [],
+      "flags": [
+        "boostLocker13"
+      ],
+      "extra": {
+        "boostLocker13": true
+      },
+      "story": "仅从第九席处兑换：携带出击使本局第十三号柜刷新率提升至 75%。"
+    },
+    {
+      "key": "part_fiber_patch",
+      "legacyId": 231,
+      "name": "单模光纤跳线",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 165,
+      "pricePerCell": 165.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "toolbox"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "湖蓝色接口跳线，机房与工作站常用通信零件。"
+    },
+    {
+      "key": "part_micro_servo",
+      "legacyId": 226,
+      "name": "高精度微型舵机",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        2,
+        1
+      ],
+      "price": 210,
+      "pricePerCell": 105.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "toolbox",
+        "express"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "航模与机器人底盘核心驱动件。"
+    },
+    {
+      "key": "part_usb_hub",
+      "legacyId": 208,
+      "name": "工业七口集线器",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        2,
+        1
+      ],
+      "price": 180,
+      "pricePerCell": 90.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "drawer"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "带独立开关的铝壳集线器。"
+    },
+    {
+      "key": "part_powerbank",
+      "legacyId": 28,
+      "name": "快充大容量移动电源",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        2,
+        1
+      ],
+      "price": 175,
+      "pricePerCell": 87.5,
+      "displayMode": "none",
+      "questGroups": [
+        "dorm"
+      ],
+      "favContacts": [],
+      "pools": [
+        "wardrobe",
+        "express"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "通宵图书馆必备，还剩四格满电。"
+    },
+    {
+      "key": "part_micro_sd",
+      "legacyId": 213,
+      "name": "高速加密存储卡",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 320,
+      "pricePerCell": 320.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "drawer",
+        "wardrobe"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "卡套里藏着实验原始波形数据。"
+    },
+    {
+      "key": "part_walkie",
+      "legacyId": 214,
+      "name": "社团双频对讲机",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 420,
+      "pricePerCell": 210.0,
+      "displayMode": "none",
+      "questGroups": [
+        "club"
+      ],
+      "favContacts": [],
+      "pools": [
+        "flight",
+        "wardrobe"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "迎新频道至今还能听见轻微电流声。"
+    },
+    {
+      "key": "part_solder_station",
+      "legacyId": 229,
+      "name": "便携恒温实验焊台",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 780,
+      "pricePerCell": 195.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "toolbox"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "焊接工坊主力器材，台面还留着一颗锡珠。"
+    },
+    {
+      "key": "part_hdd_encrypted",
+      "legacyId": 44,
+      "name": "防震加密移动硬盘",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 340,
+      "pricePerCell": 340.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "drawer"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "贴着“真的终稿”标签的金属硬盘。"
+    },
+    {
+      "key": "part_action_cam",
+      "legacyId": 215,
+      "name": "广角运动记录仪",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 560,
+      "pricePerCell": 280.0,
+      "displayMode": "none",
+      "questGroups": [
+        "sport"
+      ],
+      "favContacts": [],
+      "pools": [
+        "flight",
+        "wardrobe"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "防抖镜头清晰录下了夜骑回廊。"
+    },
+    {
+      "key": "part_lab_logbook",
+      "legacyId": 201,
+      "name": "加密手写实验日志",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 1280,
+      "pricePerCell": 320.0,
+      "displayMode": "none",
+      "questGroups": [
+        "study",
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "drawer",
+        "server",
+        "instrument"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "第三十七次试验旁画着笑脸，唐栩高价收购。"
+    },
+    {
+      "key": "part_lake_bathymetry",
+      "legacyId": 202,
+      "name": "九龙湖底等深线测绘图",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 1950,
+      "pricePerCell": 487.5,
+      "displayMode": "none",
+      "questGroups": [
+        "archive"
+      ],
+      "favContacts": [],
+      "pools": [
+        "drawer",
+        "flight"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "至善亭周边水纹被铅笔细细描过。"
+    },
+    {
+      "key": "part_fold_tablet",
+      "legacyId": 217,
+      "name": "实验室防摔折叠平板",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        2
+      ],
+      "price": 1820,
+      "pricePerCell": 455.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "strongbox"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "工业三防外壳，锁屏是四个人的排班表。"
+    },
+    {
+      "key": "part_bridge_truss",
+      "legacyId": 233,
+      "name": "桥梁荷载测试桁架",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        3,
+        2
+      ],
+      "price": 1720,
+      "pricePerCell": 286.7,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "toolbox",
+        "instrument"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "土木系精密模型件，桁架下悬着配重块。"
+    },
+    {
+      "key": "part_full_gpa",
+      "legacyId": 22,
+      "name": "烫金满绩成绩单原件",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1100,
+      "pricePerCell": 550.0,
+      "displayMode": "none",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [],
+      "pools": [
+        "drawer",
+        "strongbox"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "四个学期终于等到这一张，可交委托亦可直接变现。"
+    },
+    {
+      "key": "part_unposted_letter",
+      "legacyId": 82,
+      "name": "未寄出的火漆挂号信",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        2,
+        1
+      ],
+      "price": 860,
+      "pricePerCell": 430.0,
+      "displayMode": "none",
+      "questGroups": [
+        "parcel"
+      ],
+      "favContacts": [],
+      "pools": [
+        "express",
+        "drawer"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "抬头写了三次，落款依然空白。"
+    },
+    {
+      "key": "part_catia_dongle",
+      "legacyId": 287,
+      "name": "CATIA 工程加密狗",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        2
+      ],
+      "price": 2650,
+      "pricePerCell": 1325.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "instrument"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "最近打开的装配体叫“校车_能转弯了_终版7”。"
+    },
+    {
+      "key": "part_fem_module",
+      "legacyId": 288,
+      "name": "有限元仿真计算模块",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 1080,
+      "pricePerCell": 540.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "应力云图最红处，是宿舍上铺挂书包的栏杆。"
+    },
+    {
+      "key": "part_eda_module",
+      "legacyId": 289,
+      "name": "高速电路仿真密钥",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        2
+      ],
+      "price": 920,
+      "pricePerCell": 460.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "仿真全绿通过，实物还在等东门快递。"
+    },
+    {
+      "key": "part_exam_60",
+      "legacyId": 295,
+      "name": "恰好六十分的批注答卷",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        2
+      ],
+      "price": 4800,
+      "pricePerCell": 2400.0,
+      "displayMode": "none",
+      "questGroups": [
+        "study"
+      ],
+      "favContacts": [],
+      "pools": [
+        "drawer",
+        "strongbox"
+      ],
+      "flags": [],
+      "extra": {},
+      "story": "卷尾那一分旁批着“九曲桥画得好”。"
+    },
+    {
+      "key": "part_sealed_crate",
+      "legacyId": 317,
+      "name": "封存科研运输箱（3×3）",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        3,
+        3
+      ],
+      "price": 0,
+      "pricePerCell": 0.0,
+      "displayMode": "none",
+      "questGroups": [],
+      "favContacts": [],
+      "pools": [],
+      "flags": [
+        "noSafe",
+        "sealedBox",
+        "raidOnly"
+      ],
+      "extra": {
+        "noSafe": true,
+        "sealedBox": true,
+        "raidOnly": true
+      },
+      "story": "潜行右键整箱背走，背负时每 15 秒发出轻脉冲，撤离后自动拆封。"
+    },
+    {
+      "key": "api_trial",
+      "legacyId": 280,
+      "name": "大模型 API 试用额度卡",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 1,
+      "tierName": "精选",
+      "color": "#70e5a1",
+      "size": [
+        1,
+        1
+      ],
+      "price": 95,
+      "pricePerCell": 95.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server"
+      ],
+      "flags": [
+        "apiToken",
+        "noSafe"
+      ],
+      "extra": {
+        "apiToken": true,
+        "noSafe": true
+      },
+      "story": "1 万至 900 万 Token，局外投入算力工作站。"
+    },
+    {
+      "key": "api_standard",
+      "legacyId": 281,
+      "name": "大模型 API 标准额度卡",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 2,
+      "tierName": "稀有",
+      "color": "#54bcff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 260,
+      "pricePerCell": 260.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server"
+      ],
+      "flags": [
+        "apiToken",
+        "noSafe"
+      ],
+      "extra": {
+        "apiToken": true,
+        "noSafe": true
+      },
+      "story": "900 万至 2,000 万 Token，局外投入算力工作站。"
+    },
+    {
+      "key": "api_research",
+      "legacyId": 282,
+      "name": "大模型 API 科研额度卡",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 3,
+      "tierName": "珍藏",
+      "color": "#d4a1ff",
+      "size": [
+        1,
+        1
+      ],
+      "price": 680,
+      "pricePerCell": 680.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server"
+      ],
+      "flags": [
+        "apiToken",
+        "noSafe"
+      ],
+      "extra": {
+        "apiToken": true,
+        "noSafe": true
+      },
+      "story": "2,000 万至 4,500 万 Token，局外投入算力工作站。"
+    },
+    {
+      "key": "api_cluster",
+      "legacyId": 283,
+      "name": "大模型 API 集群额度卡",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        1,
+        1
+      ],
+      "price": 1650,
+      "pricePerCell": 1650.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "strongbox"
+      ],
+      "flags": [
+        "apiToken",
+        "noSafe"
+      ],
+      "extra": {
+        "apiToken": true,
+        "noSafe": true
+      },
+      "story": "4,500 万至 1 亿 Token，机房风扇全速运转的证明。"
+    },
+    {
+      "key": "part_campus_gpu",
+      "legacyId": 290,
+      "name": "校园算力 GPU 加速卡",
+      "domain": "TRADE_PART",
+      "series": "",
+      "setId": "",
+      "tier": 4,
+      "tierName": "传说",
+      "color": "#ffc85d",
+      "size": [
+        2,
+        2
+      ],
+      "price": 3800,
+      "pricePerCell": 950.0,
+      "displayMode": "none",
+      "questGroups": [
+        "tech"
+      ],
+      "favContacts": [],
+      "pools": [
+        "server",
+        "instrument",
+        "strongbox"
+      ],
+      "flags": [
+        "workstationGpu"
+      ],
+      "extra": {
+        "workstationGpu": true
+      },
+      "story": "永久安装至工作站加速解题（最多 3 张），多余可高价变现或赠唐栩。"
+    }
+  ],
+  "legacyMigration": [
+    {
+      "legacyId": 0,
+      "legacyName": "早八饭团",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_riceball"
+    },
+    {
+      "legacyId": 1,
+      "legacyName": "饭搭子的筷子",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 2,
+      "legacyName": "热豆浆",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_soymilk"
+    },
+    {
+      "legacyId": 3,
+      "legacyName": "紫米面包",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_riceball"
+    },
+    {
+      "legacyId": 4,
+      "legacyName": "梅园夜宵券",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 70
+    },
+    {
+      "legacyId": 5,
+      "legacyName": "自选称菜签",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 53
+    },
+    {
+      "legacyId": 6,
+      "legacyName": "桃园鸡蛋饼",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 7,
+      "legacyName": "橘园饭票",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c005_canteen_clip"
+    },
+    {
+      "legacyId": 8,
+      "legacyName": "限定奶茶杯",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c007_sakura_tumbler"
+    },
+    {
+      "legacyId": 9,
+      "legacyName": "隐藏菜单",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 360
+    },
+    {
+      "legacyId": 10,
+      "legacyName": "最后一份糖醋排骨",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_bento_box"
+    },
+    {
+      "legacyId": 11,
+      "legacyName": "主厨的搪瓷碗",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c018_chef_bowl"
+    },
+    {
+      "legacyId": 12,
+      "legacyName": "打印纸",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 31
+    },
+    {
+      "legacyId": 13,
+      "legacyName": "实验报告",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 48
+    },
+    {
+      "legacyId": 14,
+      "legacyName": "透明文件袋",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 32
+    },
+    {
+      "legacyId": 15,
+      "legacyName": "黑色签字笔",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 16,
+      "legacyName": "空白答题卡",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 115
+    },
+    {
+      "legacyId": 17,
+      "legacyName": "课程表",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 53
+    },
+    {
+      "legacyId": 18,
+      "legacyName": "占座笔记",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 125
+    },
+    {
+      "legacyId": 19,
+      "legacyName": "便签本",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 59
+    },
+    {
+      "legacyId": 20,
+      "legacyName": "彩印装订券",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 210
+    },
+    {
+      "legacyId": 21,
+      "legacyName": "期末复习提纲",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 342
+    },
+    {
+      "legacyId": 22,
+      "legacyName": "满绩成绩单",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_full_gpa"
+    },
+    {
+      "legacyId": 23,
+      "legacyName": "盖章的免修单",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 660
+    },
+    {
+      "legacyId": 24,
+      "legacyName": "便携纸巾",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 25,
+      "legacyName": "帆布袋",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 37
+    },
+    {
+      "legacyId": 26,
+      "legacyName": "雨伞套",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 48
+    },
+    {
+      "legacyId": 27,
+      "legacyName": "骑行手套",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c118_mini_bike"
+    },
+    {
+      "legacyId": 28,
+      "legacyName": "充电宝",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_powerbank"
+    },
+    {
+      "legacyId": 29,
+      "legacyName": "单车月卡",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 95
+    },
+    {
+      "legacyId": 30,
+      "legacyName": "洗衣液",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 106
+    },
+    {
+      "legacyId": 31,
+      "legacyName": "校车时刻表",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 56
+    },
+    {
+      "legacyId": 32,
+      "legacyName": "一卡通",
+      "action": "CONVERT_KEYCARD",
+      "targetKey": "pass_campus_card"
+    },
+    {
+      "legacyId": 33,
+      "legacyName": "失物招领钥匙",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 234
+    },
+    {
+      "legacyId": 34,
+      "legacyName": "校园猫相册",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c020_cat_album"
+    },
+    {
+      "legacyId": 35,
+      "legacyName": "校友返校手环",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c013_alumni_band"
+    },
+    {
+      "legacyId": 36,
+      "legacyName": "打孔纸带",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 38
+    },
+    {
+      "legacyId": 37,
+      "legacyName": "草图纸",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 54
+    },
+    {
+      "legacyId": 38,
+      "legacyName": "机房鼠标",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 39,
+      "legacyName": "网线收纳圈",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 40,
+      "legacyName": "数据线",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 78
+    },
+    {
+      "legacyId": 41,
+      "legacyName": "电子元件盒",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 124
+    },
+    {
+      "legacyId": 42,
+      "legacyName": "课程设计样板",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 150
+    },
+    {
+      "legacyId": 43,
+      "legacyName": "USB风扇",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 175
+    },
+    {
+      "legacyId": 44,
+      "legacyName": "移动硬盘",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_hdd_encrypted"
+    },
+    {
+      "legacyId": 45,
+      "legacyName": "三维打印样件",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c057_3d_auditorium"
+    },
+    {
+      "legacyId": 46,
+      "legacyName": "建筑模型",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c094_lwz_diorama"
+    },
+    {
+      "legacyId": 47,
+      "legacyName": "竞赛金奖样机",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c066_carbon_chassis"
+    },
+    {
+      "legacyId": 48,
+      "legacyName": "演出传单",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 49,
+      "legacyName": "社团贴纸",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c023_guitar_picks"
+    },
+    {
+      "legacyId": 50,
+      "legacyName": "入场手环",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 51,
+      "legacyName": "胶片底片",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 52,
+      "legacyName": "社团礼包",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 211
+    },
+    {
+      "legacyId": 53,
+      "legacyName": "演出工作证",
+      "action": "CONVERT_KEYCARD",
+      "targetKey": "key_jtb_vip_red"
+    },
+    {
+      "legacyId": 54,
+      "legacyName": "手绘扇",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c012_bridge_fan"
+    },
+    {
+      "legacyId": 55,
+      "legacyName": "舞台荧光棒",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 157
+    },
+    {
+      "legacyId": 56,
+      "legacyName": "十佳歌手徽章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c028_singer_pin"
+    },
+    {
+      "legacyId": 57,
+      "legacyName": "返场邀请函",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 270
+    },
+    {
+      "legacyId": 58,
+      "legacyName": "毕业歌会门票",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c032_concert_ticket"
+    },
+    {
+      "legacyId": 59,
+      "legacyName": "百团珍藏册",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c039_club_photobook"
+    },
+    {
+      "legacyId": 60,
+      "legacyName": "白毛巾",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 61,
+      "legacyName": "号码布",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 62,
+      "legacyName": "跳绳",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 58
+    },
+    {
+      "legacyId": 63,
+      "legacyName": "羽毛球",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 64,
+      "legacyName": "运动发带",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 61
+    },
+    {
+      "legacyId": 65,
+      "legacyName": "运动饮料",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_sport_drink"
+    },
+    {
+      "legacyId": 66,
+      "legacyName": "泳镜",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 104
+    },
+    {
+      "legacyId": 67,
+      "legacyName": "计时表",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 109
+    },
+    {
+      "legacyId": 68,
+      "legacyName": "定向地图",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 570
+    },
+    {
+      "legacyId": 69,
+      "legacyName": "夜跑荧光环",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c027_nightrun_set"
+    },
+    {
+      "legacyId": 70,
+      "legacyName": "免跑操券",
+      "action": "CONVERT_KEYCARD",
+      "targetKey": "pass_no_run"
+    },
+    {
+      "legacyId": 71,
+      "legacyName": "冠军奖杯",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c045_champion_trophy"
+    },
+    {
+      "legacyId": 72,
+      "legacyName": "快递纸袋",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 73,
+      "legacyName": "气泡纸",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 40
+    },
+    {
+      "legacyId": 74,
+      "legacyName": "包装胶带",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 75,
+      "legacyName": "旧纸箱",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 55
+    },
+    {
+      "legacyId": 76,
+      "legacyName": "快递取件码",
+      "action": "CONVERT_KEYCARD",
+      "targetKey": "pass_parcel_code"
+    },
+    {
+      "legacyId": 77,
+      "legacyName": "神秘包裹",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 216
+    },
+    {
+      "legacyId": 78,
+      "legacyName": "手写明信片",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 74
+    },
+    {
+      "legacyId": 79,
+      "legacyName": "来自家乡的零食",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 80,
+      "legacyName": "限定盲盒",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c015_wax_seal_box"
+    },
+    {
+      "legacyId": 81,
+      "legacyName": "丢失的相机",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c035_tlr_camera"
+    },
+    {
+      "legacyId": 82,
+      "legacyName": "未寄出的信",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_unposted_letter"
+    },
+    {
+      "legacyId": 83,
+      "legacyName": "校庆纪念邮票",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c075_envelope_1988"
+    },
+    {
+      "legacyId": 84,
+      "legacyName": "借书条",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 85,
+      "legacyName": "校报剪页",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 37
+    },
+    {
+      "legacyId": 86,
+      "legacyName": "旧书签",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 87,
+      "legacyName": "牛皮纸封套",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 35
+    },
+    {
+      "legacyId": 88,
+      "legacyName": "校园地图",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c080_campus_map_v1"
+    },
+    {
+      "legacyId": 89,
+      "legacyName": "旧照片",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c081_bridge_silver"
+    },
+    {
+      "legacyId": 90,
+      "legacyName": "图书捐赠证",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 106
+    },
+    {
+      "legacyId": 91,
+      "legacyName": "自习室预约单",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 66
+    },
+    {
+      "legacyId": 92,
+      "legacyName": "闭架书库钥匙",
+      "action": "CONVERT_KEYCARD",
+      "targetKey": "key_closed_stack_red"
+    },
+    {
+      "legacyId": 93,
+      "legacyName": "旧版学生手册",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 384
+    },
+    {
+      "legacyId": 94,
+      "legacyName": "绝版藏书",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c084_rare_book"
+    },
+    {
+      "legacyId": 95,
+      "legacyName": "钤印手稿",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c084_rare_book"
+    },
+    {
+      "legacyId": 96,
+      "legacyName": "三江筹学笺",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c071_card_sanjiang"
+    },
+    {
+      "legacyId": 97,
+      "legacyName": "两江藏书票",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c072_card_liangjiang"
+    },
+    {
+      "legacyId": 98,
+      "legacyName": "南高校刊",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c073_card_nangao"
+    },
+    {
+      "legacyId": 99,
+      "legacyName": "秉文纪念章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c085_bingwen_medallion"
+    },
+    {
+      "legacyId": 100,
+      "legacyName": "孟芳书签",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c076_mengfang_mark"
+    },
+    {
+      "legacyId": 101,
+      "legacyName": "中央大学校牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c093_ncu_plaque"
+    },
+    {
+      "legacyId": 102,
+      "legacyName": "吴健雄光谱卡",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c089_wu_spectrum"
+    },
+    {
+      "legacyId": 103,
+      "legacyName": "杨廷宝图纸筒",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c088_yang_scroll"
+    },
+    {
+      "legacyId": 104,
+      "legacyName": "南工图书证",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c074_card_nangong"
+    },
+    {
+      "legacyId": 105,
+      "legacyName": "复名纪念封",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c075_envelope_1988"
+    },
+    {
+      "legacyId": 106,
+      "legacyName": "九龙湖总图",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c080_campus_map_v1"
+    },
+    {
+      "legacyId": 107,
+      "legacyName": "第一桩拓片",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c085_bingwen_medallion"
+    },
+    {
+      "legacyId": 108,
+      "legacyName": "搬迁行李签",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c077_tag_2006"
+    },
+    {
+      "legacyId": 109,
+      "legacyName": "李文正馆藏章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c090_lwz_seal"
+    },
+    {
+      "legacyId": 110,
+      "legacyName": "纪忠校报",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c084_rare_book"
+    },
+    {
+      "legacyId": 111,
+      "legacyName": "焦廷标首演票根",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c078_jtb_stub"
+    },
+    {
+      "legacyId": 112,
+      "legacyName": "九曲留影",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c081_bridge_silver"
+    },
+    {
+      "legacyId": 113,
+      "legacyName": "六朝松纪念章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c079_pine_amber"
+    },
+    {
+      "legacyId": 114,
+      "legacyName": "周年纪念卡",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c075_envelope_1988"
+    },
+    {
+      "legacyId": 115,
+      "legacyName": "止于至善金印",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c091_zhishan_seal"
+    },
+    {
+      "legacyId": 116,
+      "legacyName": "九龙湖之心",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c116_lake_heart"
+    },
+    {
+      "legacyId": 117,
+      "legacyName": "绝版录取通知书",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c091_zhishan_seal"
+    },
+    {
+      "legacyId": 118,
+      "legacyName": "初弦星图",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c108_star_orrery"
+    },
+    {
+      "legacyId": 119,
+      "legacyName": "毕业星象仪",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c108_star_orrery"
+    },
+    {
+      "legacyId": 120,
+      "legacyName": "第12909封信",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c111_letter_12909"
+    },
+    {
+      "legacyId": 121,
+      "legacyName": "返潮样片",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c107_tide_glass"
+    },
+    {
+      "legacyId": 122,
+      "legacyName": "九曲水纹玻璃",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c107_tide_glass"
+    },
+    {
+      "legacyId": 123,
+      "legacyName": "潮声放映机",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c114_tide_projector"
+    },
+    {
+      "legacyId": 124,
+      "legacyName": "校医室敷贴",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_patch"
+    },
+    {
+      "legacyId": 125,
+      "legacyName": "白纱布卷",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_bandage"
+    },
+    {
+      "legacyId": 126,
+      "legacyName": "随身冰袋",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_ice_pack"
+    },
+    {
+      "legacyId": 127,
+      "legacyName": "运动胶布",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_patch"
+    },
+    {
+      "legacyId": 128,
+      "legacyName": "校队护腕",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_bandage"
+    },
+    {
+      "legacyId": 129,
+      "legacyName": "护踝绷带",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_bandage"
+    },
+    {
+      "legacyId": 130,
+      "legacyName": "值班室护理包",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_bandage"
+    },
+    {
+      "legacyId": 131,
+      "legacyName": "冰感毛巾",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_ice_pack"
+    },
+    {
+      "legacyId": 132,
+      "legacyName": "蓝标敷料",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_field_kit"
+    },
+    {
+      "legacyId": 133,
+      "legacyName": "应急保温毯",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_field_kit"
+    },
+    {
+      "legacyId": 134,
+      "legacyName": "随行急救盒",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_field_kit"
+    },
+    {
+      "legacyId": 135,
+      "legacyName": "校运会补给瓶",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_adrenaline"
+    },
+    {
+      "legacyId": 136,
+      "legacyName": "水纹修复贴",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_eyedrops"
+    },
+    {
+      "legacyId": 137,
+      "legacyName": "夜跑救护腰包",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_field_kit"
+    },
+    {
+      "legacyId": 138,
+      "legacyName": "校医巡诊箱",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "med_adrenaline"
+    },
+    {
+      "legacyId": 139,
+      "legacyName": "晨光护理仪",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c060_med_monitor"
+    },
+    {
+      "legacyId": 140,
+      "legacyName": "迟到一分钟",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c096_late_clock"
+    },
+    {
+      "legacyId": 141,
+      "legacyName": "倒写粉笔",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c100_yesterday_chalk"
+    },
+    {
+      "legacyId": 142,
+      "legacyName": "不干的车票",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c097_two_moons_clip"
+    },
+    {
+      "legacyId": 143,
+      "legacyName": "折返门牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c098_return_compass"
+    },
+    {
+      "legacyId": 144,
+      "legacyName": "逆雨试管",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c099_reverse_rain"
+    },
+    {
+      "legacyId": 145,
+      "legacyName": "无风风铃",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c101_windless_chime"
+    },
+    {
+      "legacyId": 146,
+      "legacyName": "无主脚印",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c103_ownerless_print"
+    },
+    {
+      "legacyId": 147,
+      "legacyName": "多一阶楼梯",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c105_extra_stair"
+    },
+    {
+      "legacyId": 148,
+      "legacyName": "回声磁带",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c104_echo_cassette"
+    },
+    {
+      "legacyId": 149,
+      "legacyName": "背光底片",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c102_backlight_mirror"
+    },
+    {
+      "legacyId": 150,
+      "legacyName": "第九站站牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c109_stop_nine"
+    },
+    {
+      "legacyId": 151,
+      "legacyName": "空教室钥匙",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c106_floating_key"
+    },
+    {
+      "legacyId": 152,
+      "legacyName": "水面星盘",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c108_star_orrery"
+    },
+    {
+      "legacyId": 153,
+      "legacyName": "周八课程簿",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c110_week8_book"
+    },
+    {
+      "legacyId": 154,
+      "legacyName": "暮色回环",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c115_dusk_loop"
+    },
+    {
+      "legacyId": 155,
+      "legacyName": "第零声钟",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c117_zero_bell"
+    },
+    {
+      "legacyId": 156,
+      "legacyName": "梅园锅贴",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_riceball"
+    },
+    {
+      "legacyId": 157,
+      "legacyName": "桃园豆花",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_soymilk"
+    },
+    {
+      "legacyId": 158,
+      "legacyName": "橘园橙子",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_soymilk"
+    },
+    {
+      "legacyId": 159,
+      "legacyName": "兰园小麻花",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_riceball"
+    },
+    {
+      "legacyId": 160,
+      "legacyName": "早读牛奶",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_soymilk"
+    },
+    {
+      "legacyId": 161,
+      "legacyName": "鸡鸣汤包",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 162,
+      "legacyName": "桂花糖芋苗",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 163,
+      "legacyName": "乌梅冰饮",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_sport_drink"
+    },
+    {
+      "legacyId": 164,
+      "legacyName": "夜市烤年糕",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 165,
+      "legacyName": "赤豆元宵",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 166,
+      "legacyName": "六点半热咖啡",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_hot_coffee"
+    },
+    {
+      "legacyId": 167,
+      "legacyName": "湖畔野餐篮",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_bento_box"
+    },
+    {
+      "legacyId": 168,
+      "legacyName": "手作咸鸭蛋",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_egg_pancake"
+    },
+    {
+      "legacyId": 169,
+      "legacyName": "毕业季蛋糕",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_bento_box"
+    },
+    {
+      "legacyId": 170,
+      "legacyName": "深夜馄饨",
+      "action": "CONVERT_SUPPLY",
+      "targetKey": "food_bento_box"
+    },
+    {
+      "legacyId": 171,
+      "legacyName": "四园点心匣",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c022_garden_musicbox"
+    },
+    {
+      "legacyId": 172,
+      "legacyName": "晾衣夹",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 173,
+      "legacyName": "宿舍门挡",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 40
+    },
+    {
+      "legacyId": 174,
+      "legacyName": "折叠衣架",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 73
+    },
+    {
+      "legacyId": 175,
+      "legacyName": "肥皂盒",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 46
+    },
+    {
+      "legacyId": 176,
+      "legacyName": "宿舍拖鞋",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 64
+    },
+    {
+      "legacyId": 177,
+      "legacyName": "热水壶",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 204
+    },
+    {
+      "legacyId": 178,
+      "legacyName": "床头小灯",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 112
+    },
+    {
+      "legacyId": 179,
+      "legacyName": "寝室钥匙串",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 114
+    },
+    {
+      "legacyId": 180,
+      "legacyName": "手摇小风扇",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 178
+    },
+    {
+      "legacyId": 181,
+      "legacyName": "洗衣篮",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 317
+    },
+    {
+      "legacyId": 182,
+      "legacyName": "晴雨两用伞",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 594
+    },
+    {
+      "legacyId": 183,
+      "legacyName": "手缝零钱包",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 222
+    },
+    {
+      "legacyId": 184,
+      "legacyName": "开学收纳箱",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 1170
+    },
+    {
+      "legacyId": 185,
+      "legacyName": "四人寝台历",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 1050
+    },
+    {
+      "legacyId": 186,
+      "legacyName": "深夜阅读灯",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c017_brass_clock"
+    },
+    {
+      "legacyId": 187,
+      "legacyName": "毕业行李箱",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c022_garden_musicbox"
+    },
+    {
+      "legacyId": 188,
+      "legacyName": "借用登记簿",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 56
+    },
+    {
+      "legacyId": 189,
+      "legacyName": "错题纸条",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 35
+    },
+    {
+      "legacyId": 190,
+      "legacyName": "空白信封",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 191,
+      "legacyName": "社团点名册",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 58
+    },
+    {
+      "legacyId": 192,
+      "legacyName": "食堂排班表",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 35
+    },
+    {
+      "legacyId": 193,
+      "legacyName": "图书盘点单",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 202
+    },
+    {
+      "legacyId": 194,
+      "legacyName": "校刊清样",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 112
+    },
+    {
+      "legacyId": 195,
+      "legacyName": "实验室交接表",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 103
+    },
+    {
+      "legacyId": 196,
+      "legacyName": "夜校旁听证",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 104
+    },
+    {
+      "legacyId": 197,
+      "legacyName": "院赛评分册",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 194
+    },
+    {
+      "legacyId": 198,
+      "legacyName": "旧校区测绘图",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 972
+    },
+    {
+      "legacyId": 199,
+      "legacyName": "加急挂号信",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 324
+    },
+    {
+      "legacyId": 200,
+      "legacyName": "毕业答辩提纲",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 474
+    },
+    {
+      "legacyId": 201,
+      "legacyName": "手写实验日志",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_lab_logbook"
+    },
+    {
+      "legacyId": 202,
+      "legacyName": "湖底等深线图",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_lake_bathymetry"
+    },
+    {
+      "legacyId": 203,
+      "legacyName": "馆藏修复底稿",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c087_clock_escapement"
+    },
+    {
+      "legacyId": 204,
+      "legacyName": "转接头",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 34
+    },
+    {
+      "legacyId": 205,
+      "legacyName": "有线耳塞",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 37
+    },
+    {
+      "legacyId": 206,
+      "legacyName": "读卡器",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 207,
+      "legacyName": "废旧键帽",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c046_switch_tester"
+    },
+    {
+      "legacyId": 208,
+      "legacyName": "七口集线器",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_usb_hub"
+    },
+    {
+      "legacyId": 209,
+      "legacyName": "随身录音笔",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c052_walkman"
+    },
+    {
+      "legacyId": 210,
+      "legacyName": "夹式麦克风",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 95
+    },
+    {
+      "legacyId": 211,
+      "legacyName": "显示转接线",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 112
+    },
+    {
+      "legacyId": 212,
+      "legacyName": "便携路由器",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 152
+    },
+    {
+      "legacyId": 213,
+      "legacyName": "微型存储卡",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_micro_sd"
+    },
+    {
+      "legacyId": 214,
+      "legacyName": "社团对讲机",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_walkie"
+    },
+    {
+      "legacyId": 215,
+      "legacyName": "运动相机",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_action_cam"
+    },
+    {
+      "legacyId": 216,
+      "legacyName": "光学测距仪",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c061_laser_prism"
+    },
+    {
+      "legacyId": 217,
+      "legacyName": "折叠平板",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_fold_tablet"
+    },
+    {
+      "legacyId": 218,
+      "legacyName": "天文冷冻相机",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c065_astro_camera"
+    },
+    {
+      "legacyId": 219,
+      "legacyName": "首届影像母盘",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c069_hpc_gpu_core"
+    },
+    {
+      "legacyId": 220,
+      "legacyName": "尼龙扎带",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 221,
+      "legacyName": "电工绝缘带",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 222,
+      "legacyName": "小号螺母盒",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 37
+    },
+    {
+      "legacyId": 223,
+      "legacyName": "细铜线轴",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 38
+    },
+    {
+      "legacyId": 224,
+      "legacyName": "透明亚克力板",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 65
+    },
+    {
+      "legacyId": 225,
+      "legacyName": "模型切割垫",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 193
+    },
+    {
+      "legacyId": 226,
+      "legacyName": "微型舵机",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_micro_servo"
+    },
+    {
+      "legacyId": 227,
+      "legacyName": "铝型材样段",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 149
+    },
+    {
+      "legacyId": 228,
+      "legacyName": "游标卡尺",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c056_steel_caliper"
+    },
+    {
+      "legacyId": 229,
+      "legacyName": "实验焊台",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_solder_station"
+    },
+    {
+      "legacyId": 230,
+      "legacyName": "无人车底盘",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c066_carbon_chassis"
+    },
+    {
+      "legacyId": 231,
+      "legacyName": "光纤跳线",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_fiber_patch"
+    },
+    {
+      "legacyId": 232,
+      "legacyName": "微型示波器",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c064_oscilloscope"
+    },
+    {
+      "legacyId": 233,
+      "legacyName": "桥梁荷载模型",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_bridge_truss"
+    },
+    {
+      "legacyId": 234,
+      "legacyName": "芯片封装样品",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c067_chip_sample"
+    },
+    {
+      "legacyId": 235,
+      "legacyName": "竞赛原型核心",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c070_quantum_interferometer"
+    },
+    {
+      "legacyId": 236,
+      "legacyName": "球拍手胶",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 237,
+      "legacyName": "比赛口哨",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 36
+    },
+    {
+      "legacyId": 238,
+      "legacyName": "油画刮刀",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 52
+    },
+    {
+      "legacyId": 239,
+      "legacyName": "谱架夹子",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 31
+    },
+    {
+      "legacyId": 240,
+      "legacyName": "队长袖标",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c030_sprint_medal"
+    },
+    {
+      "legacyId": 241,
+      "legacyName": "训练标志碟",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 107
+    },
+    {
+      "legacyId": 242,
+      "legacyName": "球馆护膝",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 176
+    },
+    {
+      "legacyId": 243,
+      "legacyName": "社团画盘",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 106
+    },
+    {
+      "legacyId": 244,
+      "legacyName": "社团节拍器",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c033_metronome"
+    },
+    {
+      "legacyId": 245,
+      "legacyName": "羽毛球拍",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 834
+    },
+    {
+      "legacyId": 246,
+      "legacyName": "演出领结",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 198
+    },
+    {
+      "legacyId": 247,
+      "legacyName": "游泳接力牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c031_swim_weight"
+    },
+    {
+      "legacyId": 248,
+      "legacyName": "铜管吹嘴",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c036_trumpet_mouthpiece"
+    },
+    {
+      "legacyId": 249,
+      "legacyName": "校队签名球",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c037_signed_ball"
+    },
+    {
+      "legacyId": 250,
+      "legacyName": "十佳金话筒",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c042_gold_mic"
+    },
+    {
+      "legacyId": 251,
+      "legacyName": "湖畔现场黑胶",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c044_gramophone"
+    },
+    {
+      "legacyId": 252,
+      "legacyName": "过塑排队号",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 35
+    },
+    {
+      "legacyId": 253,
+      "legacyName": "打印机余量券",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 30
+    },
+    {
+      "legacyId": 254,
+      "legacyName": "洗衣房预约条",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 35
+    },
+    {
+      "legacyId": 255,
+      "legacyName": "图书柜钥匙",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 96
+    },
+    {
+      "legacyId": 256,
+      "legacyName": "夜市试吃券",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 91
+    },
+    {
+      "legacyId": 257,
+      "legacyName": "校车换乘存根",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 109
+    },
+    {
+      "legacyId": 258,
+      "legacyName": "器材室借用卡",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 84
+    },
+    {
+      "legacyId": 259,
+      "legacyName": "游泳馆纪念票",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 282
+    },
+    {
+      "legacyId": 260,
+      "legacyName": "剧场联排证",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c029_clapperboard"
+    },
+    {
+      "legacyId": 261,
+      "legacyName": "古籍室铜钥匙",
+      "action": "CONVERT_KEYCARD",
+      "targetKey": "key_zhongshan_gold"
+    },
+    {
+      "legacyId": 262,
+      "legacyName": "末场留座签",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 528
+    },
+    {
+      "legacyId": 263,
+      "legacyName": "校友会请柬",
+      "action": "COMPENSATE_CASH",
+      "compensateCash": 1416
+    },
+    {
+      "legacyId": 264,
+      "legacyName": "周年首日联票",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c078_jtb_stub"
+    },
+    {
+      "legacyId": 265,
+      "legacyName": "封存展柜钥匙",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c091_zhishan_seal"
+    },
+    {
+      "legacyId": 266,
+      "legacyName": "新生报到贴",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c006_gate_keychain"
+    },
+    {
+      "legacyId": 267,
+      "legacyName": "校园猫拍立得",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c008_cat_library"
+    },
+    {
+      "legacyId": 268,
+      "legacyName": "宿舍门号牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c014_dorm_plate"
+    },
+    {
+      "legacyId": 269,
+      "legacyName": "九曲桥书立",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c021_garden_bookends"
+    },
+    {
+      "legacyId": 270,
+      "legacyName": "至善亭剪影",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c079_pine_amber"
+    },
+    {
+      "legacyId": 271,
+      "legacyName": "院系珐琅章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c001_plum_badge"
+    },
+    {
+      "legacyId": 272,
+      "legacyName": "四季湖景片",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c019_slide_box"
+    },
+    {
+      "legacyId": 273,
+      "legacyName": "老钟楼摆件",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c083_belltower_statue"
+    },
+    {
+      "legacyId": 274,
+      "legacyName": "手工梧桐叶",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c079_pine_amber"
+    },
+    {
+      "legacyId": 275,
+      "legacyName": "毕业季水晶球",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c016_snow_globe"
+    },
+    {
+      "legacyId": 276,
+      "legacyName": "图书馆微缩景",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c094_lwz_diorama"
+    },
+    {
+      "legacyId": 277,
+      "legacyName": "铜铸九曲桥",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c125_bronze_bridge"
+    },
+    {
+      "legacyId": 278,
+      "legacyName": "四园纪念章套装",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c015_wax_seal_box"
+    },
+    {
+      "legacyId": 279,
+      "legacyName": "九龙湖蓝金怀表",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c095_bluegold_watch"
+    },
+    {
+      "legacyId": 280,
+      "legacyName": "大模型 API 试用额度",
+      "action": "CONVERT_TRADE",
+      "targetKey": "api_trial"
+    },
+    {
+      "legacyId": 281,
+      "legacyName": "大模型 API 标准额度",
+      "action": "CONVERT_TRADE",
+      "targetKey": "api_standard"
+    },
+    {
+      "legacyId": 282,
+      "legacyName": "大模型 API 科研额度",
+      "action": "CONVERT_TRADE",
+      "targetKey": "api_research"
+    },
+    {
+      "legacyId": 283,
+      "legacyName": "大模型 API 集群额度",
+      "action": "CONVERT_TRADE",
+      "targetKey": "api_cluster"
+    },
+    {
+      "legacyId": 284,
+      "legacyName": "Steam《梅园末班车》",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c049_steam_bus"
+    },
+    {
+      "legacyId": 285,
+      "legacyName": "Steam《九曲观星台》",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c055_steam_star"
+    },
+    {
+      "legacyId": 286,
+      "legacyName": "Steam《百团夜航》",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c062_steam_clubs"
+    },
+    {
+      "legacyId": 287,
+      "legacyName": "CATIA 工程程序",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_catia_dongle"
+    },
+    {
+      "legacyId": 288,
+      "legacyName": "有限元分析程序",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_fem_module"
+    },
+    {
+      "legacyId": 289,
+      "legacyName": "电路仿真程序",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_eda_module"
+    },
+    {
+      "legacyId": 290,
+      "legacyName": "校园 GPU 加速卡",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_campus_gpu"
+    },
+    {
+      "legacyId": 291,
+      "legacyName": "千禧年纪念藏品·七星奖章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c126_seven_star_medal"
+    },
+    {
+      "legacyId": 292,
+      "legacyName": "纪忠楼监考袖章",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c050_proctor_armband"
+    },
+    {
+      "legacyId": 293,
+      "legacyName": "停课通知底联",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c082_suspend_notice"
+    },
+    {
+      "legacyId": 294,
+      "legacyName": "校车首班调度表",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c119_mini_bus"
+    },
+    {
+      "legacyId": 295,
+      "legacyName": "恰好六十分的答卷",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_exam_60"
+    },
+    {
+      "legacyId": 296,
+      "legacyName": "校印保管牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c085_bingwen_medallion"
+    },
+    {
+      "legacyId": 297,
+      "legacyName": "九龙湖通宵钥匙",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c106_floating_key"
+    },
+    {
+      "legacyId": 298,
+      "legacyName": "校庆典礼指挥棒",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c041_conductor_baton"
+    },
+    {
+      "legacyId": 299,
+      "legacyName": "图书馆奠基银铲",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c092_silver_spade"
+    },
+    {
+      "legacyId": 300,
+      "legacyName": "推免复试便签",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c034_grad_note_card"
+    },
+    {
+      "legacyId": 301,
+      "legacyName": "四号床限定手柄",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c038_bed4_gamepad"
+    },
+    {
+      "legacyId": 302,
+      "legacyName": "百团交接旗",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c043_club_banner_box"
+    },
+    {
+      "legacyId": 303,
+      "legacyName": "单程登机牌",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c086_boarding_crystal"
+    },
+    {
+      "legacyId": 304,
+      "legacyName": "论文终稿硬盘",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c058_raid_array"
+    },
+    {
+      "legacyId": 305,
+      "legacyName": "留守者的空白毕业证",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c112_blank_diploma"
+    },
+    {
+      "legacyId": 306,
+      "legacyName": "精密游标卡尺",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c056_steel_caliper"
+    },
+    {
+      "legacyId": 307,
+      "legacyName": "FPGA 开发板",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c063_fpga_rig"
+    },
+    {
+      "legacyId": 308,
+      "legacyName": "示波器",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c064_oscilloscope"
+    },
+    {
+      "legacyId": 309,
+      "legacyName": "工程样片",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c067_chip_sample"
+    },
+    {
+      "legacyId": 310,
+      "legacyName": "未公开的流片成果",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c068_wafer_12inch"
+    },
+    {
+      "legacyId": 311,
+      "legacyName": "尚未发生的毕业合照",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c113_future_photo"
+    },
+    {
+      "legacyId": 312,
+      "legacyName": "迷你机要文件箱",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c120_mini_dispatch"
+    },
+    {
+      "legacyId": 313,
+      "legacyName": "迷你校级保密柜",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c122_mini_strongbox"
+    },
+    {
+      "legacyId": 314,
+      "legacyName": "迷你毕业生行李箱",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c121_mini_suitcase"
+    },
+    {
+      "legacyId": 315,
+      "legacyName": "迷你科研仪器箱",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c123_mini_instrument"
+    },
+    {
+      "legacyId": 316,
+      "legacyName": "迷你第十三号柜",
+      "action": "KEEP_UPGRADE",
+      "targetKey": "c124_mini_locker13"
+    },
+    {
+      "legacyId": 317,
+      "legacyName": "封存科研仪器箱",
+      "action": "CONVERT_TRADE",
+      "targetKey": "part_sealed_crate"
+    }
+  ]
+}

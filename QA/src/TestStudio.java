@@ -66,13 +66,14 @@ public class TestStudio {
                     server(()->{
                         var p=b.p;var a=template(p);
                         System.out.println("STUDIO AIM "+a+" valid="+suitable(p,a));
-                        for(int j=0;j<317;j++){
+                        for(int j=0;j<=Collections31.LAST_RELIC;j++){
+                            if(j==Vaults.SEALED)continue;
                             Entry e=new Entry(a.id(),a.x(),a.y(),a.z(),a.face(),"decor",j,100,"test","","",0,"place","","","",false,false);
                             var m=model(p,e,0);
                             var tag=TagValueOutput.createWithContext(ProblemReporter.DISCARDING,p.level().registryAccess());
                             m.saveWithoutId(tag);if(!tag.buildResult().contains(j<118?"block_state":"item"))throw new AssertionError("display "+j);
                         }
-                        check(true,"317 display templates");
+                        check(true,"442 display templates");
                     });
                 }
                 case 3->StudioClient.action("use");

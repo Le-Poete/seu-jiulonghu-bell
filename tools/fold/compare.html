@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><title>九龙湖 · 紧凑校园</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:2vw;background:#f7f6f0;color:#173348;font-family:"Microsoft YaHei",sans-serif}
+main{display:grid;grid-template-columns:1fr 1fr;gap:2vw}
+header,footer{display:flex;justify-content:space-between;align-items:baseline}
+header{margin-bottom:1vw}b{font-size:1.8vw;letter-spacing:.06em}
+span,footer{font-size:1.12vw;letter-spacing:.04em}
+figure{position:relative;margin:0;background:#81bdcd;aspect-ratio:1920/1504;overflow:hidden}
+img{position:absolute}
+footer{margin-top:1vw;color:#3c5666}
+</style>
+<main>
+<section><header><b>切除前</b><span>3.2　Alpha 1</span></header><figure></figure></section>
+<section><header><b>切除后</b><span>3.2　Alpha 2</span></header><figure></figure></section>
+</main>
+<footer><span>九龙湖　·　铃响之前</span><span>同一比例　/　图书馆对齐　　© OpenStreetMap contributors</span></footer>
+<script>
+const data=/*DATA*/;
+const ref=data[0];
+document.querySelectorAll('figure').forEach((el,i)=>{
+ const m=data[i],im=new Image();
+ im.style.left=100*(m.x-ref.x)/ref.w+'%';
+ im.style.top=100*(m.z-ref.z)/ref.h+'%';
+ im.style.width=100*m.w/ref.w+'%';
+ im.src='data:image/png;base64,'+m.img;el.append(im);
+});
+</script>
+</html>

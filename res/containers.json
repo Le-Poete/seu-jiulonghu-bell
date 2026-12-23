@@ -1,0 +1,380 @@
+{
+  "schema": 21,
+  "revealTimingsMs": {
+    "0": 200,
+    "1": 220,
+    "2": 380,
+    "3": 550,
+    "4": 800,
+    "5": 1100,
+    "6": 1450
+  },
+  "families": [
+    {
+      "id": "loose_std",
+      "name": "桌面常规补给",
+      "tierClass": "T0",
+      "openMode": "INSTANT",
+      "lockTicks": 0,
+      "alertTick": -1,
+      "alertRadius": 0,
+      "allowPack3x3": false,
+      "rolls": [
+        1,
+        1
+      ],
+      "guaranteedMinTier": 0,
+      "tierWeights": {
+        "0": 50,
+        "1": 34,
+        "2": 13,
+        "3": 3,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "domainWeights": {
+        "CONSUMABLE": 78,
+        "KEYCARD": 8,
+        "TRADE_PART": 14,
+        "COLLECTIBLE": 0
+      }
+    },
+    {
+      "id": "loose_hi",
+      "name": "展台明牌高光点",
+      "tierClass": "T0",
+      "openMode": "INSTANT",
+      "lockTicks": 0,
+      "alertTick": -1,
+      "alertRadius": 0,
+      "allowPack3x3": false,
+      "rolls": [
+        1,
+        1
+      ],
+      "guaranteedMinTier": 2,
+      "tierWeights": {
+        "2": 42,
+        "3": 29,
+        "4": 22.3,
+        "5": 6.5,
+        "6": 0.2
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 82,
+        "KEYCARD": 8,
+        "TRADE_PART": 10
+      }
+    },
+    {
+      "id": "wardrobe",
+      "name": "个人储物格 / 挂衣架",
+      "tierClass": "T1",
+      "openMode": "STREAM",
+      "lockTicks": 30,
+      "alertTick": -1,
+      "alertRadius": 0,
+      "allowPack3x3": false,
+      "rolls": [
+        2,
+        3
+      ],
+      "guaranteedMinTier": 1,
+      "tierWeights": {
+        "1": 48,
+        "2": 32,
+        "3": 13,
+        "4": 6.26,
+        "5": 0.7,
+        "6": 0.04
+      },
+      "keycardBonusChance": 0.1,
+      "domainWeights": {
+        "COLLECTIBLE": 74,
+        "KEYCARD": 4,
+        "TRADE_PART": 14,
+        "CONSUMABLE": 8
+      }
+    },
+    {
+      "id": "express",
+      "name": "东门快递箱 / 周转箱",
+      "tierClass": "T1",
+      "openMode": "STREAM",
+      "lockTicks": 30,
+      "alertTick": -1,
+      "alertRadius": 0,
+      "allowPack3x3": false,
+      "rolls": [
+        2,
+        3
+      ],
+      "guaranteedMinTier": 1,
+      "tierWeights": {
+        "1": 45,
+        "2": 32,
+        "3": 14,
+        "4": 7.85,
+        "5": 1.1,
+        "6": 0.05
+      },
+      "keycardBonusChance": 0.05,
+      "domainWeights": {
+        "COLLECTIBLE": 68,
+        "TRADE_PART": 24,
+        "KEYCARD": 3,
+        "CONSUMABLE": 5
+      }
+    },
+    {
+      "id": "drawer",
+      "name": "办公抽屉 / 档案文件箱",
+      "tierClass": "T1",
+      "openMode": "STREAM",
+      "lockTicks": 44,
+      "alertTick": -1,
+      "alertRadius": 0,
+      "allowPack3x3": false,
+      "rolls": [
+        2,
+        4
+      ],
+      "guaranteedMinTier": 1,
+      "tierWeights": {
+        "1": 40,
+        "2": 33,
+        "3": 17,
+        "4": 9.06,
+        "5": 0.9,
+        "6": 0.04
+      },
+      "keycardBonusChance": 0.06,
+      "domainWeights": {
+        "COLLECTIBLE": 72,
+        "TRADE_PART": 20,
+        "KEYCARD": 4,
+        "CONSUMABLE": 4
+      }
+    },
+    {
+      "id": "med_case",
+      "name": "校医野战急救箱",
+      "tierClass": "T2",
+      "openMode": "STREAM",
+      "lockTicks": 70,
+      "alertTick": -1,
+      "alertRadius": 10,
+      "allowPack3x3": false,
+      "rolls": [
+        2,
+        4
+      ],
+      "guaranteedMinTier": 1,
+      "tierWeights": {
+        "0": 18,
+        "1": 30,
+        "2": 30,
+        "3": 16,
+        "4": 5.15,
+        "5": 0.8,
+        "6": 0.05
+      },
+      "domainWeights": {
+        "CONSUMABLE": 78,
+        "COLLECTIBLE": 18,
+        "KEYCARD": 4
+      }
+    },
+    {
+      "id": "toolbox",
+      "name": "重型工科工具柜",
+      "tierClass": "T2",
+      "openMode": "STREAM",
+      "lockTicks": 90,
+      "alertTick": 35,
+      "alertRadius": 14,
+      "allowPack3x3": false,
+      "rolls": [
+        3,
+        5
+      ],
+      "guaranteedMinTier": 2,
+      "tierWeights": {
+        "1": 18,
+        "2": 29,
+        "3": 29,
+        "4": 20.9,
+        "5": 3.0,
+        "6": 0.1
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 60,
+        "TRADE_PART": 37,
+        "KEYCARD": 3
+      }
+    },
+    {
+      "id": "server",
+      "name": "服务器机柜 / 实验室主机",
+      "tierClass": "T2",
+      "openMode": "STREAM",
+      "lockTicks": 110,
+      "alertTick": 40,
+      "alertRadius": 14,
+      "allowPack3x3": false,
+      "rolls": [
+        3,
+        5
+      ],
+      "guaranteedMinTier": 2,
+      "tierWeights": {
+        "1": 13,
+        "2": 25,
+        "3": 29,
+        "4": 26.35,
+        "5": 6.5,
+        "6": 0.15
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 56,
+        "TRADE_PART": 41,
+        "KEYCARD": 3
+      }
+    },
+    {
+      "id": "flight",
+      "name": "巡演黑曜航空箱",
+      "tierClass": "T2",
+      "openMode": "STREAM",
+      "lockTicks": 110,
+      "alertTick": 40,
+      "alertRadius": 14,
+      "allowPack3x3": false,
+      "rolls": [
+        3,
+        5
+      ],
+      "guaranteedMinTier": 2,
+      "tierWeights": {
+        "1": 14,
+        "2": 25,
+        "3": 30,
+        "4": 25.38,
+        "5": 5.5,
+        "6": 0.12
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 84,
+        "TRADE_PART": 12,
+        "KEYCARD": 4
+      }
+    },
+    {
+      "id": "strongbox",
+      "name": "双门密码保险柜",
+      "tierClass": "T3",
+      "openMode": "LOCKED_THEN_REVEAL",
+      "lockTicks": 180,
+      "alertTick": 60,
+      "alertRadius": 28,
+      "allowPack3x3": false,
+      "rolls": [
+        4,
+        6
+      ],
+      "guaranteedMinTier": 4,
+      "keycardRoomRedBoost": 1.45,
+      "tierWeights": {
+        "2": 14,
+        "3": 29,
+        "4": 45.45,
+        "5": 11.0,
+        "6": 0.55
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 88,
+        "TRADE_PART": 9,
+        "KEYCARD": 3
+      }
+    },
+    {
+      "id": "instrument",
+      "name": "封存科研运输箱",
+      "tierClass": "T3",
+      "openMode": "LOCKED_THEN_REVEAL",
+      "lockTicks": 240,
+      "alertTick": 80,
+      "alertRadius": 28,
+      "allowPack3x3": true,
+      "carryPulseTicks": 300,
+      "rolls": [
+        3,
+        5
+      ],
+      "guaranteedMinTier": 4,
+      "tierWeights": {
+        "2": 12,
+        "3": 27,
+        "4": 46.55,
+        "5": 14.0,
+        "6": 0.45
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 76,
+        "TRADE_PART": 24
+      }
+    },
+    {
+      "id": "locker13",
+      "name": "第十三号收容柜",
+      "tierClass": "T3",
+      "openMode": "LOCKED_THEN_REVEAL",
+      "lockTicks": 130,
+      "alertTick": 25,
+      "alertRadius": 24,
+      "darknessTicks": 80,
+      "allowPack3x3": false,
+      "rolls": [
+        2,
+        2
+      ],
+      "guaranteedItem": "c113_future_photo",
+      "guaranteedMinTier": 5,
+      "tierWeights": {
+        "4": 62,
+        "5": 36.2,
+        "6": 1.8
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 100
+      }
+    },
+    {
+      "id": "suitcase",
+      "name": "毕业生行李箱",
+      "tierClass": "SPECIAL",
+      "openMode": "STREAM",
+      "lockTicks": 80,
+      "alertTick": -1,
+      "alertRadius": 0,
+      "allowPack3x3": false,
+      "rolls": [
+        3,
+        4
+      ],
+      "guaranteedMinTier": 2,
+      "tierWeights": {
+        "2": 36,
+        "3": 39,
+        "4": 20.5,
+        "5": 4.5,
+        "6": 0.0
+      },
+      "domainWeights": {
+        "COLLECTIBLE": 90,
+        "TRADE_PART": 10
+      }
+    }
+  ]
+}

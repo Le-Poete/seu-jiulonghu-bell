@@ -1,0 +1,215 @@
+{
+  "schema": 21,
+  "rooms": [
+    {
+      "roomIndex": 0,
+      "roomId": "r00",
+      "roomName": "李文正 · 闭架书库",
+      "center": [
+        -20,
+        65,
+        55
+      ],
+      "keycardKey": "key_closed_stack_red",
+      "cardTier": "red",
+      "maxUses": 3,
+      "peekWindowHint": "闭架玻璃门直视中心展台",
+      "guaranteedContainers": [
+        "strongbox",
+        "flight",
+        "loose_hi",
+        "loose_hi"
+      ],
+      "redBoostMultiplier": 1.55
+    },
+    {
+      "roomIndex": 32,
+      "roomId": "r32",
+      "roomName": "信息 · 电子实验室",
+      "center": [
+        680,
+        65,
+        -847
+      ],
+      "keycardKey": "key_supercomp_red",
+      "cardTier": "red",
+      "maxUses": 3,
+      "peekWindowHint": "防辐射玻璃窗望见机柜与桌面",
+      "guaranteedContainers": [
+        "server",
+        "server",
+        "instrument",
+        "strongbox"
+      ],
+      "redBoostMultiplier": 1.55
+    },
+    {
+      "roomIndex": 17,
+      "roomId": "r17",
+      "roomName": "焦廷标馆 · 演出后台",
+      "center": [
+        1308,
+        65,
+        -66
+      ],
+      "keycardKey": "key_jtb_vip_red",
+      "cardTier": "red",
+      "maxUses": 3,
+      "peekWindowHint": "舞台侧门玻璃孔直望留声机底座",
+      "guaranteedContainers": [
+        "flight",
+        "flight",
+        "strongbox",
+        "loose_hi"
+      ],
+      "redBoostMultiplier": 1.55
+    },
+    {
+      "roomIndex": 4,
+      "roomId": "r04",
+      "roomName": "纪忠 · 讲义室",
+      "center": [
+        -635,
+        65,
+        142
+      ],
+      "keycardKey": "key_jizhong_red",
+      "cardTier": "red",
+      "maxUses": 3,
+      "peekWindowHint": "磨砂窗剪影可辨保险柜或13号柜",
+      "guaranteedContainers": [
+        "strongbox",
+        "drawer",
+        "drawer",
+        "flight"
+      ],
+      "redBoostMultiplier": 1.55
+    },
+    {
+      "roomIndex": 31,
+      "roomId": "r31",
+      "roomName": "校医院 · 恢复室",
+      "center": [
+        1004,
+        65,
+        -1084
+      ],
+      "keycardKey": "key_clinic_gold",
+      "cardTier": "gold",
+      "maxUses": 4,
+      "peekWindowHint": "病房观察窗正对主药柜与急救桌",
+      "guaranteedContainers": [
+        "med_case",
+        "med_case",
+        "strongbox",
+        "loose_hi"
+      ],
+      "redBoostMultiplier": 1.35
+    },
+    {
+      "roomIndex": 53,
+      "roomId": "r53",
+      "roomName": "电工电子 · 焊接工坊",
+      "center": [
+        162,
+        65,
+        921
+      ],
+      "keycardKey": "key_cleanroom_gold",
+      "cardTier": "gold",
+      "maxUses": 4,
+      "peekWindowHint": "防静电观察窗直望封存科研箱",
+      "guaranteedContainers": [
+        "instrument",
+        "toolbox",
+        "toolbox",
+        "server"
+      ],
+      "redBoostMultiplier": 1.35
+    },
+    {
+      "roomIndex": 21,
+      "roomId": "r21",
+      "roomName": "体育馆 · 冠军展厅",
+      "center": [
+        1491,
+        65,
+        309
+      ],
+      "keycardKey": "key_champion_gold",
+      "cardTier": "gold",
+      "maxUses": 4,
+      "peekWindowHint": "展厅玻璃橱窗直接望见奖杯底座",
+      "guaranteedContainers": [
+        "strongbox",
+        "flight",
+        "flight",
+        "loose_hi"
+      ],
+      "redBoostMultiplier": 1.35
+    },
+    {
+      "roomIndex": 57,
+      "roomId": "r57",
+      "roomName": "钟山 · 印谱室",
+      "center": [
+        -1131,
+        65,
+        -540
+      ],
+      "keycardKey": "key_zhongshan_gold",
+      "cardTier": "gold",
+      "maxUses": 4,
+      "peekWindowHint": "木格窗缝可瞄见朱砂案几反光",
+      "guaranteedContainers": [
+        "strongbox",
+        "drawer",
+        "drawer",
+        "loose_hi"
+      ],
+      "redBoostMultiplier": 1.35
+    },
+    {
+      "roomIndex": 13,
+      "roomId": "r13",
+      "roomName": "橘园 · 后厨",
+      "center": [
+        -1104,
+        65,
+        976
+      ],
+      "keycardKey": "key_coldroom_purple",
+      "cardTier": "purple",
+      "maxUses": 2,
+      "peekWindowHint": "不锈钢小方窗直望冷库高光台",
+      "guaranteedContainers": [
+        "flight",
+        "loose_hi",
+        "loose_std",
+        "loose_std"
+      ],
+      "redBoostMultiplier": 1.15
+    },
+    {
+      "roomIndex": 48,
+      "roomId": "r48",
+      "roomName": "大活 · 海报仓",
+      "center": [
+        1346,
+        65,
+        -160
+      ],
+      "keycardKey": "key_clubvault_purple",
+      "cardTier": "purple",
+      "maxUses": 2,
+      "peekWindowHint": "门廊玻璃直望海报堆后航空箱",
+      "guaranteedContainers": [
+        "flight",
+        "flight",
+        "wardrobe",
+        "express"
+      ],
+      "redBoostMultiplier": 1.15
+    }
+  ]
+}

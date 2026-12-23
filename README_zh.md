@@ -1,8 +1,10 @@
-# 九龙湖 · 铃响之前　3.0 Alpha 1 社团维护
+# 九龙湖 · 铃响之前　3.1 Alpha 1 社团维护
+
+3.1 Alpha 1 新增[典藏寻访与公寓陈列](docs/wiki/05-物资与交易/15-典藏寻访.md)。在候车厅输入 `/jl`，点书架进入典藏馆。新档默认开启典藏寻访，旧档可在候车厅切换。
 
 3.0 Alpha 1 在 2.2 基础上开放 [校园创作工坊](docs/wiki/07-社团版本与试玩/06-校园创作工坊.md)。在候车厅输入 `/jl dev`。新委托和荣誉在游戏里编辑，原始任务仍沿用原稿流程。专服准备与可选 WorldEdit 见[安装说明](tools/studio/server_zh.md)。
 
-本卷面向离线单人和独立新档。正式实例使用 Java 25、Minecraft 26.3、NeoForge 26.3.0.119。以发给玩家的 3.0 Alpha 1 mrpack 为底包。保留一份只读副本，每次改版在新的实例中测试。
+本卷面向离线单人和独立新档。正式实例使用 Java 25、Minecraft 26.3、NeoForge 26.3.0.119。以发给玩家的 3.1 Alpha 1 mrpack 为底包。保留一份只读副本，每次改版在新的实例中测试。
 
 ## 第十三号柜
 
@@ -13,7 +15,7 @@
 ```powershell
 python -B tools/loot/vault_art.py --check
 python -B tools/loot/vault_items.py --check
-python -B tools/loot/vault_sites.py ".\SEU_Bell_3.0-alpha.1_26.3.mrpack" --check
+python -B tools/loot/vault_sites.py ".\SEU_Bell_3.1-alpha.1_26.3.mrpack" --check
 ```
 
 运行 python -B tools/loot/viewer/build.py 可从模型和贴图重新生成单文件展台。切换到 tools/loot/viewer 后运行 node test.cjs 可用 Playwright 离线核验。截图保存在当前目录。
@@ -34,17 +36,17 @@ python -B tools/loot/vault_sites.py ".\SEU_Bell_3.0-alpha.1_26.3.mrpack" --check
 ```powershell
 python -B story/build.py
 python -B story/build.py --check
-python -B team_update.py ".\SEU_Bell_3.0-alpha.1_26.3.mrpack" club01
+python -B team_update.py ".\SEU_Bell_3.1-alpha.1_26.3.mrpack" club01
 ```
 
 脚本只修改内置模组的 quests.json 及整合包修订号。已有玩家的任务依据 ID 保存。变更已完成任务不会补发奖励。路线审计使用 terrain 中的地表掩码，实际改造地形后需重算。
 
 ## 维护核心模组
 
-production 下包含与发行 JAR 一致的十七份 Java 源文件和模组声明。res 是完整资源根目录。修改 Java、图标、建筑点位或原生进度后，使用 rebuild.py 构建新核心。需要 JDK 25 的 javac 以及一份使用分号分隔的 Windows 编译类路径文件，内容依次包括 NeoForge 安装器生成的 26.3.0.119 patched 客户端、对应 NeoForge universal、运行库、原 16 个外部模组。不要把旧版核心或试装枪械模组放入类路径。游戏客户端与外部 JAR 不随维护包再次分发。
+production 下包含与发行 JAR 一致的二十五份 Java 源文件和模组声明。res 是完整资源根目录。修改 Java、图标、建筑点位或原生进度后，使用 rebuild.py 构建新核心。需要 JDK 25 的 javac 以及一份使用分号分隔的 Windows 编译类路径文件，内容依次包括 NeoForge 安装器生成的 26.3.0.119 patched 客户端、对应 NeoForge universal、运行库、原 16 个外部模组。不要把旧版核心或试装枪械模组放入类路径。游戏客户端与外部 JAR 不随维护包再次分发。
 
 ```powershell
-python -B rebuild.py ".\SEU_Bell_3.0-alpha.1_26.3.mrpack" ".\classpath.txt" club02
+python -B rebuild.py ".\SEU_Bell_3.1-alpha.1_26.3.mrpack" ".\classpath.txt" club02
 ```
 
 rebuild.py 从原始包继承世界和 16 项外部依赖，更新核心模组、世界显示版本与游玩说明，并写入独立版本号。它会保留可直接编译的 Java 源码。若需修改校园地形，在独立的空白测试档编辑，在新版本中替换整份新档。不要把测试玩家、已开始的对局、world lock、日志或私人展柜一并分发。
@@ -69,3 +71,16 @@ rebuild.py 从原始包继承世界和 16 项外部依赖，更新核心模组�
 - 物资工具依赖 Python 3.12、NumPy、SciPy、Pillow 和 nbtlib。sim20.py 用于重新计算估值和图鉴，icons20.py 生成新增物资图标。catalog20.py 从旧版基表重建物资表，会覆盖现有修改，请只在副本中运行。
 - sites20.py 需要先从 2.0 mrpack 拷贝 overrides/saves/SEU_Bell 至维护包根目录下的 stage/saves/SEU_Bell。它按 terrain 下保留的原始坐标和地表数据生成新房间与点位。不要将玩家存档用于制图。
 - 维护包中保留的是 2.0 校园局部改造与规则，不含原始校园从零建造的工程。更新包生成器沿用完整 mrpack 内的校园地形。
+
+
+## 典藏维护
+
+`res/gallery_ids.json` 固定新增物品的存档编号。保留 0–317，318–442 为 125 件常规藏品，443–484 为新补给、门卡和零件。后续请保持次序，新增物品向后追加，并同步更新编号范围。图鉴第 126 项沿用原有奖章 291。点位见 `res/container_sites.json`，服内设置与回退仍使用原来的工坊流程。
+
+在本地运行 `python -B tools/loot/verify_v2.py` 核对表格，`python -B tools/loot/test_sim31.py` 核对仿真规则。经济模拟结果见[抽样报告](docs/redesign/sim31_report.md)。通行卡回收价按剩余次数计算。联系人用点数抵扣后若需补差额，会在确认页标出。
+
+构建示例使用 3.0 Alpha 1 原始底包、Java 25 和本地依赖清单。
+
+```powershell
+python -B rebuild.py ".\SEU_Bell_3.0-alpha.1_26.3.mrpack" ".\classpath.txt" 26.3
+```

@@ -1,5 +1,7 @@
 * text=auto eol=lf
 *.png binary
+*.glb binary
+*.blend binary
 *.npy binary
 *.bin binary
 *.csv -text

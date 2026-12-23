@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "seuraid:item/gallery/c026_aero_propeller"
+ }
+}

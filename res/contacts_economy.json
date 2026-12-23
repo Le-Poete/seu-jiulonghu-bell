@@ -1,0 +1,295 @@
+{
+  "schema": 21,
+  "rankThresholds": [
+    0,
+    8,
+    20,
+    40,
+    68,
+    100
+  ],
+  "rankLabels": [
+    "初识",
+    "熟面孔",
+    "可靠",
+    "信赖",
+    "知己",
+    "同行者"
+  ],
+  "affinityPerPriceDivisor": 340,
+  "minAffinityPerGift": 2,
+  "maxAffinityPerGift": 9,
+  "lockLastMuseumCopyByDefault": true,
+  "contacts": [
+    {
+      "id": 0,
+      "faction": "校卫队",
+      "resident": "周砚",
+      "greeting": "那两张工牌，哪张才是我的？",
+      "favSeries": [
+        "club_stage"
+      ],
+      "favBonusMultiplier": 2.0,
+      "generalMultiplier": 1.0,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_0_badges",
+        "title": "两张工牌的真相"
+      },
+      "exchanges": [
+        {
+          "itemKey": "key_champion_gold",
+          "rankReq": 2,
+          "valuePoints": 1800,
+          "cashFallback": 2300
+        },
+        {
+          "itemKey": "key_jizhong_red",
+          "rankReq": 3,
+          "valuePoints": 3600,
+          "cashFallback": 4500
+        },
+        {
+          "itemKey": "pass_no_run",
+          "rankReq": 1,
+          "valuePoints": 400,
+          "cashFallback": 520
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "faction": "科研联合组",
+      "resident": "唐栩",
+      "greeting": "如果仪表指向昨天，先记录，别调零。",
+      "favSeries": [
+        "hardcore_eng"
+      ],
+      "favBonusMultiplier": 2.0,
+      "generalMultiplier": 1.0,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_1_meter",
+        "title": "停在昨天的仪表"
+      },
+      "exchanges": [
+        {
+          "itemKey": "key_cleanroom_gold",
+          "rankReq": 2,
+          "valuePoints": 1900,
+          "cashFallback": 2400
+        },
+        {
+          "itemKey": "key_supercomp_red",
+          "rankReq": 3,
+          "valuePoints": 3800,
+          "cashFallback": 4800
+        },
+        {
+          "itemKey": "part_campus_gpu",
+          "rankReq": 4,
+          "valuePoints": 3200,
+          "cashFallback": 3800
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "faction": "校医院",
+      "resident": "林禾",
+      "greeting": "不管谁在外面敲门，先问他冷不冷。",
+      "favSeries": [
+        "life_cats"
+      ],
+      "favBonusMultiplier": 1.8,
+      "generalMultiplier": 1.0,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_2_cold",
+        "title": "敲门前先问冷不冷"
+      },
+      "exchanges": [
+        {
+          "itemKey": "med_adrenaline",
+          "rankReq": 1,
+          "valuePoints": 380,
+          "cashFallback": 520
+        },
+        {
+          "itemKey": "med_eyedrops",
+          "rankReq": 1,
+          "valuePoints": 160,
+          "cashFallback": 210
+        },
+        {
+          "itemKey": "key_clinic_gold",
+          "rankReq": 2,
+          "valuePoints": 1750,
+          "cashFallback": 2200
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "faction": "后勤保障组",
+      "resident": "许师傅",
+      "greeting": "先吃口热的，我这儿还留着灯。",
+      "favSeries": [
+        "life_cats"
+      ],
+      "favBonusMultiplier": 2.0,
+      "generalMultiplier": 1.0,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_3_lamp",
+        "title": "留灯的理由"
+      },
+      "exchanges": [
+        {
+          "itemKey": "key_coldroom_purple",
+          "rankReq": 1,
+          "valuePoints": 700,
+          "cashFallback": 950
+        },
+        {
+          "itemKey": "food_bento_box",
+          "rankReq": 0,
+          "valuePoints": 150,
+          "cashFallback": 220
+        },
+        {
+          "itemKey": "med_ice_pack",
+          "rankReq": 1,
+          "valuePoints": 100,
+          "cashFallback": 130
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "faction": "学生自治会",
+      "resident": "小满",
+      "greeting": "海报上的空白，能不能留到毕业再填？",
+      "favSeries": [
+        "club_stage"
+      ],
+      "favBonusMultiplier": 2.0,
+      "generalMultiplier": 1.0,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_4_poster",
+        "title": "海报上的留白"
+      },
+      "exchanges": [
+        {
+          "itemKey": "key_clubvault_purple",
+          "rankReq": 1,
+          "valuePoints": 720,
+          "cashFallback": 980
+        },
+        {
+          "itemKey": "key_jtb_vip_red",
+          "rankReq": 3,
+          "valuePoints": 3500,
+          "cashFallback": 4400
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "faction": "校史档案组",
+      "resident": "沈苇",
+      "greeting": "档案袋里夹着两张同名的借书条。",
+      "favSeries": [
+        "century_hist"
+      ],
+      "favBonusMultiplier": 2.0,
+      "generalMultiplier": 1.0,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_5_slip",
+        "title": "两张同名的借书条"
+      },
+      "exchanges": [
+        {
+          "itemKey": "key_zhongshan_gold",
+          "rankReq": 2,
+          "valuePoints": 1800,
+          "cashFallback": 2250
+        },
+        {
+          "itemKey": "key_closed_stack_red",
+          "rankReq": 3,
+          "valuePoints": 3700,
+          "cashFallback": 4600
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "faction": "地下交易网络",
+      "resident": "阿秤",
+      "greeting": "账本上那一毛钱，谁也别替我划掉。",
+      "favSeries": [
+        "miniatures"
+      ],
+      "favBonusMultiplier": 1.5,
+      "generalMultiplier": 1.2,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_6_ledger",
+        "title": "账本上划不掉的一毛钱"
+      },
+      "exchanges": [
+        {
+          "itemKey": "pass_no_run",
+          "rankReq": 1,
+          "valuePoints": 420,
+          "cashFallback": 520
+        },
+        {
+          "itemKey": "key_coldroom_purple",
+          "rankReq": 1,
+          "valuePoints": 800,
+          "cashFallback": 950
+        },
+        {
+          "itemKey": "key_supercomp_red",
+          "rankReq": 4,
+          "valuePoints": 4200,
+          "cashFallback": 4800
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "faction": "未知组织",
+      "resident": "第九席",
+      "greeting": "第九个座位上，从来没有人坐过。",
+      "favSeries": [
+        "bell_anomaly"
+      ],
+      "favBonusMultiplier": 2.2,
+      "generalMultiplier": 0.9,
+      "storyUnlock": {
+        "rank": 3,
+        "id": "bond_7_seat",
+        "title": "第九个空座位"
+      },
+      "exchanges": [
+        {
+          "itemKey": "pass_locker13_beacon",
+          "rankReq": 2,
+          "valuePoints": 1400,
+          "cashFallback": 1800
+        },
+        {
+          "itemKey": "med_eyedrops",
+          "rankReq": 1,
+          "valuePoints": 150,
+          "cashFallback": 210
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 package seu;
+import net.minecraft.core.component.DataComponents;
 
 import static seu.Bell.*;
 import java.util.*;
@@ -69,8 +70,13 @@ final class CampusLab {
         var c=v.get(net.minecraft.core.component.DataComponents.CUSTOM_DATA);
         return TokenCurve.amount(k,c==null?0:c.copyTag().getIntOr("bell_tokens",0));
     }
-    static int price(int k,Mark m){return api(k)?TokenCurve.price(tokens(k,m)):prizes[k].price();}
-    static int price(ItemStack v){return api(id(v))?TokenCurve.price(tokens(v)):prizes[id(v)].price();}
+    static int price(int k,Mark m){return api(k)?TokenCurve.price(tokens(k,m)):Collections31.resale(k,m==null?0:m.uses());}
+    static int price(ItemStack v){
+        int k=id(v);
+        if(api(k))return TokenCurve.price(tokens(v));
+        var c=v.get(DataComponents.CUSTOM_DATA);
+        return Collections31.resale(k,c==null?0:c.copyTag().getIntOr("bell_uses",0));
+    }
 
     static final class Research {
         // The active roll and the empty slots survive leaving and rejoining the world.

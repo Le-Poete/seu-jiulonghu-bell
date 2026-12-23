@@ -3,10 +3,10 @@ loaderVersion="[1,)"
 license="All Rights Reserved"
 [[mods]]
 modId="seuraid"
-version="3.0.0-alpha.1"
+version="3.1.0-alpha.1"
 displayName="九龙湖 · 铃响之前"
 authors="SEU Adventure"
-description="九龙湖校园创作工坊与单人搜打撤"
+description="九龙湖典藏寻访、校园创作工坊与单人搜打撤"
 [[dependencies.seuraid]]
 modId="neoforge"
 type="required"

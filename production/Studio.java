@@ -61,7 +61,7 @@ final class Studio {
     void start(ServerStartedEvent ev){
         host=ev.getServer();nextRefresh=0;broken=false;
         Path root=host.getWorldPath(LevelResource.ROOT);
-        if(!Files.isRegularFile(root.resolve("seu-bell.world")))return;
+        if(!Files.isRegularFile(root.resolve("seu-bell.world"))||!Bell.matchesCampus(root))return;
         path=root.resolve("bell-studio");
         try{
             ledger=new StudioLedger(path);refresh();
@@ -135,7 +135,8 @@ final class Studio {
         o.add("point",gson.toJsonTree(point));o.add("draft",gson.toJsonTree(v.draft()));o.add("history",gson.toJsonTree(v.history()));
         o.addProperty("message",message);o.addProperty("error",error);o.addProperty("publish",publish(p));
         JsonArray items=new JsonArray();
-        for(int i=0;i<Vaults.SEALED;i++){
+        for(int i=0;i<=Collections31.LAST_RELIC;i++){
+            if(i==Vaults.SEALED)continue;
             var a=new JsonObject();a.addProperty("id",i);a.addProperty("name",prizes[i].name());a.addProperty("group",prizes[i].group());items.add(a);
         }
         o.add("items",items);StudioWire.send(p,o);
@@ -260,7 +261,7 @@ final class Studio {
                 return;
             }
             if(action.equals("campus")){
-                Entry a=relocate(template(p),new BlockPos(-695,65,112),newId(),"south");
+                Entry a=relocate(template(p),Bell.map.rooms[3].pos(),newId(),"south");
                 warp(p,a);chat(p,"纪忠楼 · 模拟考场   对准桌面或地面，右键新建点位。",BLUE);return;
             }
             if(Set.of("use","open","refresh").contains(action)){
